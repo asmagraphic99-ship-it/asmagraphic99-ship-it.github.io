@@ -865,6 +865,52 @@ PORTFOLIO.projects = [
     ],
   },
 
+  /* ----------------------------------------------------- PRINT COLLECTION */
+  {
+    slug: "print-collection",
+    sector: { en: "Print design", ar: "تصميم مطبوعات" },
+    oneLine: { en: "Company profiles, brochures, catalogs and event agendas, designed to be read in the hand.", ar: "ملفات تعريفية وبروشورات وكتالوجات وأجندات فعاليات، مصممة لتُقرأ باليد." },
+    selfInitiated: false,
+    featured: false,
+    category: "editorial-print",
+    year: "",
+    title: { en: "Print Collection", ar: "مطبوعات مختارة" },
+    client: { en: "ICON Real Estate, CAE Conference and others", ar: "ايكون العقارية، مؤتمر CAE وغيرهم" },
+    summary: {
+      en: "A selection of my print work: the ICON Real Estate company profile and the ICON 19, 20 and 21 project brochures, the CAE Conference 2025 agenda, the Africa Collection fabric catalog and a landscape architecture portfolio. Each piece puts one message first and keeps the details easy to find, because print is read slowly and kept.",
+      ar: "مجموعة من أعمالي المطبوعة: الملف التعريفي لشركة ايكون العقارية وبروشورات مشاريع ايكون 19 و20 و21، وأجندة مؤتمر CAE 2025، وكتالوج أقمشة Africa Collection، وبورتفوليو معماري لتنسيق المواقع. كل قطعة تقدّم رسالة واحدة أولًا وتخلّي التفاصيل سهلة الوصول، لأن المطبوعات تُقرأ على مهل وتُحفظ.",
+    },
+    cover: "assets/work/print-collection/icon-profile-2.webp",
+    coverAlt: { en: "ICON Real Estate company profile, cover and open spread", ar: "الملف التعريفي لايكون العقارية، الغلاف وصفحتين مفتوحتين" },
+    services: [{ en: "Company profiles", ar: "ملفات تعريفية" }, { en: "Brochures", ar: "بروشورات" }, { en: "Catalogs & booklets", ar: "كتالوجات وكتيبات" }],
+    sections: {
+      brief: { en: "", ar: "" },
+      concept: { en: "", ar: "" },
+      strategy: { en: "", ar: "" },
+      visual: { en: "", ar: "" },
+      development: { en: "", ar: "" },
+    },
+    deliverables: [
+      { en: "Company profile", ar: "ملف تعريفي" },
+      { en: "Tri-fold project brochures", ar: "بروشورات مشاريع ثلاثية الطي" },
+      { en: "Event agenda booklet", ar: "كتيّب أجندة فعالية" },
+      { en: "Product catalog", ar: "كتالوج منتجات" },
+      { en: "Portfolio book", ar: "كتاب بورتفوليو" },
+    ],
+    gallery: [
+      { src: "assets/work/print-collection/icon-profile-2.webp", wide: true, caption: { en: "ICON Real Estate company profile: cover, services, vision and mission", ar: "الملف التعريفي لايكون العقارية: الغلاف، خدماتنا، رؤيتنا ورسالتنا" } },
+      { src: "assets/work/print-collection/icon-profile-1.webp", caption: { en: "ICON company profile, open spread", ar: "الملف التعريفي لايكون، صفحتين مفتوحتين" } },
+      { src: "assets/work/print-collection/icon-brochures.webp", caption: { en: "ICON 19, 20 and 21 project brochures", ar: "بروشورات مشاريع ايكون 19 و20 و21" } },
+      { src: "assets/work/print-collection/icon-brochure-19.webp", caption: { en: "ICON 19 tri-fold brochure: outside and floor plans inside", ar: "بروشور ايكون 19: الوجه الخارجي والمخططات من الداخل" } },
+      { src: "assets/work/print-collection/icon-brochures-20-21.webp", caption: { en: "ICON 20 and ICON 21 brochures, outside and inside", ar: "بروشورات ايكون 20 وايكون 21، من الخارج والداخل" } },
+      { src: "assets/work/print-collection/cae-agenda.webp", wide: true, caption: { en: "CAE Conference 2025 agenda booklet, front and back covers", ar: "كتيّب أجندة مؤتمر CAE 2025، الغلاف الأمامي والخلفي" } },
+      { src: "assets/work/print-collection/africa-1.webp", caption: { en: "Africa Collection fabric catalog: cover, introduction and colour palette", ar: "كتالوج أقمشة Africa Collection: الغلاف والمقدمة ولوحة الألوان" } },
+      { src: "assets/work/print-collection/africa-2.webp", caption: { en: "Africa Collection catalog cover", ar: "غلاف كتالوج Africa Collection" } },
+      { src: "assets/work/print-collection/landscape-portfolio-1.webp", caption: { en: "Landscape architecture portfolio for Ahmed Othman: cover, contents and project opener", ar: "بورتفوليو معماري لتنسيق المواقع لأحمد عثمان: الغلاف والمحتوى وافتتاحية المشروع" } },
+      { src: "assets/work/print-collection/landscape-portfolio-2.webp", caption: { en: "Landscape portfolio, contents spread", ar: "البورتفوليو المعماري، صفحة المحتوى" } },
+    ],
+  },
+
   /* --------------------------------------------------------- INFOGRAPHICS */
   {
     slug: "infographics",
