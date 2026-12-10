@@ -98,6 +98,91 @@ PORTFOLIO.projects = [
     ],
   },
 
+  /* ------------------------------------------------------- KYU · Q GENIE */
+  {
+    slug: "q-genie",
+    sector: { en: "AI ad · Grocery delivery app", ar: "إعلان بالذكاء الاصطناعي · تطبيق توصيل بقالة" },
+    oneLine: { en: "A 48-second AI ad: a wish from a genie’s lamp turns into a full fridge, delivered by Q.", ar: "إعلان 48 ثانية بالذكاء الاصطناعي: أمنية من فانوس الجني تتحول لثلاجة مليانة، توصلها Q." },
+    selfInitiated: true,
+    featured: false,
+    category: "ai-video",
+    year: "2026",
+    title: { en: "Q · The Genie", ar: "Q · الجني" },
+    client: { en: "Q, grocery delivery app", ar: "Q، تطبيق توصيل بقالة" },
+    summary: {
+      en: "A second film for the Q grocery campaign. Lost in the desert, a woman finds a lamp; the genie that rises from it offers her a feast of groceries, and the wish comes true at home, where her fridge fills up through the Q app. The genie is a fantasy, Q is the real thing. Every shot was generated and directed with AI.",
+      ar: "فيلم تاني لحملة Q للبقالة. ست تايهة في الصحرا تلاقي فانوس، والجني اللي بيطلع منه يعرض عليها كل أنواع البقالة، والأمنية تتحقق في البيت لما ثلاجتها تتملي من تطبيق Q. الجني خيال، وQ هو الحقيقة. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
+    },
+    cover: "assets/work/q-genie/poster.webp",
+    coverAlt: { en: "A woman in the desert at sunset beside a golden lamp releasing turquoise smoke", ar: "ست في الصحرا وقت الغروب جنب فانوس دهبي بيطلع منه دخان فيروزي" },
+    services: [{ en: "Concept & script", ar: "الفكرة والسكريبت" }, { en: "AI video direction (Higgsfield AI)", ar: "إخراج الفيديو بالذكاء الاصطناعي (Higgsfield AI)" }, { en: "Edit & sound design", ar: "المونتاج وتصميم الصوت" }],
+    palette: ["#E9A25B", "#2EC4C0", "#1B1B1F", "#F4F1EA"],
+    sections: {
+      concept: {
+        en: "“Your wish is my command.” The oldest wish story, told for groceries: the genie offers everything she could want, but the wish is only granted for real when she opens the Q app and her fridge is full.",
+        ar: "«شبيك لبيك». أقدم حكاية أمنيات، بس عن البقالة: الجني بيعرض عليها كل اللي نفسها فيه، والأمنية بتتحقق بجد لما تفتح تطبيق Q وتلاقي ثلاجتها مليانة.",
+      },
+      visual: {
+        en: "Golden-hour desert and a turquoise genie that echoes Q’s teal, then a clean, bright kitchen for the real-world payoff, ending on the Q logo.",
+        ar: "صحرا بضوء الغروب وجني فيروزي قريب من لون Q، وبعدين مطبخ نضيف ومنوّر للحظة الحقيقة، والنهاية على لوجو كيو.",
+      },
+      role: {
+        en: "Concept, AI image and video direction on Higgsfield AI, edit and sound.",
+        ar: "الفكرة، وإخراج الصور والفيديو بالذكاء الاصطناعي على Higgsfield AI، والمونتاج والصوت.",
+      },
+    },
+    deliverables: [
+      { en: "48-second ad (16:9)", ar: "إعلان 48 ثانية (16:9)" },
+    ],
+    gallery: [
+      { type: "video", hero: true, src: "assets/work/q-genie/film.mp4", poster: "assets/work/q-genie/poster.webp", caption: { en: "The final ad (48 s, 16:9)", ar: "الإعلان النهائي (48 ثانية، 16:9)" } },
+      { src: "assets/work/q-genie/lamp.webp", caption: { en: "01 The lamp", ar: "01 الفانوس" } },
+      { src: "assets/work/q-genie/genie.webp", caption: { en: "02 Your wish is my command", ar: "02 شبيك لبيك" } },
+      { src: "assets/work/q-genie/order.webp", caption: { en: "03 The real wish: one order on Q", ar: "03 الأمنية الحقيقية: طلب واحد من Q" } },
+      { src: "assets/work/q-genie/fridge.webp", caption: { en: "04 A full fridge", ar: "04 ثلاجة مليانة" } },
+    ],
+  },
+
+  /* ------------------------------------------------------ AL FAREED PERFUME */
+  {
+    slug: "al-fareed",
+    sector: { en: "AI ad · Perfume", ar: "إعلان بالذكاء الاصطناعي · عطور" },
+    oneLine: { en: "A 19-second AI product film for Al Fareed perfume: gold, heritage and Arabian nights.", ar: "فيلم منتج 19 ثانية بالذكاء الاصطناعي لعطر الفريد: دهب وتراث وليالي عربية." },
+    selfInitiated: true,
+    featured: false,
+    category: "ai-video",
+    year: "2026",
+    title: { en: "Al Fareed · Perfume Film", ar: "الفريد · فيلم العطر" },
+    client: { en: "Al Fareed perfume", ar: "عطر الفريد" },
+    summary: {
+      en: "A vertical product film for Al Fareed, a gold octagonal oud perfume. The bottle moves through a carved wooden doorway, black-and-gold fabric, a palm-lined desert, a majlis and a moonlit square, so the scent is sold as a mood of luxury and heritage. Every shot was generated and directed with AI.",
+      ar: "فيلم منتج عمودي لعطر الفريد، بزجاجته الدهبي المتمنة. الزجاجة بتتنقل بين باب خشب منقوش، وقماش أسود ودهبي، وصحرا بالنخيل، ومجلس، وساحة تحت ضوء القمر، عشان العطر يتباع كإحساس بالفخامة والأصالة. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
+    },
+    cover: "assets/work/al-fareed/cover.webp",
+    coverAlt: { en: "The gold Al Fareed perfume bottle on stone with palm trees at sunset", ar: "زجاجة عطر الفريد الدهبي على حجر والنخيل وقت الغروب" },
+    services: [{ en: "AI product film (Higgsfield AI)", ar: "فيلم منتج بالذكاء الاصطناعي (Higgsfield AI)" }, { en: "Art direction", ar: "الإدارة الفنية" }, { en: "Video editing", ar: "المونتاج" }],
+    palette: ["#C9A24A", "#1A1410", "#6B4A2B", "#F3E6C8"],
+    sections: {
+      visual: {
+        en: "Warm gold light on dark wood, Arabic patterns and night skies, so the bottle is always the brightest thing in frame.",
+        ar: "ضوء دهبي دافي على خشب غامق ونقوش عربية وسما بالليل، عشان الزجاجة تفضل أكتر حاجة منوّرة في الكادر.",
+      },
+      role: {
+        en: "Art direction, AI image and video direction on Higgsfield AI, and the final edit.",
+        ar: "الإدارة الفنية، وإخراج الصور والفيديو بالذكاء الاصطناعي على Higgsfield AI، والمونتاج النهائي.",
+      },
+    },
+    deliverables: [
+      { en: "19-second product film (9:16)", ar: "فيلم منتج 19 ثانية (9:16)" },
+    ],
+    gallery: [
+      { type: "video", src: "assets/work/al-fareed/film.mp4", poster: "assets/work/al-fareed/cover.webp", caption: { en: "The final film (19 s, 9:16)", ar: "الفيلم النهائي (19 ثانية، 9:16)" } },
+      { src: "assets/work/al-fareed/fabric.webp", caption: { en: "Behind the carved door", ar: "ورا الباب المنقوش" } },
+      { src: "assets/work/al-fareed/hand.webp", caption: { en: "Close-up: the octagonal bottle", ar: "كلوز أب: الزجاجة المتمنة" } },
+      { src: "assets/work/al-fareed/night.webp", caption: { en: "In the majlis", ar: "في المجلس" } },
+    ],
+  },
+
   /* ---------------------------------------------------- ICON REAL ESTATE */
   {
     slug: "icon-real-estate",
