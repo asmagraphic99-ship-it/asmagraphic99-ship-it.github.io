@@ -101,8 +101,8 @@ PORTFOLIO.projects = [
   /* ------------------------------------------------------- KYU · Q GENIE */
   {
     slug: "q-genie",
-    sector: { en: "AI ad · Grocery delivery app", ar: "إعلان بالذكاء الاصطناعي · تطبيق توصيل بقالة" },
-    oneLine: { en: "A 48-second AI ad: a wish from a genie’s lamp turns into a full fridge, delivered by Q.", ar: "إعلان 48 ثانية بالذكاء الاصطناعي: أمنية من فانوس الجني تتحول لثلاجة مليانة، توصلها Q." },
+    sector: { en: "AI ad · App feature launch", ar: "إعلان بالذكاء الاصطناعي · إطلاق ميزة في التطبيق" },
+    oneLine: { en: "A 48-second AI ad that launches the AI feature in the Q app: say what you wish for, and it is ready to order.", ar: "إعلان 48 ثانية بالذكاء الاصطناعي يروّج لميزة الذكاء الاصطناعي في تطبيق Q: قول اللي نفسك فيه، ويتجهز طلبك." },
     selfInitiated: true,
     featured: false,
     category: "ai-video",
@@ -110,8 +110,8 @@ PORTFOLIO.projects = [
     title: { en: "Q · The Genie", ar: "Q · الجني" },
     client: { en: "Q, grocery delivery app", ar: "Q، تطبيق توصيل بقالة" },
     summary: {
-      en: "A second film for the Q grocery campaign. Lost in the desert, a woman finds a lamp; the genie that rises from it offers her a feast of groceries, and the wish comes true at home, where her fridge fills up through the Q app. The genie is a fantasy, Q is the real thing. Every shot was generated and directed with AI.",
-      ar: "فيلم تاني لحملة Q للبقالة. ست تايهة في الصحرا تلاقي فانوس، والجني اللي بيطلع منه يعرض عليها كل أنواع البقالة، والأمنية تتحقق في البيت لما ثلاجتها تتملي من تطبيق Q. الجني خيال، وQ هو الحقيقة. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
+      en: "An ad that promotes the AI feature in the Q grocery app. A woman in the desert finds a lamp, and the genie that rises from it turns her wish into a feast of groceries. Back home, the same thing happens for real: she tells the app’s AI what she needs, and her order is ready. The genie is the metaphor, Q’s AI is the real one. Every shot was generated and directed with AI.",
+      ar: "إعلان بيروّج لميزة الذكاء الاصطناعي في تطبيق Q للبقالة. ست في الصحرا تلاقي فانوس، والجني اللي بيطلع منه يحوّل أمنيتها لكل أنواع البقالة. وفي البيت بيحصل نفس الشيء بجد: تقول للذكاء الاصطناعي في التطبيق اللي محتاجاه، وطلبها يتجهز. الجني هو التشبيه، والذكاء الاصطناعي في Q هو الحقيقي. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
     },
     cover: "assets/work/q-genie/poster.webp",
     coverAlt: { en: "A woman in the desert at sunset beside a golden lamp releasing turquoise smoke", ar: "ست في الصحرا وقت الغروب جنب فانوس دهبي بيطلع منه دخان فيروزي" },
@@ -119,8 +119,8 @@ PORTFOLIO.projects = [
     palette: ["#E9A25B", "#2EC4C0", "#1B1B1F", "#F4F1EA"],
     sections: {
       concept: {
-        en: "“Your wish is my command.” The oldest wish story, told for groceries: the genie offers everything she could want, but the wish is only granted for real when she opens the Q app and her fridge is full.",
-        ar: "«شبيك لبيك». أقدم حكاية أمنيات، بس عن البقالة: الجني بيعرض عليها كل اللي نفسها فيه، والأمنية بتتحقق بجد لما تفتح تطبيق Q وتلاقي ثلاجتها مليانة.",
+        en: "“Your wish is my command.” An AI assistant is hard to explain in an ad, so the film borrows the oldest wish-granting story everyone already knows. The genie makes the promise of the feature instantly clear: you ask, it delivers. Then the film shows the real version, the AI inside the Q app turning a request into a ready order and a full fridge.",
+        ar: "«شبيك لبيك». صعب تشرح مساعد ذكاء اصطناعي في إعلان، فالفيلم استعار أقدم حكاية أمنيات كلنا عارفينها. الجني بيوضّح وعد الميزة في ثانية: تطلب، فيتنفّذ. وبعدين الفيلم بيوري النسخة الحقيقية، الذكاء الاصطناعي جوه تطبيق Q بيحوّل الطلب لأوردر جاهز وثلاجة مليانة.",
       },
       visual: {
         en: "Golden-hour desert and a turquoise genie that echoes Q’s teal, then a clean, bright kitchen for the real-world payoff, ending on the Q logo.",
@@ -132,13 +132,13 @@ PORTFOLIO.projects = [
       },
     },
     deliverables: [
-      { en: "48-second ad (16:9)", ar: "إعلان 48 ثانية (16:9)" },
+      { en: "48-second feature-launch ad (16:9)", ar: "إعلان 48 ثانية لإطلاق الميزة (16:9)" },
     ],
     gallery: [
       { type: "video", hero: true, src: "assets/work/q-genie/film.mp4", poster: "assets/work/q-genie/poster.webp", caption: { en: "The final ad (48 s, 16:9)", ar: "الإعلان النهائي (48 ثانية، 16:9)" } },
       { src: "assets/work/q-genie/lamp.webp", caption: { en: "01 The lamp", ar: "01 الفانوس" } },
       { src: "assets/work/q-genie/genie.webp", caption: { en: "02 Your wish is my command", ar: "02 شبيك لبيك" } },
-      { src: "assets/work/q-genie/order.webp", caption: { en: "03 The real wish: one order on Q", ar: "03 الأمنية الحقيقية: طلب واحد من Q" } },
+      { src: "assets/work/q-genie/order.webp", caption: { en: "03 The real genie: asking Q’s AI", ar: "03 الجني الحقيقي: تطلب من الذكاء الاصطناعي في Q" } },
       { src: "assets/work/q-genie/fridge.webp", caption: { en: "04 A full fridge", ar: "04 ثلاجة مليانة" } },
     ],
   },
