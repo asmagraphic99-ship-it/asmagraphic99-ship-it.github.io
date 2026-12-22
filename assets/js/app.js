@@ -288,7 +288,8 @@
 <div class="pf-badge">7+ Years<br>Experience</div>
 <aside class="pf-panel pf-left"><h3>What I Do</h3><p>Brand Identity<br>Social Media &amp; Campaigns<br>Motion &amp; AI Video<br>Packaging &amp; Print</p></aside>
 <aside class="pf-panel pf-right"><div class="pf-hi">Hi, I’m</div><div class="pf-name" id="hero-title">ASMAA<br>OTHMAN</div><h3>Professional Summary</h3><p>Senior Graphic Designer building memorable brands and scroll-stopping social presence.</p></aside>
-</div><div class="pf-stats"><div class="pf-stat"><b>7+</b><span>Years Experience</span></div><div class="pf-stat"><b>16</b><span>Projects</span></div></div>
+</div><div class="pf-old"><div class="slug">Portfolio · 2019—2026 · Saudi Arabia</div><div class="ar" lang="ar">أسماء عثمان</div><div class="role">Art Director · Senior Graphic Designer</div><p>I develop ideas into clear visual directions, brand identities and campaigns—from concept through execution.</p><p>From the idea and creative direction to execution and motion. Seven years designing for brands across Saudi Arabia, the Gulf, Egypt and Turkey.</p></div>
+<div class="pf-stats"><div class="pf-stat"><b>7+</b><span>Years Experience</span></div><div class="pf-stat"><b>16</b><span>Projects</span></div></div>
 <ul class="pf-skills"><li>◆ Brand Identity</li><li>◆ Social Media Design</li><li>◆ Motion &amp; AI Video</li><li>◆ Packaging &amp; Print</li></ul>
 <div class="pf-cta"><a href="#/work">See My Work</a><a class="ghost" href="#/contact">Start a Project</a></div>
 </section>

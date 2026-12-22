@@ -48,3 +48,9 @@
 .pf-cta a{padding:12px 22px;border-radius:999px;background:#B85F47;color:#fff;text-decoration:none;font-weight:700}
 .pf-cta a.ghost{background:transparent;border:1px solid rgba(255,255,255,.5)}
 @media(max-width:760px){.pf-stats,.pf-skills{display:none}}
+.pf-old{z-index:3;position:absolute;left:5%;bottom:34%;max-width:320px;font-family:'Source Sans 3',sans-serif;color:#EDE3D6}
+.pf-old .slug{letter-spacing:.2em;font-size:12px;text-transform:uppercase;color:#D9C6AE}
+.pf-old .ar{font-size:22px;margin:6px 0}
+.pf-old .role{font-weight:700;color:#E08B6F}
+.pf-old p{font-size:14px;line-height:1.55;margin:8px 0 0}
+@media(max-width:760px){.pf-old{display:none}}
