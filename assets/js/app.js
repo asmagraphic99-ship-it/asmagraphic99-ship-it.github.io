@@ -281,28 +281,14 @@
       title: `${L(SITE.name)} — ${L(SITE.role)}`,
       description: L(SITE.headline),
       html: `
-      <section class="wrap hero" data-tone="espresso" aria-labelledby="hero-title">
-        <div class="hero-grid">
-          <div class="hero-photo"><span class="hero-poly" aria-hidden="true"></span>${SITE.heroPhoto ? `<img src="${esc(SITE.heroPhoto)}" alt="${esc(L(SITE.name))}" fetchpriority="high" data-fallback>` : ""}</div>
-          <div class="hero-copy">
-            <p class="slug">${esc(t("portfolio"))} · <span class="accent">${num(SITE.since || "")}—${num(year)}</span> · ${esc(L(SITE.location))}</p>
-            <h1 class="hero-title" id="hero-title">
-              <span class="l1 grain">${esc(nameParts[0] || "")}</span>
-              <span class="l2 grain">${esc(nameParts.slice(1).join(" "))}</span>
-              <span class="hi" aria-hidden="true">${esc(t("hello"))}</span>
-            </h1>
-            <p class="hero-ar" lang="${other()}">${esc(otherName)}</p>
-            <p class="hero-role">${esc(L(SITE.role))}</p>
-            <p class="hero-headline">${esc(L(SITE.headline))}</p>
-            <p class="hero-intro">${esc(L(SITE.intro))}</p>
-            <div class="cta-row">
-              <a class="btn btn--proof" href="#/work">${esc(t("see_work"))} ${ARROW}</a>
-              <a class="btn" href="#/contact">${esc(t("start_project"))}</a>
-              ${SITE.cv ? `<a class="btn" href="${esc(SITE.cv)}" target="_blank" rel="noopener">${esc(t("cv"))} <span aria-hidden="true">↓</span></a>` : ""}
-            </div>
-          </div>
-        </div>
-      </section>
+      <section class="pf-hero" aria-labelledby="hero-title"><div class="pf-canvas">
+<div class="pf-top">BRAND DESIGNER &amp; ART DIRECTOR</div>
+<div class="pf-giant" aria-hidden="true">PORTFOLIO</div>
+<img class="pf-photo" src="assets/work/about/portrait-2.webp" alt="Asma Othman" fetchpriority="high">
+<div class="pf-badge">7+ Years<br>Experience</div>
+<aside class="pf-panel pf-left"><h3>What I Do</h3><p>Brand Identity<br>Social Media &amp; Campaigns<br>Motion &amp; AI Video<br>Packaging &amp; Print</p></aside>
+<aside class="pf-panel pf-right"><div class="pf-hi">Hi, I’m</div><div class="pf-name" id="hero-title">ASMAA<br>OTHMAN</div><h3>Professional Summary</h3><p>Senior Graphic Designer building memorable brands and scroll-stopping social presence.</p></aside>
+</div></section>
 
       <section class="wrap stats-band" data-tone="espresso" aria-label="${esc(t("years_exp"))}">
         <div class="stats-row">

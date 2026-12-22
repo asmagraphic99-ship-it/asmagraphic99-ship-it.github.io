@@ -23,3 +23,19 @@
   .mx-on .pf-card .crop, .mx-on .motion-tile .crop { transition: box-shadow .5s ease; }
   .mx-on .pf-card:hover .crop, .mx-on .motion-tile:hover .crop { box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
 }
+
+/* Portfolio hero (Dec 2026) */
+.pf-hero{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#3a2a20 0%,#1A1512 55%,#100D0B 100%);color:#fff}
+.pf-canvas{position:absolute;inset:0;transform-origin:50% 45%;animation:pf-zoom 6s cubic-bezier(.22,.8,.24,1) .4s both}
+@keyframes pf-zoom{from{transform:scale(2.6) translateX(6%)}to{transform:scale(1) translateX(0)}}
+.pf-top{z-index:3;position:absolute;top:5%;left:5%;letter-spacing:.35em;font-size:clamp(10px,1.4vw,15px);font-weight:700;font-family:'Source Sans 3',sans-serif}
+.pf-giant{z-index:1;position:absolute;top:16%;left:50%;transform:translateX(-50%);font-family:'Source Sans 3',sans-serif;font-size:clamp(70px,15.5vw,230px);font-weight:900;letter-spacing:-.02em;line-height:.9;white-space:nowrap;background:linear-gradient(180deg,#F3EADF,#E08B6F 55%,#B85F47);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pf-photo{z-index:2;position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:min(72svh,760px);aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:220px 220px 0 0;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.pf-panel{z-index:3;position:absolute;width:min(300px,32vw);padding:18px 20px;border:1px solid rgba(255,255,255,.35);border-radius:18px;background:rgba(255,255,255,.07);backdrop-filter:blur(8px);font-family:'Source Sans 3',sans-serif}
+.pf-panel h3{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#E08B6F;margin:0 0 8px}
+.pf-panel p{font-size:14px;line-height:1.55;color:#EDE3D6;margin:0}
+.pf-left{left:5%;bottom:12%}.pf-right{right:5%;bottom:16%}
+.pf-hi{font-family:'Allura',cursive;font-size:34px;color:#D9C6AE}
+.pf-name{font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:700;line-height:1.05;margin:4px 0 10px}
+.pf-badge{z-index:3;position:absolute;right:31%;bottom:52%;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:800;font-size:14px;background:#B85F47;color:#fff;font-family:'Source Sans 3',sans-serif}
+@media(max-width:760px){.pf-panel{display:none}.pf-photo{height:66svh}.pf-giant{top:22%}.pf-badge{right:6%;bottom:58%}}
