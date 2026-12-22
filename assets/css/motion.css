@@ -54,3 +54,17 @@
 .pf-old .role{font-weight:700;color:#E08B6F}
 .pf-old p{font-size:14px;line-height:1.55;margin:8px 0 0}
 @media(max-width:760px){.pf-old{display:none}}
+/* panels sequential reveal */
+.pf-canvas{animation:pf-zoom2 5s cubic-bezier(.22,.8,.24,1) .3s both}
+@keyframes pf-zoom2{from{transform:scale(2.2)}to{transform:scale(1)}}
+@keyframes pf-in{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+.pf-top{animation:pf-in .8s .6s both}
+.pf-photo{animation:pf-in 1.2s .8s both}
+.pf-right{animation:pf-in .9s 1.6s both}
+.pf-left{animation:pf-in .9s 2.4s both}
+.pf-stats{animation:pf-in .9s 3s both}
+.pf-skills li{animation:pf-in .7s both}
+.pf-skills li:nth-child(1){animation-delay:3.4s}.pf-skills li:nth-child(2){animation-delay:3.7s}.pf-skills li:nth-child(3){animation-delay:4s}.pf-skills li:nth-child(4){animation-delay:4.3s}
+.pf-badge{animation:pf-in .8s 4.6s both}
+.pf-old{animation:pf-in .9s 5s both}
+.pf-cta{animation:pf-in .9s 5.6s both}
