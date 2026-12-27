@@ -471,7 +471,7 @@
           ${gTitle(L(p.title), alt !== L(p.title) ? alt : "", "h1")}
           ${p.selfInitiated ? `<p class="self-note"><span class="slug accent">${esc(t("self_initiated"))}</span> <span>${esc(t("self_initiated_note"))}</span></p>` : ""}
           <p class="lead">${esc(L(p.summary))}</p>
-          <fieldset class="box"><legend>${esc(t("project_info"))}</legend>
+          <fieldset class="box"><legend>${esc(p.infoTitle ? L(p.infoTitle) : t("project_info"))}</legend>
             <dl class="meta-grid">
               <div><dt class="slug">${esc(t(p.selfInitiated ? "brand" : "client"))}</dt><dd>${esc(L(p.client))}${p.selfInitiated ? `<br><span class="muted">${esc(t("self_initiated"))}</span>` : ""}</dd></div>
               <div><dt class="slug">${esc(t("category"))}</dt><dd>${esc(catName(p.category))}</dd></div>
