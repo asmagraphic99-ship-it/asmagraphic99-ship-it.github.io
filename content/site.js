@@ -13,7 +13,7 @@ PORTFOLIO.site = {
 
   // The website address after you publish it (used for social sharing previews).
   // Example for GitHub Pages: "https://your-username.github.io"
-  url: "",
+  url: "https://asmagraphic99-ship-it.github.io/",
 
   // ---- Contact --------------------------------------------------------------
   email: "asmastudio33@gmail.com",

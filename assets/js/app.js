@@ -607,7 +607,7 @@
       description: t("contact_intro"),
       html: `
       <section class="wrap page-head" data-tone="espresso">
-        <p class="slug">${esc(L(SITE.location))} · <span dir="ltr">21.54°N 39.17°E</span></p>
+        <p class="slug">${esc(L(SITE.location))}</p>
         ${gTitle(t("contact_title_big"), uiOther("contact_title_big"), "h1")}
         <p class="lead muted">${esc(t("contact_intro"))}</p>
         <p class="now-line avail"><span class="dot" aria-hidden="true"></span>${esc(t("availability"))}</p>

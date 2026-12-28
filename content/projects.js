@@ -970,11 +970,26 @@ PORTFOLIO.projects = [
     coverAlt: { en: "ICON 19, 20 and 21 printed brochures", ar: "بروشورات ايكون 19 و20 و21 المطبوعة" },
     services: [{ en: "Company profiles", ar: "ملفات تعريفية" }, { en: "Brochures", ar: "بروشورات" }, { en: "Catalogs & booklets", ar: "كتالوجات وكتيبات" }, { en: "Packaging", ar: "تغليف" }],
     sections: {
-      brief: { en: "", ar: "" },
-      concept: { en: "", ar: "" },
-      strategy: { en: "", ar: "" },
-      visual: { en: "", ar: "" },
-      development: { en: "", ar: "" },
+      brief: {
+        en: "Print for different clients, each with its own job: a company profile and project brochures for ICON Real Estate, an agenda booklet for the CAE Conference 2025, a fabric catalog for Africa Collection, a landscape architecture portfolio, and tin packaging concepts for WED Sweets. Whatever the piece, it has to work in the hand, where people read slowly and keep what is useful.",
+        ar: "مطبوعات لعملاء مختلفين وكل قطعة ليها شغلها: ملف تعريفي وبروشورات مشاريع لايكون العقارية، وكتيّب أجندة لمؤتمر CAE 2025، وكتالوج أقمشة لـ Africa Collection، وبورتفوليو معماري لتنسيق المواقع، ومقترحات علب معدنية لود سويتس. وفي كل الحالات القطعة لازم تشتغل وهي في الإيد، لأن المطبوع بيتقري على مهل وبيتخزن.",
+      },
+      concept: {
+        en: "One message leads, and the details stay easy to find. A profile opens with who the company is before it lists services, a brochure sells the project on the outside and keeps the floor plans inside, and a catalog starts with its introduction and colour palette before the fabrics. The reader always knows where they are and what comes next.",
+        ar: "رسالة واحدة بتقود، والتفاصيل سهلة تتوجد. الملف التعريفي بيعرّف الشركة قبل ما يسرد خدماتها، والبروشور بيبيع المشروع من بره وبيخلي المخططات جوه، والكتالوج بيبدأ بالمقدمة ولوحة الألوان قبل الأقمشة. القارئ طول الوقت عارف هو فين وإيه اللي جاي بعده.",
+      },
+      strategy: {
+        en: "The structure follows how each piece is used. ICON 19, 20 and 21 read as one family of tri-fold brochures, the conference agenda is built around its front and back covers, and the landscape portfolio moves from cover to contents to project opener. For WED Sweets, five tin directions were designed side by side, so the client could compare one idea against another before choosing.",
+        ar: "البنية ماشية ورا طريقة استخدام كل قطعة. بروشورات ايكون 19 و20 و21 بتتقري كعيلة واحدة من البروشورات ثلاثية الطي، وأجندة المؤتمر مبنية حوالين غلافها الأمامي والخلفي، والبورتفوليو المعماري بيتحرك من الغلاف للمحتوى لافتتاحية المشروع. ولود سويتس اتعملت خمسة اتجاهات للعلبة جنب بعض، عشان العميل يقارن فكرة بفكرة قبل ما يختار.",
+      },
+      visual: {
+        en: "Each client keeps its own world. The WED Sweets tins draw on Najdi ornament and Diriyah's mud-brick houses, from a circular sun motif to a lid treated as a carved Najdi door. The ICON pieces sit together as a set, and the Africa Collection catalog gives its colour palette a page of its own, so the fabrics that follow are read against it.",
+        ar: "كل عميل محتفظ بعالمه. علب ود سويتس واخدة من النقوش النجدية وبيوت الطين في الدرعية، من زخرفة شمس دائرية لغطاء متعامل كأنه باب نجدي منقوش. وقطع ايكون قاعدة مع بعض كمجموعة واحدة، وكتالوج Africa Collection مدي لوحة ألوانه صفحة لوحدها، فالأقمشة اللي بعدها بتتقري على أساسها.",
+      },
+      development: {
+        en: "Every piece was built as spreads and surfaces, not single pages: open profile spreads, brochure outsides against their insides, agenda covers front and back, and contents pages that set up what follows. The five tin concepts were finished to the same level, so the comparison between them stayed about the idea, not the polish.",
+        ar: "كل قطعة اتبنت صفحات متقابلة وأسطح، مش صفحة لوحدها: صفحات الملف التعريفي المفتوحة، ووش البروشور قصاد ضهره من جوه، وغلاف الأجندة من قدام ومن ورا، وصفحات محتوى بتمهد للي بعدها. ومقترحات العلب الخمسة اتخلصت لنفس المستوى، عشان المقارنة بينهم تفضل على الفكرة مش على درجة التشطيب.",
+      },
     },
     deliverables: [
       { en: "Company profile", ar: "ملف تعريفي" },
@@ -1067,12 +1082,20 @@ PORTFOLIO.projects = [
     sections: {
       brief: { en: "Each mark is a self-set challenge for a different kind of brand, from a hotel to a dog shelter.", ar: "كل شعار تحدي حطيته لنفسي لنوع مختلف من العلامات، من فندق لحد ملجأ للكلاب." },
       concept: { en: "One idea per mark: a symbol or letterform that captures the brand's purpose and still works at small sizes.", ar: "فكرة واحدة لكل شعار: رمز أو حرف يلخّص هدف العلامة ويعمل في المقاسات الصغيرة." },
-      strategy: { en: "", ar: "" },
+      strategy: {
+        en: "Because the industries keep changing, the discipline stays the same: find the one idea that belongs to that brand, and let nothing else into the mark. Hospitality, beauty, mobility and marketing each get a different answer, but every mark has to survive at small sizes, where decoration falls away and only the idea is left.",
+        ar: "القطاعات بتتغير، فالقاعدة ثابتة: ألاقي الفكرة الواحدة اللي تخص العلامة دي، ومادخلش حاجة تانية في الشعار. الضيافة والتجميل والتنقل والتسويق كل واحد واخد إجابة مختلفة، بس كل شعار لازم يعيش في المقاسات الصغيرة، لما الزخرفة تقع ومايفضلش غير الفكرة.",
+      },
       visual: { en: "Shown here in one colour on black, so the drawing of each mark speaks for itself.", ar: "معروضة هنا بلون واحد على أسود، عشان رسمة كل شعار تتكلم عن نفسها." },
-      development: { en: "", ar: "" },
+      development: {
+        en: "Each mark was reduced to its essential symbol or letterform, then the set was gathered into one grid in cream on black. Seeing them together, at the same size and in one colour, is the honest test: a mark that still reads clearly next to eleven others is doing its job.",
+        ar: "كل شعار اتلخص في رمزه أو حرفه الأساسي، وبعدين المجموعة اتجمعت في شبكة واحدة بالكريمي على الأسود. وإنهم يتشافوا مع بعض، بنفس المقاس وبلون واحد، ده الاختبار الصادق: الشعار اللي لسه بيتقري بوضوح جنب حداشر غيره يبقى عامل شغله.",
+      },
     },
     deliverables: [{ en: "12 logos", ar: "12 شعارًا" }],
-    gallery: [],
+    gallery: [
+      { src: "assets/work/logo-collection/cover.webp", wide: true, caption: { en: "Grid of twelve logos in cream on black", ar: "شبكة من اثني عشر شعارًا بالكريمي على الأسود" } },
+    ],
   },
 
 ];
