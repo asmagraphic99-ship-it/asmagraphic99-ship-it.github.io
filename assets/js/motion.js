@@ -19,7 +19,7 @@
     { sel: ".g-title .g-alt", fx: "fade" },
     { sel: ".lead, .pull, .case-intro", fx: "fade" },
     { sel: ".svc", fx: "card" },
-    { sel: ".pf-card, .work-item, .motion-tile, .post-card, .case-gallery figure, .gallery figure", fx: "fly" },
+    { sel: ".pf-card, .work-item, .motion-grid .motion-tile, .post-card, .case-gallery figure, .gallery figure", fx: "fly" },
     { sel: ".ai-tools li", fx: "scatter" },
     { sel: ".stat", fx: "pop" },
     { sel: ".xp-row", fx: "slide" },
@@ -27,6 +27,7 @@
     { sel: ".contact-band h2, .big-email", fx: "fade" },
   ];
 
+  let running = false;
   let items = [];
   let hero = null;
   let marquee = null;
@@ -55,12 +56,12 @@
         items.push({ el, fx: g.fx, i: sib, seed: Math.sin((sib + 1) * 12.9898) });
       });
     });
-    const h = main.querySelector(".hero");
+    const h = main.querySelector(".hero-ad");
     hero = h ? {
       el: h,
       photo: h.querySelector(".hero-photo"),
-      l1: h.querySelector(".hero-title .l1"),
-      l2: h.querySelector(".hero-title .l2"),
+      l1: h.querySelector(".hero-word .w1"),
+      l2: h.querySelector(".hero-word .w2"),
       copy: h.querySelector(".hero-copy"),
     } : null;
     marquee = main.querySelector(".marquee-track");
@@ -76,6 +77,7 @@
       const cx = docLeft(it.el) + it.el.offsetWidth / 2;
       it.side = clamp((cx - vw / 2) / (vw / 2), -1, 1); // -1 left … 1 right
     });
+    if (typeof wake === "function") wake();
   }
 
   // Smoothed scroll for a soft, cinematic feel.
@@ -147,21 +149,24 @@
     // Hero: the photo pushes toward you and the name splits apart as you scroll away.
     if (hero && sy < vh * 1.5) {
       const q = clamp(sy / (hero.el.offsetHeight || vh), 0, 1);
-      const dir = isRTL() ? -1 : 1;
       if (hero.photo) {
-        hero.photo.style.transform = `translate3d(0, ${q * 60}px, 0) scale(${1 + q * 0.22})`;
+        hero.photo.style.transform = `translate3d(0, ${q * 60}px, 0) scale(${1 + q * 0.08})`;
         hero.photo.style.opacity = 1 - q * 0.7;
       }
-      if (hero.l1) hero.l1.style.transform = `translate3d(${-dir * q * 12}vw, 0, 0)`;
-      if (hero.l2) hero.l2.style.transform = `translate3d(${dir * q * 12}vw, 0, 0)`;
+      if (hero.l1) hero.l1.style.transform = `translate3d(${-q * 8}vw, 0, 0)`;
+      if (hero.l2) hero.l2.style.transform = `translate3d(${q * 8}vw, 0, 0)`;
       if (hero.copy) { const b = clamp((q - 0.55) / 0.45, 0, 1); hero.copy.style.filter = b > 0.01 ? `blur(0px)` : ""; }
     }
 
     // Brand names lean into the scroll speed.
     if (marquee) marquee.style.setProperty("--mx-skew", clamp(-vel * 0.25, -12, 12).toFixed(2) + "deg");
 
+    // Rest when nothing moves, so the page stays light on phones and batteries.
+    if (sy === target && Math.abs(vel) < 0.02) { running = false; return; }
     requestAnimationFrame(frame);
   }
+  function wake() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  addEventListener("scroll", wake, { passive: true });
 
   let tCollect = null, tMeasure = null;
   const reMeasure = () => { clearTimeout(tMeasure); tMeasure = setTimeout(measure, 120); };
@@ -171,5 +176,5 @@
   if ("ResizeObserver" in window) new ResizeObserver(reMeasure).observe(main);
 
   collect();
-  requestAnimationFrame(frame);
+  wake();
 })();

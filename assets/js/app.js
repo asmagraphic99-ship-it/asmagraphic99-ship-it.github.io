@@ -65,9 +65,13 @@
   }
 
   /* ------------------------------------------------------------- Pieces */
+  // The "self-initiated" label shows on the AI films only.
+  const tagSelf = (p) => p.selfInitiated && p.category === "ai-video";
+  const whoLine = (p) => (p.category === "ai-video" ? [tagSelf(p) ? t("self_initiated") : "", t("ai_made")].filter(Boolean).join(" · ") : L(p.sector));
   const ICON_REG =
     '<svg class="reg-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 1.5v21M1.5 12h21" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg>';
   const ARROW = '<span class="arrow" aria-hidden="true">→</span>';
+  const ARROW_BACK = '<span class="arrow" aria-hidden="true">←</span>';
   const ARROW_UP = '<span class="arrow" aria-hidden="true">↗</span>';
 
   function img(src, alt, extra = "") {
@@ -96,20 +100,18 @@
     </div>`;
   }
 
-  function workCard(p, opts = {}) {
-    const { cls = "", ratio = "ratio-32", headingTag = "h3" } = opts;
-    const n = projectIndex(p);
-    const alt = L(p.title, other());
-    const meta = [p.sector ? L(p.sector) : catName(p.category), p.selfInitiated ? t("self_initiated") : ""].filter(Boolean).map(esc).join(" · ");
+  function workCard(p) {
+    const size = (SITE.cards || {})[p.slug];
+    const [w, h] = size || [4, 3];
+    const pic = size
+      ? `<img src="assets/cards/${esc(p.slug)}.webp" width="${w}" height="${h}" alt="${esc(L(p.coverAlt))}" loading="lazy" decoding="async" data-fallback>`
+      : img(p.cover, L(p.coverAlt));
     return `
-      <a class="work-item ${cls}" href="#/work/${esc(p.slug)}" data-reveal>
-        <div class="fig crop"><div class="media ${ratio}">${img(p.cover, L(p.coverAlt))}</div></div>
-        <div class="cap">
-          <p class="slug"><span class="accent">${num(pad(n))}</span> — ${meta}</p>
-          <${headingTag}><span>${esc(L(p.title))}</span>${alt && alt !== L(p.title) ? `<span class="alt" lang="${other()}" dir="auto">${esc(alt)}</span>` : ""}</${headingTag}>
-          ${opts.summary ? (p.oneLine ? `<p>${esc(L(p.oneLine))}</p>${(p.services || []).length ? `<ul class="tags">${p.services.slice(0, 3).map((x) => `<li>${esc(L(x))}</li>`).join("")}</ul>` : ""}` : `<p>${esc(L(p.summary))}</p>`) : ""}
-          ${opts.link ? `<span class="text-link">${esc(t("view_case"))} ${ARROW}</span>` : ""}
-        </div>
+      <a class="wk ${w > h ? "is-wide" : "is-tall"}" href="#/work/${esc(p.slug)}" style="--r:${(w / h).toFixed(4)}">
+        <div class="crop"><div class="media" style="aspect-ratio:${w} / ${h}">${pic}</div></div>
+        <h2>${esc(L(p.title))}</h2>
+        <p class="who">${esc(whoLine(p))}</p>
+        <p class="line">${esc(L(p.oneLine))}</p>
       </a>`;
   }
 
@@ -127,11 +129,13 @@
   }
 
   // One tile per video: plays silently while on screen, opens the motion page.
-  function videoTile(p, g) {
+  function videoTile(p, g) { // sits in the sideways strip on the home page
     const cap = p.category === "ai-video" ? L(p.title) : (L(g.caption || {}) || L(p.title));
+    const pv = (SITE.videoPreviews || {})[g.src];
+    const clip = pv ? `assets/previews/${pv}.mp4` : g.src, still = pv ? `assets/previews/${pv}.webp` : (g.poster || p.cover);
     return `
-      <a class="motion-tile" href="#/work/${esc(p.slug)}" data-reveal>
-        <div class="crop"><div class="media ratio-916"><video src="${esc(g.src)}" poster="${esc(g.poster || p.cover)}" muted loop playsinline preload="none" data-autoplay aria-label="${esc(cap)}"></video><span class="play-tag">▶ ${esc(t("reel"))}</span></div></div>
+      <a class="motion-tile" href="#/work/${esc(p.slug)}">
+        <div class="crop"><div class="media ratio-916"><video src="${esc(clip)}" poster="${esc(still)}" muted loop playsinline preload="none" data-autoplay aria-label="${esc(cap)}"></video><span class="play-tag">▶ ${esc(t(p.category === "ai-video" ? "ai_film" : "reel"))}</span></div></div>
         <div class="cap"><p class="slug"><span class="accent">${esc(L(p.client))}</span></p><h3>${esc(cap)}</h3></div>
       </a>`;
   }
@@ -158,7 +162,9 @@
 
   /* --------------------------------------------------------- Header/nav */
   const NAV = [
-    { href: "#/work", key: "nav_work", match: /^\/work/ },
+    { href: "#/", key: "nav_home", match: /^\/$/ },
+    { href: "#/work", key: "nav_work", match: /^\/work(?!\/motion-editing)/ },
+    { href: "#/work/motion-editing", key: "nav_motion", match: /^\/work\/motion-editing/ },
     { href: "#/about", key: "nav_about", match: /^\/about/ },
     POSTS.length && { href: "#/journal", key: "nav_journal", match: /^\/journal/ },
     { href: "#/contact", key: "nav_contact", match: /^\/contact/ },
@@ -186,9 +192,15 @@
       </div>
       <nav class="wrap" aria-label="Mobile">${navLinks(path)}</nav>
       <div class="wrap menu-foot">
+        ${waLink() ? `<a class="btn btn--proof" href="${esc(waLink())}" target="_blank" rel="noopener">${esc(t("whatsapp_me"))}</a>` : ""}
+        ${(SITE.links || {}).behance ? `<a class="btn" href="${esc(SITE.links.behance)}" target="_blank" rel="noopener">Behance ${ARROW_UP}</a>` : ""}
         <a class="slug" href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a>
         <span class="slug">${esc(L(SITE.location))}</span>
       </div>`;
+  }
+  function waLink() {
+    const base = (SITE.links || {}).whatsapp;
+    return base ? `${base}?text=${encodeURIComponent(t("whatsapp_text"))}` : "";
   }
   let lastFocus = null;
   function openMenu() {
@@ -241,21 +253,9 @@
 
   /* --------------------------------------------------------------- Pages */
   function pageHome() {
-    const featured = PROJECTS.filter((p) => p.featured);
-    const nameParts = L(SITE.name).split(" ");
-    const otherName = L(SITE.name, other());
     const year = new Date().getFullYear();
     const yearsExp = SITE.since ? year - SITE.since : 0;
 
-    function pfCard(p) {
-      return `
-      <a class="pf-card" href="#/work/${esc(p.slug)}" data-reveal>
-        <div class="crop"><div class="media ratio-43">${img(p.cover, L(p.coverAlt))}</div>
-          <div class="pf-cap"><h3>${esc(L(p.title))}</h3><p>${esc(p.selfInitiated ? t("self_initiated") : L(p.client))}</p></div>
-        </div>
-        ${cardInfo(p)}
-      </a>`;
-    }
     function xpSection() {
       const xp = SITE.experience || [];
       if (!xp.length) return "";
@@ -273,6 +273,25 @@
         </div>
       </section>`;
     }
+    // The giant hero words, one span per letter so each letter can move and change weight.
+    const word = (w, cls, from) => `<span class="${cls}" aria-hidden="true">${[...w].map((c, i) => `<span class="ch grain" style="--i:${from + i}">${c}</span>`).join("")}</span>`;
+    const ring = (SITE.homeRing || []).map((sl) => PROJECTS.find((p) => p.slug === sl)).filter(Boolean);
+    // The big cases that open the work section: picture + the idea behind it (set in content/site.js).
+    const leads = (SITE.homeLeads || []).map((x) => ({ ...x, p: PROJECTS.find((p) => p.slug === x.slug) })).filter((x) => x.p);
+    function leadCase({ p, image, phone, idea }) {
+      return `
+      <a class="lead-case" href="#/work/${esc(p.slug)}">
+        <div class="crop"><div class="media">${phone ? `<picture><source media="(max-width: 900px)" srcset="${esc(phone)}">${img(image, L(p.coverAlt))}</picture>` : img(image || p.cover, L(p.coverAlt))}</div></div>
+        <div class="lead-copy">
+          <h3>${esc(L(p.title))}</h3>
+          <p class="who">${esc(whoLine(p))}</p>
+          <p class="idea"><b>${esc(t("s_concept"))}</b>${esc(L(idea) || L(p.oneLine))}</p>
+          <ul class="tags">${(p.services || []).slice(0, 3).map((x) => `<li>${esc(L(x))}</li>`).join("")}</ul>
+          <span class="text-link">${esc(t("view_case"))} ${ARROW}</span>
+        </div>
+      </a>`;
+    }
+    const infoProject = PROJECTS.find((p) => p.slug === "infographics");
     const motionProjects = PROJECTS.filter((p) => p.category === "motion" || p.category === "ai-video");
     const counts = Object.keys(CATS).map((k) => ({ k, n: PROJECTS.filter((p) => p.category === k).length })).filter((c) => c.n);
     const about = (SITE.about && SITE.about[lang]) || [];
@@ -281,36 +300,56 @@
       title: `${L(SITE.name)} — ${L(SITE.role)}`,
       description: L(SITE.headline),
       html: `
-      <section class="wrap hero" data-tone="espresso" aria-labelledby="hero-title">
-        <div class="hero-grid">
-          <div class="hero-photo"><span class="hero-poly" aria-hidden="true"></span>${SITE.heroPhoto ? `<img src="${esc(SITE.heroPhoto)}" alt="${esc(L(SITE.name))}" fetchpriority="high" data-fallback>` : ""}</div>
+      <section class="hero-ad" data-tone="espresso" aria-labelledby="hero-title">
+        <h1 class="hero-word" id="hero-title" lang="en" dir="ltr" aria-label="${esc(L(SITE.name))}">${word("Asma", "w1", 0)} ${word("Othman", "w2", 4)}</h1>
+        <div class="hero-photo"><span class="hero-poly" aria-hidden="true"></span>${SITE.heroPhoto ? `<img src="${esc(SITE.heroPhoto)}" width="1000" height="1168" alt="${esc(L(SITE.name))}" fetchpriority="high" data-fallback>` : ""}</div>
+        <div class="wrap hero-row">
           <div class="hero-copy">
-            <p class="slug">${esc(t("portfolio"))} · <span class="accent">${num(SITE.since || "")}—${num(year)}</span> · ${esc(L(SITE.location))}</p>
-            <h1 class="hero-title" id="hero-title">
-              <span class="l1 grain">${esc(nameParts[0] || "")}</span>
-              <span class="l2 grain">${esc(nameParts.slice(1).join(" "))}</span>
-              <span class="hi" aria-hidden="true">${esc(t("hello"))}</span>
-            </h1>
-            <p class="hero-ar" lang="${other()}">${esc(otherName)}</p>
+            <p class="hero-hi">${esc(lang === "ar" ? `${t("hello")} ${L(SITE.name)}` : `${t("hello")} Asma`)}</p>
             <p class="hero-role">${esc(L(SITE.role))}</p>
             <p class="hero-headline">${esc(L(SITE.headline))}</p>
-            <p class="hero-intro">${esc(L(SITE.intro))}</p>
             <div class="cta-row">
               <a class="btn btn--proof" href="#/work">${esc(t("see_work"))} ${ARROW}</a>
               <a class="btn" href="#/contact">${esc(t("start_project"))}</a>
-              ${SITE.cv ? `<a class="btn" href="${esc(SITE.cv)}" target="_blank" rel="noopener">${esc(t("cv"))} <span aria-hidden="true">↓</span></a>` : ""}
             </div>
+            <p class="now-line"><span class="dot" aria-hidden="true"></span>${esc(t("availability"))}</p>
           </div>
         </div>
       </section>
 
-      <section class="wrap stats-band" data-tone="espresso" aria-label="${esc(t("years_exp"))}">
-        <div class="stats-row">
-          ${yearsExp > 0 ? `<span class="stat"><b class="grain">+${num(yearsExp)}</b><span class="slug">${esc(t("years_exp"))}</span></span>` : ""}
-          <span class="stat"><b class="grain">${num(PROJECTS.length)}</b><span class="slug">${esc(t("projects_label"))}</span></span>
-          <span class="stat"><b class="grain">${num(counts.length)}</b><span class="slug">${esc(t("stat_disciplines"))}</span></span>
+      <section class="wrap section" data-tone="copper" aria-labelledby="sel-title">
+        <div class="section-head">
+          ${gTitle(t("selected_work"), uiOther("selected_work"), "h2", "sel-title")}
         </div>
+        <p class="lead muted sel-lead">${esc(t("sel_lead"))}</p>
+        <nav class="filters-wrap home-cats" aria-label="${esc(t("filter_label"))}"><div class="filters">${counts.map((c) => `<a href="#/work?c=${esc(c.k)}">${esc(catName(c.k))} <span class="n">${num(c.n)}</span></a>`).join("")}</div></nav>
+        <div class="leads">${leads.map(leadCase).join("")}</div>
+        ${ring.length ? `<div class="ring" dir="ltr">
+          <div class="ring-stage"><div class="ring-spin">${ring.map((p) => `<a class="ring-card" href="#/work/${esc(p.slug)}" draggable="false" data-title="${esc(L(p.title))}" data-sub="${esc(whoLine(p))}"><img src="assets/thumbs/${esc(p.slug)}.webp" width="660" height="880" alt="${esc(L(p.title))}" loading="lazy" decoding="async" draggable="false"></a>`).join("")}</div></div>
+          <div class="ring-bar">
+            <button class="btn" type="button" data-ring="-1" aria-label="${esc(t("prev"))}"><span aria-hidden="true">←</span></button>
+            <p class="ring-now" dir="auto"><b>${esc(L(ring[0].title))}</b><span>${esc(t("ring_hint"))}</span></p>
+            <button class="btn" type="button" data-ring="1" aria-label="${esc(t("next"))}"><span aria-hidden="true">→</span></button>
+          </div>
+        </div>` : ""}
+        <div class="center-cta"><a class="btn btn--proof" href="#/work">${esc(t("view_all"))} (${num(PROJECTS.length)}) ${ARROW}</a></div>
       </section>
+
+      ${infoProject ? `
+      <section class="wrap section" data-tone="espresso" aria-labelledby="info-title">
+        <div class="section-head">${gTitle(L(infoProject.title), L(infoProject.title, other()), "h2", "info-title")}<a class="text-link" href="#/work/infographics">${esc(t("view_all"))} ${ARROW}</a></div>
+        <p class="lead muted sel-lead">${esc(t("info_lead"))}</p>
+        <div class="motion-strip posters" tabindex="0" role="group" aria-label="${esc(L(infoProject.title))}">${infoProject.gallery.map((g) => `<a class="poster" href="#/work/infographics"><img src="${esc(g.src.replace("assets/work/infographics/", "assets/posters/"))}" width="600" height="1067" alt="${esc(L(g.caption))}" loading="lazy" decoding="async"><span>${esc(L(g.caption))}</span></a>`).join("")}</div>
+        <div class="strip-nav"><button class="btn" type="button" data-strip="-1" aria-label="${esc(t("prev"))}">${ARROW_BACK}</button><button class="btn" type="button" data-strip="1" aria-label="${esc(t("next"))}">${ARROW}</button></div>
+      </section>` : ""}
+
+      ${motionProjects.length ? `
+      <section class="wrap section" data-tone="olive" aria-labelledby="motion-title">
+        <div class="section-head">${gTitle(t("motion_title"), uiOther("motion_title"), "h2", "motion-title")}<a class="text-link" href="#/work/${esc((motionProjects.find((p) => p.category === "motion") || motionProjects[0]).slug)}">${esc(t("view_all"))} ${ARROW}</a></div>
+        <p class="lead muted" style="margin-top:-24px;margin-bottom:clamp(32px,4vw,56px)">${esc(t("motion_lead"))}</p>
+        <div class="motion-strip" tabindex="0" role="group" aria-label="${esc(t("motion_title"))}">${motionProjects.flatMap((p) => (p.gallery || []).filter((g) => g.type === "video").map((g) => videoTile(p, g))).join("")}</div>
+        <div class="strip-nav"><button class="btn" type="button" data-strip="-1" aria-label="${esc(t("prev"))}">${ARROW_BACK}</button><button class="btn" type="button" data-strip="1" aria-label="${esc(t("next"))}">${ARROW}</button></div>
+      </section>` : ""}
 
       <section class="wrap section" data-tone="espresso" aria-labelledby="svc-title">
         <div class="section-head">${gTitle(t("services_title"), uiOther("services_title"), "h2", "svc-title")}</div>
@@ -324,22 +363,6 @@
           <ul class="ai-tools">${["ChatGPT", "Higgsfield AI", "Adobe Firefly", "Midjourney", "Microsoft Copilot", "Canva AI"].map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
         </div>
       </section>
-
-      <section class="wrap section" data-tone="copper" aria-labelledby="sel-title">
-        <div class="section-head">
-          ${gTitle(t("selected_work"), uiOther("selected_work"), "h2", "sel-title")}
-        </div>
-        <p class="lead muted sel-lead">${esc(t("sel_lead"))}</p>
-        <div class="pf-grid">${featured.map(pfCard).join("") || `<p class="empty">${esc(t("gallery_empty"))}</p>`}</div>
-        <div class="center-cta"><a class="btn btn--proof" href="#/work">${esc(t("view_all"))} (${num(PROJECTS.length)}) ${ARROW}</a></div>
-      </section>
-
-      ${motionProjects.length ? `
-      <section class="wrap section" data-tone="olive" aria-labelledby="motion-title">
-        <div class="section-head">${gTitle(t("motion_title"), uiOther("motion_title"), "h2", "motion-title")}<a class="text-link" href="#/work/${esc((motionProjects.find((p) => p.category === "motion") || motionProjects[0]).slug)}">${esc(t("view_all"))} ${ARROW}</a></div>
-        <p class="lead muted" style="margin-top:-24px;margin-bottom:clamp(32px,4vw,56px)">${esc(t("motion_lead"))}</p>
-        <div class="motion-grid">${motionProjects.flatMap((p) => (p.gallery || []).filter((g) => g.type === "video").map((g) => videoTile(p, g))).join("")}</div>
-      </section>` : ""}
 
       ${xpSection()}
 
@@ -357,7 +380,12 @@
             ${gTitle(t("about_title_big"), uiOther("about_title_big"), "h2", "about-title")}
             <p class="lead">${esc(about[0] || "")}</p>
             ${SITE.quote ? `<blockquote class="pull">${esc(L(SITE.quote))}</blockquote>` : ""}
-            <a class="text-link" href="#/about">${esc(t("more_about"))} ${ARROW}</a>
+        <div class="stats-row">
+          ${yearsExp > 0 ? `<span class="stat"><b class="grain">+${num(yearsExp)}</b><span class="slug">${esc(t("years_exp"))}</span></span>` : ""}
+          <span class="stat"><b class="grain">${num(PROJECTS.length)}</b><span class="slug">${esc(t("projects_label"))}</span></span>
+          <span class="stat"><b class="grain">${num(counts.length)}</b><span class="slug">${esc(t("stat_disciplines"))}</span></span>
+        </div>
+            <div class="cta-row"><a class="btn" href="#/about">${esc(t("more_about"))} ${ARROW}</a>${SITE.cv ? `<a class="btn" href="${esc(SITE.cv)}" target="_blank" rel="noopener">${esc(t("cv"))} <span aria-hidden="true">↓</span></a>` : ""}</div>
           </div>
         </div>
       </section>
@@ -382,6 +410,8 @@
             <h2 id="cta-title">${esc(t("contact_big"))}</h2>
             <div><a class="big-email" href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a></div>
             <div class="contact-actions">
+              ${waLink() ? `<a class="btn btn--proof" href="${esc(waLink())}" target="_blank" rel="noopener">${esc(t("whatsapp_me"))}</a>` : ""}
+              ${(SITE.links || {}).behance ? `<a class="btn" href="${esc(SITE.links.behance)}" target="_blank" rel="noopener">Behance ${ARROW_UP}</a>` : ""}
               <button class="btn" type="button" data-copy="${esc(SITE.email)}">${esc(t("copy_email"))}</button>
               <span class="muted">${esc(t("contact_lead"))}</span>
             </div>
@@ -396,12 +426,9 @@
     const keys = Object.keys(CATS).filter((k) => PROJECTS.some((p) => p.category === k));
     const btn = (k, label, n) =>
       `<button type="button" data-filter="${esc(k)}" aria-pressed="${k === active}">${esc(label)} <span class="n">${num(pad(n))}</span></button>`;
-    // alternate 7/5 and 5/7 column spans so rows stay asymmetric but balanced
-    const items = list.map((p, i) => {
-      const row = Math.floor(i / 2), first = i % 2 === 0;
-      const wide = (row % 2 === 0) === first;
-      return workCard(p, { cls: wide ? "w7" : `w5 ${first ? "" : "drop"}`, ratio: wide ? "ratio-43" : "ratio-45", headingTag: "h2", summary: true });
-    }).join("");
+    const order = Object.keys(SITE.cards || {});
+    const rank = (p) => { const i = order.indexOf(p.slug); return i < 0 ? 999 : i; };
+    const items = [...list].sort((a, b) => rank(a) - rank(b)).map(workCard).join("");
     return {
       title: `${t("nav_work")} — ${L(SITE.name)}`,
       description: `${L(SITE.name)}: ${Object.keys(CATS).map((k) => catName(k)).join(", ")}.`,
@@ -416,7 +443,7 @@
           ${btn("all", t("filter_all"), PROJECTS.length)}
           ${keys.map((k) => btn(k, catName(k), PROJECTS.filter((p) => p.category === k).length)).join("")}
         </div></div>
-        <div class="work-grid">${items || `<p class="empty">${esc(t("gallery_empty"))}</p>`}</div>
+        <div class="wk-grid">${items || `<p class="empty">${esc(t("gallery_empty"))}</p>`}</div>
       </div>
       <div style="height:var(--section)"></div>
       ${contactBand()}`,
@@ -449,7 +476,7 @@
 
     // A gallery video marked hero takes the cover slot, full width, so the film leads the case study.
     const heroVid = (p.gallery || []).find((g) => g.type === "video" && g.hero);
-    const gallery = (p.gallery || []).filter((g) => g !== heroVid).map((g, j) => {
+    const gallery = (p.gallery || []).filter((g) => g !== heroVid && g.src !== p.cover).map((g, j) => {
       const cap = L(g.caption);
       const inner = g.type === "video"
         ? `<video src="${esc(g.src)}" ${g.poster ? `poster="${esc(g.poster)}"` : ""} controls playsinline preload="metadata" aria-label="${esc(cap || t("play_video"))}"></video>`
@@ -469,11 +496,11 @@
         <header class="wrap case-head" data-tone="espresso">
           <p class="slug"><span class="accent">${num(pad(i + 1))} / ${num(pad(PROJECTS.length))}</span> · <a href="#/work?c=${esc(p.category)}">${esc(catName(p.category))}</a></p>
           ${gTitle(L(p.title), alt !== L(p.title) ? alt : "", "h1")}
-          ${p.selfInitiated ? `<p class="self-note"><span class="slug accent">${esc(t("self_initiated"))}</span> <span>${esc(t("self_initiated_note"))}</span></p>` : ""}
+          ${tagSelf(p) ? `<p class="self-note"><span class="slug accent">${esc(whoLine(p))}</span> <span>${esc(t("self_initiated_note"))}</span></p>` : ""}
           <p class="lead">${esc(L(p.summary))}</p>
           <fieldset class="box"><legend>${esc(p.infoTitle ? L(p.infoTitle) : t("project_info"))}</legend>
             <dl class="meta-grid">
-              <div><dt class="slug">${esc(t(p.selfInitiated ? "brand" : "client"))}</dt><dd>${esc(L(p.client))}${p.selfInitiated ? `<br><span class="muted">${esc(t("self_initiated"))}</span>` : ""}</dd></div>
+              <div><dt class="slug">${esc(t(p.selfInitiated ? "brand" : "client"))}</dt><dd>${esc(L(p.client))}${tagSelf(p) ? `<br><span class="muted">${esc(t("self_initiated"))}</span>` : ""}</dd></div>
               <div><dt class="slug">${esc(t("category"))}</dt><dd>${esc(catName(p.category))}</dd></div>
               <div><dt class="slug">${esc(t("services"))}</dt><dd>${services || "—"}</dd></div>
             </dl>
@@ -807,6 +834,13 @@
       render({ keepScroll: true });
       const again = document.querySelector("[data-lang-toggle]");
       if (again) again.focus();
+      return;
+    }
+    const st = e.target.closest("[data-strip]");
+    if (st) {
+      const strip = st.closest("section").querySelector(".motion-strip");
+      const dir = Number(st.getAttribute("data-strip")) * (lang === "ar" ? -1 : 1);
+      if (strip) strip.scrollBy({ left: dir * strip.clientWidth * 0.8, behavior: reduceMotion ? "auto" : "smooth" });
       return;
     }
     if (e.target.closest("[data-menu-open]")) { openMenu(); return; }
