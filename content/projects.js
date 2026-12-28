@@ -27,20 +27,20 @@ PORTFOLIO.categories = {
 };
 
 PORTFOLIO.projects = [
-  /* ------------------------------------------------------------- KYU · Q */
+  /* ------------------------------------------------------------- KYU · HORROR STORY */
   {
     slug: "q-ai-ad",
-    sector: { en: "Ad campaign · Grocery delivery app", ar: "حملة إعلانية · تطبيق توصيل بقالة" },
-    oneLine: { en: "An attention-grabbing ad campaign that casts Q as the rescuer in life’s awkward moments, starting with the empty fridge.", ar: "حملة إعلانية مختلفة هدفها تشد انتباه الناس وتقدّم Q كالمنقذ في المواقف الصعبة، وأولها الثلاجة الفاضية." },
+    sector: { en: "Ad campaign · Saudi shopping app", ar: "حملة إعلانية · تطبيق تسوق سعودي" },
+    oneLine: { en: "An ad campaign that casts Q as the rescuer in life’s awkward moments, starting with the empty fridge.", ar: "حملة إعلانية بتقدم كيو كالمنقذ في المواقف الصعبة، وأولها الثلاجة الفاضية." },
     selfInitiated: true,
     featured: true,
     category: "ai-video",
     year: "2026",
-    title: { en: "Q · Horror Story Campaign", ar: "Q · حملة لا تخلّي السالفة رعب" },
-    client: { en: "Q, grocery delivery app", ar: "Q، تطبيق توصيل بقالة" },
+    title: { en: "Q · Horror Story Campaign", ar: "كيو · حملة لا تخلّي السالفة رعب" },
+    client: { en: "Q, Saudi shopping app", ar: "كيو، تطبيق تسوق سعودي" },
     summary: {
-      en: "A different kind of grocery campaign. Instead of selling price or speed, it grabs attention with a moment everyone recognises and positions Q as the rescuer when things go wrong at home. The hero film plays an empty fridge as a horror story: the wife opens it, a monster shadow rises behind the husband who is busy gaming, and Q saves the evening with one order, a notification, the courier at the door and a wink. The same idea runs across the campaign: the main film, cutdowns for YouTube and social, and a key visual adapted for billboards, mall screens and bus shelters. I wrote the concept and script, directed every AI-generated shot, built the sound and the edit, and designed the campaign typography.",
-      ar: "حملة بقالة مختلفة. بدل ما تبيع السعر أو السرعة، بتشد الانتباه بموقف كل بيت يعرفه، وتقدّم Q كالمنقذ لما الأمور تقلب في البيت. الفيلم الرئيسي بيحكي الثلاجة الفاضية كقصة رعب: الزوجة تفتحها، وظل وحش يطلع ورا الزوج المشغول باللعب، وQ ينقذ السهرة بطلب واحد، وإشعار، والمندوب على الباب، وغمزة. نفس الفكرة ماشية في الحملة كلها: الفيلم الرئيسي، ونسخ قصيرة ليوتيوب والسوشيال، وبوستر رئيسي متكيّف للبيلبوردات وشاشات المولات ومحطات الباص. كتبت الفكرة والسكريبت، ووجّهت كل لقطة مولّدة بالذكاء الاصطناعي، وبنيت الصوت والمونتاج، وصممت تايبوغرافي الحملة.",
+      en: "A different kind of campaign for Q, the Saudi shopping app known for the lowest prices, legendary in-store offers and fast delivery to your door, with Qur, its smart assistant, helping you shop. Instead of shouting another offer, the campaign grabs attention with a moment everyone recognises and positions Q as the rescuer when things go wrong at home. The hero film plays an empty fridge as a horror story: the wife opens it, a monster shadow rises behind the husband who is busy gaming, and Q saves the evening with one order, a notification, the courier at the door and a wink. The same idea runs across the campaign: the main film, cutdowns for YouTube and social, and a key visual adapted for billboards, mall screens and bus shelters. I wrote the concept and script, directed every AI-generated shot, built the sound and the edit, and designed the campaign typography.",
+      ar: "حملة مختلفة لكيو، تطبيق التسوق السعودي المعروف بأقل الأسعار وعروض المحل الأسطورية والتوصيل السريع لحد باب البيت، ومساعده الذكي «كيور» اللي بيساعدك في التسوق. بدل ما تزعق بعرض جديد، الحملة بتشد الانتباه بموقف كل بيت يعرفه، وبتقدم كيو كالمنقذ لما الأمور تقلب في البيت. الفيلم الرئيسي بيحكي الثلاجة الفاضية كقصة رعب: الزوجة تفتحها، وظل وحش يطلع ورا الزوج المشغول باللعب، وكيو بينقذ السهرة بطلب واحد، وإشعار، والمندوب على الباب، وغمزة. نفس الفكرة ماشية في الحملة كلها: الفيلم الرئيسي، ونسخ قصيرة ليوتيوب والسوشيال، وبوستر رئيسي متكيّف للبيلبوردات وشاشات المولات ومحطات الباص. كتبت الفكرة والسكريبت، ووجّهت كل لقطة مولّدة بالذكاء الاصطناعي، وبنيت الصوت والمونتاج، وصممت تايبوغرافي الحملة.",
     },
     cover: "assets/work/q-ai-ad/cover.webp",
     coverAlt: { en: "Key visual: a husband gaming on the sofa and his wife standing with arms crossed, a monster shadow on the wall behind them, with the line “Don’t let it turn into a horror story · Leave it to Q”", ar: "البوستر الرئيسي: الزوج يلعب على الكنبة والزوجة واقفة مكتّفة إيديها، وظل وحش على الحيطة وراهم، مع جملة «لا تخلّي السالفة رعب · خلّها على كيو»" },
@@ -48,16 +48,16 @@ PORTFOLIO.projects = [
     palette: ["#0E2236", "#2EC4C0", "#F4F1EA", "#1B1B1F"],
     sections: {
       brief: {
-        en: "Build a campaign for a grocery delivery app that stops people scrolling and driving past, and makes Q the brand they think of when something goes wrong at home. The app’s promise: groceries at your door in 20 minutes. A second goal: prove a full campaign can be concepted, directed and finished with AI, without a crew, a set or actors.",
-        ar: "حملة لتطبيق توصيل بقالة توقّف الناس وهم بيقلّبوا في الجوال أو سايقين في الطريق، وتخلّي Q هو أول اسم ييجي في بالهم لما حاجة تقلب في البيت. وعد التطبيق: البقالة عند بابك خلال 20 دقيقة. وهدف تاني: إثبات إن حملة كاملة ممكن تتعمل فكرة وإخراج وتنفيذ بالذكاء الاصطناعي بدون فريق تصوير أو لوكيشن أو ممثلين.",
+        en: "Build a campaign for Q, the Saudi shopping app for groceries and daily needs, that stops people scrolling and driving past, and makes Q the brand they think of when something goes wrong at home. Q already sells itself on the lowest prices, legendary in-store offers, buy-one-get-one-free deals and fast delivery to your door, so the campaign had to own something an offer cannot: the moment itself. A second goal: prove a full campaign can be concepted, directed and finished with AI, without a crew, a set or actors.",
+        ar: "حملة لكيو، تطبيق التسوق السعودي للمقاضي والاحتياجات اليومية، توقّف الناس وهم بيقلّبوا في الجوال أو سايقين في الطريق، وتخلي كيو أول اسم ييجي في بالهم لما حاجة تقلب في البيت. كيو أصلًا بيبيع نفسه بأقل الأسعار وعروض المحل الأسطورية وعروض ١+١ مجانًا والتوصيل السريع لحد باب البيت، فالحملة كان لازم تمتلك حاجة العرض ما يقدرش عليها: الموقف نفسه. وهدف تاني: إثبات إن حملة كاملة ممكن تتعمل فكرة وإخراج وتنفيذ بالذكاء الاصطناعي بدون فريق تصوير أو لوكيشن أو ممثلين.",
       },
       concept: {
         en: "“Don’t let it turn into a horror story, leave it to Q.” An empty fridge is a small domestic crisis, so I shot it like one: the wife opens the fridge, the music drops, and a monster shadow rises on the wall behind the husband, who is still gaming with his headphones on. The genre does the selling. When he finally sees it, he orders on Q, the doorbell rings, and the horror turns back into a normal, happy evening. Q is the rescuer, and the platform is built to carry more of these awkward moments in later executions.",
-        ar: "«لا تخلّي السالفة رعب، خلّها على كيو». الثلاجة الفاضية أزمة بيتية صغيرة، فصوّرتها كأزمة: الزوجة تفتح الثلاجة، الموسيقى تقع، وظل وحش يطلع على الحيطة ورا الزوج اللي لسه بيلعب والسماعة على ودنه. نوع الفيلم نفسه هو اللي بيبيع. ولما ياخد باله، يطلب من Q، الجرس يرن، والرعب يرجع سهرة عادية سعيدة. Q هو المنقذ، والفكرة معمولة عشان تستوعب مواقف صعبة تانية في إعلانات جاية.",
+        ar: "«لا تخلّي السالفة رعب، خلّها على كيو». الثلاجة الفاضية أزمة بيتية صغيرة، فصوّرتها كأزمة: الزوجة تفتح الثلاجة، الموسيقى تقع، وظل وحش يطلع على الحيطة ورا الزوج اللي لسه بيلعب والسماعة على ودنه. نوع الفيلم نفسه هو اللي بيبيع. ولما ياخد باله، يطلب من كيو، الجرس يرن، والرعب يرجع سهرة عادية سعيدة. كيو هو المنقذ، والفكرة معمولة عشان تستوعب مواقف صعبة تانية في إعلانات جاية.",
       },
       strategy: {
-        en: "Grocery delivery is a crowded category where every app says “fast” and “cheap”. The campaign is built to break that pattern: an unexpected genre that grabs attention, and a single role for the brand, the rescuer in a tough moment. Owning a situation instead of a feature makes Q easier to remember. The structure is built for YouTube: a hook in the first three seconds (an empty fridge and a shocked face), tension in the middle, and the product arriving as the hero that solves it. The app is shown working (browse, order, “your order has arrived”) so the benefit is seen, not claimed, and the brand and line sit alone on the end card. The same scene, with the wife now in frame and the monster’s shadow over both of them, became the key visual and was adapted for highway billboards, mall facade screens, digital totems and bus shelters, so the outdoor and the film tell one story.",
-        ar: "توصيل البقالة سوق زحمة وكل تطبيق بيقول «أسرع» و«أرخص». الحملة معمولة عشان تكسر النمط ده: نوع غير متوقع يشد الانتباه، ودور واحد للعلامة، المنقذ في الموقف الصعب. امتلاك موقف بدل ميزة بيخلّي Q أسهل في التذكّر. البناء معمول ليوتيوب: هوك في أول 3 ثواني (ثلاجة فاضية ووش مصدوم)، توتر في النص، والمنتج يدخل كبطل يحلّ المشكلة. التطبيق ظاهر وهو شغّال (تصفّح، طلب، «وصلنا طلبك!») عشان الفايدة تتشاف مش تتقال، والعلامة والجملة لوحدهم في الكادر الختامي. ونفس المشهد، والزوجة في الكادر وظل الوحش فوقهم الاتنين، بقى البوستر الرئيسي واتكيّف لبيلبوردات الطرق وشاشات واجهات المولات والتوتمات الرقمية ومحطات الباص، عشان الإعلان الخارجي والفيلم يحكوا نفس القصة.",
+        en: "Shopping apps all shout the same thing: offers, low prices, fast delivery. Q is already strong on all three, with the lowest prices, legendary in-store offers and buy-one-get-one-free deals, so competing on the offer would just add noise. The campaign breaks the pattern with an unexpected genre that grabs attention, and a single role for the brand: the rescuer in a tough moment. Owning a situation instead of a feature makes Q easier to remember, and it sits naturally next to Qur, the smart assistant that already helps people shop and reminds them before their groceries run out. The structure is built for YouTube: a hook in the first three seconds (an empty fridge and a shocked face), tension in the middle, and the product arriving as the hero that solves it. The app is shown working (browse, order, “your order has arrived”) so the benefit is seen, not claimed, and the brand and line sit alone on the end card. The same scene, with the wife now in frame and the monster’s shadow over both of them, became the key visual and was adapted for highway billboards, mall facade screens, digital totems and bus shelters, so the outdoor and the film tell one story.",
+        ar: "تطبيقات التسوق كلها بتزعق بنفس الكلام: عروض وأقل أسعار وتوصيل سريع. وكيو أصلًا قوي في التلاتة، بأقل الأسعار وعروض المحل الأسطورية وعروض ١+١ مجانًا، فالمنافسة على العرض كانت هتبقى دوشة وخلاص. الحملة بتكسر النمط بنوع غير متوقع يشد الانتباه، ودور واحد للعلامة: المنقذ في الموقف الصعب. امتلاك موقف بدل ميزة بيخلي كيو أسهل في التذكّر، وبيليق على «كيور»، المساعد الذكي اللي أصلًا بيساعد الناس تتسوق وبيفكرهم بالمقاضي قبل ما تخلص. البناء معمول ليوتيوب: هوك في أول 3 ثواني (ثلاجة فاضية ووش مصدوم)، توتر في النص، والمنتج يدخل كبطل يحلّ المشكلة. التطبيق ظاهر وهو شغّال (تصفّح، طلب، «وصلنا طلبك!») عشان الفايدة تتشاف مش تتقال، والعلامة والجملة لوحدهم في الكادر الختامي. ونفس المشهد، والزوجة في الكادر وظل الوحش فوقهم الاتنين، بقى البوستر الرئيسي واتكيّف لبيلبوردات الطرق وشاشات واجهات المولات والتوتمات الرقمية ومحطات الباص، عشان الإعلان الخارجي والفيلم يحكوا نفس القصة.",
       },
       visual: {
         en: "Two worlds, two lights: horror in cold blue and hard shadow, the solution in warm daylight. The monster is only ever a shadow, so it stays funny rather than frightening. The app UI and end card share the brand’s teal and deep navy, and the end-card lettering is a hand-styled Arabic headline with the brand name picked out in teal.",
@@ -89,7 +89,7 @@ PORTFOLIO.projects = [
       { src: "assets/work/q-ai-ad/monster.webp", caption: { en: "02 The shadow grows behind him", ar: "02 الظل يكبر وراه" } },
       { src: "assets/work/q-ai-ad/scream.webp", caption: { en: "03 Peak horror", ar: "03 ذروة الرعب" } },
       { src: "assets/work/q-ai-ad/husband.webp", caption: { en: "04 He finally notices", ar: "04 أخيرًا ياخد باله" } },
-      { src: "assets/work/q-ai-ad/app.webp", caption: { en: "05 The way out: one order on Q", ar: "05 المخرج: طلب واحد من Q" } },
+      { src: "assets/work/q-ai-ad/app.webp", caption: { en: "05 The way out: one order on Q", ar: "05 المخرج: طلب واحد من كيو" } },
       { src: "assets/work/q-ai-ad/notify.webp", caption: { en: "06 “Your order has arrived!”", ar: "06 «وصلنا طلبك!»" } },
       { src: "assets/work/q-ai-ad/delivery.webp", caption: { en: "07 The courier at the door", ar: "07 المندوب على الباب" } },
       { src: "assets/work/q-ai-ad/wink.webp", caption: { en: "08 Back to normal, with a wink", ar: "08 رجعت عادي، مع غمزة" } },
@@ -98,20 +98,20 @@ PORTFOLIO.projects = [
     ],
   },
 
-  /* ------------------------------------------------------- KYU · Q GENIE */
+  /* ------------------------------------------------------- KYU · KYUR THE GENIE */
   {
     slug: "q-genie",
-    sector: { en: "AI ad · App feature launch", ar: "إعلان بالذكاء الاصطناعي · إطلاق ميزة في التطبيق" },
-    oneLine: { en: "A 48-second AI ad that launches the AI feature in the Q app: say what you wish for, and it is ready to order.", ar: "إعلان 48 ثانية بالذكاء الاصطناعي يروّج لميزة الذكاء الاصطناعي في تطبيق Q: قول اللي نفسك فيه، ويتجهز طلبك." },
+    sector: { en: "AI ad · Qur smart assistant launch", ar: "إعلان بالذكاء الاصطناعي · إطلاق مساعد كيور الذكي" },
+    oneLine: { en: "A 48-second AI ad that launches Qur, the smart assistant in the Q app: say what you need, and your order is ready.", ar: "إعلان 48 ثانية بالذكاء الاصطناعي بيقدم «كيور»، المساعد الذكي في تطبيق كيو: قول اللي محتاجه، وطلبك يتجهز." },
     selfInitiated: true,
     featured: false,
     category: "ai-video",
     year: "2026",
-    title: { en: "Q · The Genie", ar: "Q · الجني" },
-    client: { en: "Q, grocery delivery app", ar: "Q، تطبيق توصيل بقالة" },
+    title: { en: "Q · Qur the Genie", ar: "كيو · كيور الجني" },
+    client: { en: "Q, Saudi shopping app", ar: "كيو، تطبيق تسوق سعودي" },
     summary: {
-      en: "An ad that promotes the AI feature in the Q grocery app. A woman in the desert finds a lamp, and the genie that rises from it turns her wish into a feast of groceries. Back home, the same thing happens for real: she tells the app’s AI what she needs, and her order is ready. The genie is the metaphor, Q’s AI is the real one. Every shot was generated and directed with AI.",
-      ar: "إعلان بيروّج لميزة الذكاء الاصطناعي في تطبيق Q للبقالة. ست في الصحرا تلاقي فانوس، والجني اللي بيطلع منه يحوّل أمنيتها لكل أنواع البقالة. وفي البيت بيحصل نفس الشيء بجد: تقول للذكاء الاصطناعي في التطبيق اللي محتاجاه، وطلبها يتجهز. الجني هو التشبيه، والذكاء الاصطناعي في Q هو الحقيقي. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
+      en: "An ad that introduces Qur, the smart assistant inside Q, the Saudi shopping app. A woman in the desert finds a lamp, and the genie that rises from it turns her wish into a feast of groceries. Back home, the same thing happens for real: she tells Qur what she needs, and her order is ready. Qur already suggests products and reminds you about your groceries before they run out, so the genie is not just a metaphor: Qur is the real one. Every shot was generated and directed with AI.",
+      ar: "إعلان بيقدم «كيور»، المساعد الذكي جوه كيو، تطبيق التسوق السعودي. ست في الصحرا تلاقي فانوس، والجني اللي بيطلع منه يحوّل أمنيتها لكل أنواع المقاضي. وفي البيت بيحصل نفس الشيء بجد: تقول لكيور اللي محتاجاه، وطلبها يتجهز. كيور أصلًا بيقترح منتجات وبيفكرك بالمقاضي قبل ما تخلص، فالجني مش مجرد تشبيه: كيور هو الحقيقي. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
     },
     cover: "assets/work/q-genie/genie.webp",
     coverAlt: { en: "A genie rising from a lamp in the desert in front of a woman", ar: "جني يخرج من المصباح في الصحراء أمام سيدة" },
@@ -119,12 +119,12 @@ PORTFOLIO.projects = [
     palette: ["#E9A25B", "#2EC4C0", "#1B1B1F", "#F4F1EA"],
     sections: {
       concept: {
-        en: "“Your wish is my command.” An AI assistant is hard to explain in an ad, so the film borrows the oldest wish-granting story everyone already knows. The genie makes the promise of the feature instantly clear: you ask, it delivers. Then the film shows the real version, the AI inside the Q app turning a request into a ready order and a full fridge.",
-        ar: "«شبيك لبيك». صعب تشرح مساعد ذكاء اصطناعي في إعلان، فالفيلم استعار أقدم حكاية أمنيات كلنا عارفينها. الجني بيوضّح وعد الميزة في ثانية: تطلب، فيتنفّذ. وبعدين الفيلم بيوري النسخة الحقيقية، الذكاء الاصطناعي جوه تطبيق Q بيحوّل الطلب لأوردر جاهز وثلاجة مليانة.",
+        en: "“Your wish is my command.” Qur, Q’s smart assistant, could have been explained with a feature list, but the film borrows the oldest wish-granting story everyone already knows. The genie makes Qur’s promise instantly clear: you ask, it delivers. Then the film shows the real version, Qur inside the Q app turning a request into a ready order and a full fridge, the same assistant that suggests products and reminds you before your groceries run out.",
+        ar: "«شبيك لبيك». كيور، المساعد الذكي في كيو، كان ممكن يتشرح بقائمة مميزات، بس الفيلم استعار أقدم حكاية أمنيات كلنا عارفينها. الجني بيوضّح وعد كيور في ثانية: تطلب، فيتنفّذ. وبعدين الفيلم بيوري النسخة الحقيقية، كيور جوه تطبيق كيو بيحوّل الطلب لأوردر جاهز وثلاجة مليانة، وهو نفس المساعد اللي بيقترح منتجات وبيفكرك بالمقاضي قبل ما تخلص.",
       },
       visual: {
         en: "Golden-hour desert and a turquoise genie that echoes Q’s teal, then a clean, bright kitchen for the real-world payoff, ending on the Q logo.",
-        ar: "صحرا بضوء الغروب وجني فيروزي قريب من لون Q، وبعدين مطبخ نضيف ومنوّر للحظة الحقيقة، والنهاية على لوجو كيو.",
+        ar: "صحرا بضوء الغروب وجني فيروزي قريب من لون كيو، وبعدين مطبخ نضيف ومنوّر للحظة الحقيقة، والنهاية على لوجو كيو.",
       },
       role: {
         en: "Concept, AI image and video direction on Higgsfield AI, edit and sound.",
@@ -132,13 +132,13 @@ PORTFOLIO.projects = [
       },
     },
     deliverables: [
-      { en: "48-second feature-launch ad (16:9)", ar: "إعلان 48 ثانية لإطلاق الميزة (16:9)" },
+      { en: "48-second Qur launch ad (16:9)", ar: "إعلان 48 ثانية لإطلاق كيور (16:9)" },
     ],
     gallery: [
       { type: "video", hero: true, src: "assets/work/q-genie/film.mp4", poster: "assets/work/q-genie/poster.webp", caption: { en: "The final ad (48 s, 16:9)", ar: "الإعلان النهائي (48 ثانية، 16:9)" } },
       { src: "assets/work/q-genie/lamp.webp", caption: { en: "01 The lamp", ar: "01 الفانوس" } },
       { src: "assets/work/q-genie/genie.webp", caption: { en: "02 Your wish is my command", ar: "02 شبيك لبيك" } },
-      { src: "assets/work/q-genie/order.webp", caption: { en: "03 The real genie: asking Q’s AI", ar: "03 الجني الحقيقي: تطلب من الذكاء الاصطناعي في Q" } },
+      { src: "assets/work/q-genie/order.webp", caption: { en: "03 The real genie: asking Qur", ar: "03 الجني الحقيقي: تطلب من كيور" } },
       { src: "assets/work/q-genie/fridge.webp", caption: { en: "04 A full fridge", ar: "04 ثلاجة مليانة" } },
     ],
   },
@@ -155,8 +155,8 @@ PORTFOLIO.projects = [
     title: { en: "Al Fareed · Perfume Film", ar: "الفريد · فيلم العطر" },
     client: { en: "Al Fareed perfume", ar: "عطر الفريد" },
     summary: {
-      en: "A vertical product film for Al Fareed, a gold octagonal oud perfume. The bottle moves through a carved wooden doorway, black-and-gold fabric, a palm-lined desert, a majlis and a moonlit square, so the scent is sold as a mood of luxury and heritage. Every shot was generated and directed with AI.",
-      ar: "فيلم منتج عمودي لعطر الفريد، بزجاجته الدهبي المتمنة. الزجاجة بتتنقل بين باب خشب منقوش، وقماش أسود ودهبي، وصحرا بالنخيل، ومجلس، وساحة تحت ضوء القمر، عشان العطر يتباع كإحساس بالفخامة والأصالة. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
+      en: "A vertical product film for Al Fareed, an oud perfume in a gold eight-sided bottle. The bottle moves through a carved wooden doorway, black-and-gold fabric, a palm-lined desert, a majlis and a moonlit square, so the scent is sold as a mood of luxury and heritage. Every shot was generated and directed with AI.",
+      ar: "فيلم منتج عمودي لعطر الفريد، بزجاجته الذهبية ذات الثمانية أضلاع. الزجاجة بتتنقل بين باب خشب منقوش، وقماش أسود ودهبي، وصحرا بالنخيل، ومجلس، وساحة تحت ضوء القمر، عشان العطر يتباع كإحساس بالفخامة والأصالة. كل لقطة اتولّدت وأُخرجت بالذكاء الاصطناعي.",
     },
     cover: "assets/work/al-fareed/cover.webp",
     coverAlt: { en: "The gold Al Fareed perfume bottle on stone with palm trees at sunset", ar: "زجاجة عطر الفريد الدهبي على حجر والنخيل وقت الغروب" },
@@ -178,7 +178,7 @@ PORTFOLIO.projects = [
     gallery: [
       { type: "video", src: "assets/work/al-fareed/film.mp4", poster: "assets/work/al-fareed/cover.webp", caption: { en: "The final film (19 s, 9:16)", ar: "الفيلم النهائي (19 ثانية، 9:16)" } },
       { src: "assets/work/al-fareed/fabric.webp", caption: { en: "Behind the carved door", ar: "ورا الباب المنقوش" } },
-      { src: "assets/work/al-fareed/hand.webp", caption: { en: "Close-up: the octagonal bottle", ar: "كلوز أب: الزجاجة المتمنة" } },
+      { src: "assets/work/al-fareed/hand.webp", caption: { en: "Close-up: the octagonal bottle", ar: "كلوز أب: الزجاجة ذات الثمانية أضلاع" } },
       { src: "assets/work/al-fareed/night.webp", caption: { en: "In the majlis", ar: "في المجلس" } },
     ],
   },
@@ -187,7 +187,7 @@ PORTFOLIO.projects = [
   {
     slug: "icon-real-estate",
     sector: { en: "Real estate · Jeddah", ar: "عقارات · جدة" },
-    oneLine: { en: "Built the brand's social media from scratch and set one look for every launch, from ICON 18 to ICON 21.", ar: "أسّست السوشيال ميديا للعلامة من الصفر ووضعت شكلًا واحدًا لكل إطلاق، من ايكون 18 إلى ايكون 21." },
+    oneLine: { en: "Built the brand's social media from scratch and set one look for every launch, from ICON 18 to ICON 21.", ar: "أسّست السوشيال ميديا للعلامة من الصفر ووحّدت شكل كل إطلاق، من ايكون 18 إلى ايكون 21." },
     featured: true,
     category: "real-estate",
     year: "2026",
@@ -195,24 +195,24 @@ PORTFOLIO.projects = [
     client: { en: "Icon Real Estate, Jeddah", ar: "ايكون العقارية، جدة" },
     summary: {
       en: "Art direction for a Saudi real estate developer. I built ICON's social media from the ground up and set one visual idea for every project: show each building at dusk, when it looks most like a home worth owning, in night blue, warm light and gold type. That one system now runs across posts, stories, reels, print and sales material, from ICON 18 to ICON 21.",
-      ar: "إدارة فنية لمطوّر عقاري سعودي. أسّست حسابات ايكون على السوشيال ميديا من الصفر، ووضعت فكرة بصرية واحدة لكل المشاريع: عرض كل مبنى وقت الغروب، حين يبدو أقرب لبيت يستحق التملّك، بالأزرق الليلي والإضاءة الدافئة والخط الذهبي. هذا النظام الواحد يُطبَّق اليوم على المنشورات والستوريز والريلز والمطبوعات ومواد المبيعات، من ايكون 18 إلى ايكون 21.",
+      ar: "إدارة فنية لمطوّر عقاري سعودي. أسّست حسابات ايكون على السوشيال ميديا من الصفر، وحطيت فكرة بصرية واحدة لكل المشاريع: كل مبنى يظهر وقت الغروب، في اللحظة اللي بيبان فيها بيت يستاهل يتسكن ويتملك، بالأزرق الليلي والإضاءة الدافية والخط الذهبي. النظام ده شغال النهارده على المنشورات والستوريز والريلز والمطبوعات ومواد المبيعات، من ايكون 18 إلى ايكون 21.",
     },
     cover: "assets/work/icon-real-estate/home-wide.webp",
     coverAlt: { en: "Four ICON Real Estate launch designs for ICON 18, 20 and 21", ar: "أربعة تصاميم إطلاق لمشاريع ايكون 18 و20 و21" },
-    services: [{ en: "Art direction", ar: "الإدارة الفنية" }, { en: "Social media set-up", ar: "تأسيس السوشيال ميديا" }, { en: "Launch campaigns", ar: "حملات الإطلاق" }, { en: "Brand look across all media", ar: "شكل العلامة في كل الميديا" }],
+    services: [{ en: "Art direction", ar: "الإدارة الفنية" }, { en: "Social media set-up", ar: "تأسيس السوشيال ميديا" }, { en: "Launch campaigns", ar: "حملات الإطلاق" }, { en: "Brand consistency across media", ar: "توحيد شكل العلامة في كل مكان" }],
     palette: [],
     sections: {
       brief: {
         en: "Launch and sustain interest in new residential projects, and give the brand one recognisable look across every post, story and reel.",
-        ar: "إطلاق مشاريع سكنية جديدة والمحافظة على الاهتمام بها، ومنح العلامة شكلًا واحدًا يمكن التعرف عليه في كل منشور وستوري وريل.",
+        ar: "إطلاق مشاريع سكنية جديدة والحفاظ على اهتمام الناس بيها، وإن العلامة يبقى لها شكل واحد يتعرف من أول نظرة في كل منشور وستوري وريل.",
       },
       concept: {
         en: "Night-blue skies, warm window light and gold type: the projects are always shown at the moment they look most like a home worth owning.",
-        ar: "سماء زرقاء ليلية، وإضاءة نوافذ دافئة، وخط ذهبي: تظهر المشاريع دائمًا في اللحظة التي تبدو فيها بيتًا يستحق الامتلاك.",
+        ar: "سما زرقا ليلية، ونور شبابيك دافي، وخط ذهبي: المشاريع دايمًا بتظهر في اللحظة اللي تبان فيها بيت يستاهل يبقى بتاعك.",
       },
       strategy: {
         en: "Content is split into four roles (promotion, education, engagement and brand awareness) so the feed sells projects without feeling like a stream of ads.",
-        ar: "قسّمت المحتوى إلى أربعة أدوار (ترويج، وتوعية، وتفاعل، ووعي بالعلامة) حتى يبيع الحساب المشاريع دون أن يبدو سلسلة إعلانات.",
+        ar: "قسّمت المحتوى لأربع أدوار (ترويج، وتوعية، وتفاعل، ووعي بالعلامة) عشان الحساب يبيع المشاريع من غير ما يبان سلسلة إعلانات.",
       },
       visual: {
         en: "A fixed grid for the logo, headline and feature icons; Arabic display type set large in gold and white; architecture photographed or generated at dusk.",
@@ -220,15 +220,15 @@ PORTFOLIO.projects = [
       },
       development: {
         en: "Templates were built for project features, investment messages and Q&A posts, then extended into reels and motion for each launch.",
-        ar: "تم بناء قوالب لمميزات المشاريع ورسائل الاستثمار ومنشورات الأسئلة، ثم تطويرها إلى ريلز وموشن لكل إطلاق.",
+        ar: "بنيت قوالب لمميزات المشاريع ورسائل الاستثمار ومنشورات الأسئلة، وبعدين طوّرتها لريلز وموشن مع كل إطلاق.",
       },
       audience: {
         en: "Two audiences in Jeddah: families looking for a home in a sought-after district, and investors looking for long-term value. Every post speaks to one of them.",
-        ar: "جمهوران في جدة: عائلات تبحث عن بيت في حي مطلوب، ومستثمرون يبحثون عن قيمة طويلة المدى. كل منشور يخاطب واحدًا منهما.",
+        ar: "جمهورين في جدة: عائلات بتدور على بيت في حي مطلوب، ومستثمرين بيدوروا على قيمة على المدى الطويل. وكل منشور بيكلم واحد منهم.",
       },
       role: {
         en: "Senior Graphic Designer and Junior Art Director for Icon Real Estate. I built the brand's social media presence from the ground up, and took ownership of how ICON looks everywhere it appears: social channels, launch campaigns, print, sales presentations and video. Every project, from ICON 18 to ICON 21, goes through one visual system, so the brand is recognised before the logo is read.",
-        ar: "مصممة جرافيك أولى وجونيور آرت دايركتور لايكون العقارية. أسّست حضور العلامة على السوشيال ميديا من الصفر، وتولّيت مسؤولية شكل ايكون في كل مكان تظهر فيه: منصات السوشيال، وحملات الإطلاق، والمطبوعات، وعروض المبيعات، والفيديو. كل مشروع من ايكون 18 إلى ايكون 21 يمر بنظام بصري واحد، حتى تُعرف العلامة قبل أن يُقرأ شعارها.",
+        ar: "مصممة جرافيك أولى وجونيور آرت دايركتور لايكون العقارية. أسّست حضور العلامة على السوشيال ميديا من الصفر، وتولّيت مسؤولية شكل ايكون في كل مكان تظهر فيه: منصات السوشيال، وحملات الإطلاق، والمطبوعات، وعروض المبيعات، والفيديو. كل مشروع من ايكون 18 إلى ايكون 21 يمر بنظام بصري واحد، فالعلامة بتتعرف قبل ما الشعار يتقري.",
       },
     },
     deliverables: [
@@ -253,7 +253,7 @@ PORTFOLIO.projects = [
   {
     slug: "safari",
     sector: { en: "Specialty coffee · Saudi Arabia", ar: "قهوة مختصة · السعودية" },
-    oneLine: { en: "A coffee brand built on one idea, the journey, carried from the logo to cups, bags and a drive-through.", ar: "علامة قهوة مبنية على فكرة واحدة، الرحلة، من الشعار إلى الأكواب والأكياس ونافذة السيارة." },
+    oneLine: { en: "A coffee brand built on one idea, the journey, carried from the logo to cups, bags and a drive-through.", ar: "علامة قهوة مبنية على فكرة واحدة، الرحلة، من الشعار لحد الأكواب والأكياس وخدمة الطلب من السيارة." },
     selfInitiated: true,
     featured: true,
     category: "brand-identity",
@@ -262,32 +262,32 @@ PORTFOLIO.projects = [
     client: { en: "Safari Specialty Coffee", ar: "سفاري للقهوة المختصة" },
     summary: {
       en: "A Saudi specialty coffee brand built on one idea: the journey. Every cup is the end of a long road, so a dune-and-sun symbol and the tagline “a taste worth the journey” tell the same story. I kept one simple symbol for small items and a dune pattern for large surfaces, then carried the system through a brand book, cups, coffee bags, shopping bags, signage and a drive-through scene.",
-      ar: "علامة قهوة مختصة سعودية مبنية على فكرة واحدة: الرحلة. كل كوب هو نهاية طريق طويل، لذلك يحكي رمز الكثبان والشمس وعبارة «مذاق يستحق الرحلة» القصة نفسها. اخترت رمزًا بسيطًا للعناصر الصغيرة ونقشًا من الكثبان للمساحات الكبيرة، ثم طبّقت النظام في كتيّب الهوية والأكواب وأكياس البن والشنط واللوحات ومشهد التسليم من نافذة السيارة.",
+      ar: "علامة قهوة مختصة سعودية مبنية على فكرة واحدة: الرحلة. كل كوب هو آخر طريق طويل، فرمز الكثبان والشمس وعبارة «مذاق يستحق الرحلة» بيحكوا نفس الحكاية. اخترت رمز بسيط للحاجات الصغيرة ونقشة كثبان للمساحات الكبيرة، وبعدين طبقت النظام على كتيب الهوية والأكواب وأكياس البن والشنط واللوحات ومشهد الطلب من السيارة.",
     },
     cover: "assets/work/safari/cover.webp",
-    coverAlt: { en: "A hand holding a navy Safari coffee cup with stickers", ar: "يد تمسك كوب قهوة سفاري الكحلي مع ملصقات" },
+    coverAlt: { en: "A hand holding a navy Safari coffee cup with stickers", ar: "إيد ماسكة كوب قهوة سفاري الكحلي وعليه ملصقات" },
     services: [{ en: "Logo design", ar: "تصميم الشعار" }, { en: "Brand identity", ar: "الهوية البصرية" }, { en: "Packaging", ar: "التغليف" }],
     palette: ["#122B45", "#D56230", "#F7E7CF", "#B58963"],
     sections: {
       brief: {
         en: "Build an identity for a specialty coffee brand with an Arabic name, that feels local and premium from the cup to the shopping bag.",
-        ar: "بناء هوية لعلامة قهوة مختصة باسم عربي، تبدو محلية وفاخرة من الكوب إلى الشنطة.",
+        ar: "هوية لعلامة قهوة مختصة باسم عربي، إحساسها محلي وفاخر من الكوب لحد الشنطة.",
       },
       concept: {
         en: "The journey: every cup is the end of a long road from the farm. The tagline “a taste worth the journey” and the dune-and-sun symbol tell the same story.",
-        ar: "الرحلة: كل كوب هو نهاية طريق طويل من المزرعة. عبارة «مذاق يستحق الرحلة» ورمز الكثبان والشمس يحكيان نفس القصة.",
+        ar: "الرحلة: كل كوب هو آخر طريق طويل من المزرعة. عبارة «مذاق يستحق الرحلة» ورمز الكثبان والشمس بيحكوا نفس الحكاية.",
       },
       strategy: {
         en: "One simple symbol that can live alone on small items, and a pattern of dunes that turns large surfaces into brand moments.",
-        ar: "رمز واحد بسيط يعيش وحده على العناصر الصغيرة، ونقشة كثبان تحوّل المساحات الكبيرة إلى لحظات للعلامة.",
+        ar: "رمز واحد بسيط يقف لوحده على الحاجات الصغيرة، ونقشة كثبان بتخلي المساحات الكبيرة تتكلم باسم العلامة.",
       },
       visual: {
         en: "Deep navy night, burnt-orange sun and sand cream, with a calligraphic Arabic logotype and textured dune patterns.",
-        ar: "كحلي ليلي عميق، وشمس برتقالية محروقة، وكريمي رملي، مع شعار عربي بخط مرسوم ونقشات كثبان بملمس.",
+        ar: "كحلي ليلي غامق، وبرتقالي محروق زي شمس الغروب، وكريمي رملي، مع شعار عربي مرسوم ونقشات كثبان بملمس رملي.",
       },
       development: {
         en: "The identity was presented as a brand book, then applied to cups, coffee bags, shopping bags, stickers, signage and a drive-through scene.",
-        ar: "تم تقديم الهوية في كتيّب للعلامة، ثم تطبيقها على الأكواب وأكياس البن والشنط والملصقات واللوحات ومشهد الطلب من السيارة.",
+        ar: "قدمت الهوية في كتيب للعلامة، وبعدين طبقتها على الأكواب وأكياس البن والشنط والملصقات واللوحات ومشهد الطلب من السيارة.",
       },
     },
     deliverables: [
@@ -303,7 +303,7 @@ PORTFOLIO.projects = [
       { src: "assets/work/safari/book-3.webp", caption: { en: "Cup in hand", ar: "الكوب في اليد" } },
       { src: "assets/work/safari/book-5.webp", caption: { en: "Coffee bags", ar: "أكياس البن" } },
       { src: "assets/work/safari/book-6.webp", caption: { en: "Tagline: a taste worth the journey", ar: "العبارة: مذاق يستحق الرحلة" } },
-      { src: "assets/work/safari/drive-through.webp", wide: true, caption: { en: "Drive-through handoff", ar: "التسليم من نافذة السيارة" } },
+      { src: "assets/work/safari/drive-through.webp", wide: true, caption: { en: "Drive-through handoff", ar: "الطلب من السيارة" } },
       { src: "assets/work/safari/pour.webp", caption: { en: "Arabic coffee pour", ar: "صب القهوة" } },
       { src: "assets/work/safari/bags.webp", wide: true, caption: { en: "Specialty coffee bags on roasted beans", ar: "أكياس القهوة المختصة على حبوب محمّصة" } },
       { src: "assets/work/safari/desert-brew.webp", caption: { en: "Desert brew", ar: "قهوة الصحراء" } },
@@ -325,7 +325,7 @@ PORTFOLIO.projects = [
     client: { en: "Rashf Café", ar: "رشف كافيه" },
     summary: {
       en: "A contemporary Arabic café identity built on one idea: a modern coffee experience with an authentic Arabic spirit. Coffee brown with a lively orange keeps it warm and energetic, and an Arabic logotype gives the mark its character while the Latin type stays simple. The system runs from the logo to cups in three sizes, coffee and paper bags, stickers, a donut box, the storefront and social media.",
-      ar: "هوية لمقهى عربي معاصر مبنية على فكرة واحدة: تجربة قهوة حديثة بروح عربية أصيلة. البني المستوحى من القهوة مع البرتقالي الحيوي يمنحانها الدفء والطاقة، والشعار العربي يعطي العلامة شخصيتها بينما يبقى الخط اللاتيني بسيطًا. يمتد النظام من الشعار إلى الأكواب بثلاثة مقاسات وأكياس البن والأكياس الورقية والملصقات وعلبة الدونات وواجهة المحل والسوشيال ميديا.",
+      ar: "هوية لمقهى عربي معاصر مبنية على فكرة واحدة: تجربة قهوة حديثة بروح عربية أصيلة. البني المستوحى من القهوة مع البرتقالي الحيوي بيدّوها دفء وطاقة، والشعار العربي هو اللي بيدي العلامة شخصيتها والخط اللاتيني فضل بسيط. والنظام ماشي من الشعار لحد الأكواب بثلاث مقاسات وأكياس البن والأكياس الورقية والملصقات وعلبة الدونات وواجهة المحل والسوشيال ميديا.",
     },
     cover: "assets/work/rashf/cover.webp",
     coverAlt: { en: "Rashf wordmark in white over a dark espresso machine", ar: "شعار رشف باللون الأبيض فوق ماكينة إسبريسو داكنة" },
@@ -334,7 +334,7 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Create an identity for a contemporary Arabic café that balances heritage and simplicity, and carries one experience from the logo to every touchpoint.",
-        ar: "تصميم هوية لكافيه عربي معاصر تجمع بين الأصالة والبساطة، وتنقل تجربة واحدة من الشعار إلى كل نقطة تواصل مع العميل.",
+        ar: "هوية لكافيه عربي معاصر تجمع بين الأصالة والبساطة، وتوصل نفس الإحساس من الشعار لحد كل حاجة العميل بيمسكها.",
       },
       concept: {
         en: "Core idea: a modern coffee experience with an authentic Arabic spirit.",
@@ -342,15 +342,15 @@ PORTFOLIO.projects = [
       },
       strategy: {
         en: "The project builds a complete experience that starts with the logo and extends to cups, bags and the storefront, to strengthen the brand's presence and build a strong visual connection with customers.",
-        ar: "يركز المشروع على خلق تجربة متكاملة تبدأ من الشعار وتمتد إلى التطبيقات المختلفة مثل الأكواب والأكياس والواجهة الخارجية، بهدف تعزيز حضور العلامة وبناء ارتباط بصري قوي مع العميل.",
+        ar: "الفكرة إن التجربة تبقى واحدة من أول ما تشوف الشعار لحد الكوب والكيس وواجهة المحل، فالعلامة تبقى حاضرة والعميل يربط الشكل بالمكان على طول.",
       },
       visual: {
         en: "Colours drawn from coffee (dark brown) with a lively orange that expresses energy and warmth. The Arabic logotype gives the mark its character, while the Latin type adds simplicity and clarity.",
-        ar: "ألوان مستوحاة من القهوة (البني الداكن) مع لمسة برتقالية نابضة بالحياة تعبّر عن الطاقة والدفء. الخط العربي في الشعار يعطي طابعًا فريدًا ومميزًا، بينما يعزز الخط الإنجليزي البساطة والوضوح.",
+        ar: "ألوان واخدة من القهوة (البني الغامق) مع لمسة برتقالي حيوية بتعبّر عن الطاقة والدفء. الخط العربي في الشعار هو اللي بيدي الطابع المميز، والخط الإنجليزي بيخلي الشكل بسيط وواضح.",
       },
       development: {
         en: "The system was rolled out to cups in three sizes, coffee bags, paper bags, stickers, a donut box and the storefront, then into a series of social media posts.",
-        ar: "تم تطبيق النظام على الأكواب بثلاثة مقاسات، وأكياس البن، والأكياس الورقية، والملصقات، وعلبة الدونات، والواجهة، ثم على سلسلة منشورات للسوشيال ميديا.",
+        ar: "طبقت النظام على الأكواب بثلاث مقاسات، وأكياس البن، والأكياس الورقية، والملصقات، وعلبة الدونات، والواجهة، وبعدين على سلسلة منشورات للسوشيال ميديا.",
       },
     },
     deliverables: [
@@ -372,7 +372,7 @@ PORTFOLIO.projects = [
       { src: "assets/work/rashf/b10.webp", caption: { en: "Donut box", ar: "علبة الدونات" } },
       { src: "assets/work/rashf/b11.webp", wide: true, caption: { en: "In the café", ar: "داخل المقهى" } },
       { src: "assets/work/rashf/storefront.webp", caption: { en: "Storefront", ar: "الواجهة الخارجية" } },
-      { src: "assets/work/rashf/s1.webp", caption: { en: "Social post: buy one, get one", ar: "منشور سوشيال: اطلب واحد وخذ الثاني" } },
+      { src: "assets/work/rashf/s1.webp", caption: { en: "Social post: buy one, get one", ar: "منشور سوشيال: اشتري واحد وخد التاني" } },
       { src: "assets/work/rashf/s2.webp", caption: { en: "Social post: your day starts with a sip", ar: "منشور سوشيال: من أول رشفة" } },
       { src: "assets/work/rashf/s3.webp", caption: { en: "Social post: offer", ar: "منشور سوشيال: عرض" } },
       { src: "assets/work/rashf/s4.webp", caption: { en: "Social post: delivery", ar: "منشور سوشيال: التوصيل" } },
@@ -385,7 +385,7 @@ PORTFOLIO.projects = [
   {
     slug: "chillpop",
     sector: { en: "Ice cream", ar: "آيس كريم" },
-    oneLine: { en: "A glossy, melting wordmark and candy palette that make the brand feel fun from the first glance.", ar: "شعار لامع يذوب بالألوان ولوحة حلوى تجعل العلامة مرحة من أول نظرة." },
+    oneLine: { en: "A glossy, melting wordmark and candy palette that make the brand feel fun from the first glance.", ar: "شعار لامع سايح بالألوان وألوان حلوى بتخلي العلامة مرحة من أول نظرة." },
     selfInitiated: true,
     featured: true,
     category: "brand-identity",
@@ -394,7 +394,7 @@ PORTFOLIO.projects = [
     client: { en: "ChillPop Ice Cream", ar: "تشيل بوب آيس كريم" },
     summary: {
       en: "An ice cream brand built on “refresh with every bite”: a glossy, bubbly wordmark that looks like it is melting with colour. Candy pink and grape purple with drops of flavour make it feel fun and generous at first glance, in Arabic and English. I applied it to cups, a family tub, takeaway cups, stickers, an apron and the storefront, and presented it as a 9-slide Instagram showcase.",
-      ar: "علامة آيس كريم مبنية على «انتعش مع كل لقمة»: شعار لامع ومنتفخ يبدو كأنه يذوب بالألوان. الوردي والبنفسجي مع قطرات النكهات يجعلانها مرحة وكريمة من أول نظرة، بالعربي والإنجليزي. طبّقتها على الأكواب والعلبة العائلية وأكواب السفري والملصقات والمريلة وواجهة المحل، وقدّمتها في عرض انستجرام من 9 شرائح.",
+      ar: "علامة آيس كريم مبنية على «انتعش مع كل لقمة»: شعار لامع ومنتفخ يبدو كأنه يذوب بالألوان. الوردي والبنفسجي مع قطرات النكهات بيخلوها مرحة ومبهجة من أول نظرة، بالعربي والإنجليزي. طبقتها على الأكواب والعلبة العائلية وأكواب السفري والملصقات والمريلة وواجهة المحل، وقدمتها في عرض انستجرام من 9 شرائح.",
     },
     cover: "assets/work/chillpop/cover.webp",
     coverAlt: { en: "ChillPop logo in pink and purple with the line “Refresh with every bite”", ar: "شعار تشيل بوب بالوردي والبنفسجي مع عبارة «انتعش بكل لقمة»" },
@@ -403,19 +403,19 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Create an ice cream brand that feels fun and generous from the first glance, and works in Arabic and English across cups, tubs, merchandise and the shop itself.",
-        ar: "صناعة علامة آيس كريم تحسّها مرحة وكريمة من أول نظرة، وتعمل بالعربي والإنجليزي على الأكواب والعلب والمنتجات والمحل نفسه.",
+        ar: "علامة آيس كريم إحساسها مرح ومبهج من أول نظرة، وتشتغل بالعربي والإنجليزي على الأكواب والعلب والمنتجات والمحل نفسه.",
       },
       concept: {
         en: "“Refresh with every bite.” A bubbly, glossy wordmark that looks like it is melting with colour, surrounded by drops and splashes of flavour.",
-        ar: "«انتعش بكل لقمة». شعار منتفخ ولامع كأنه يذوب بالألوان، تحيط به قطرات ورشّات من النكهات.",
+        ar: "«انتعش بكل لقمة». شعار منتفخ ولامع كأنه سايح بالألوان، وحواليه قطرات ورشات من النكهات.",
       },
       visual: {
         en: "Candy pink and grape purple on a soft cream base, with mint, orange and yellow drops; organic splash shapes that wrap around every surface.",
-        ar: "وردي حلوى وبنفسجي عنبي على خلفية كريمية ناعمة، مع قطرات نعناعي وبرتقالي وأصفر، وأشكال رشّات عضوية تلتف على كل سطح.",
+        ar: "وردي حلوى وبنفسجي عنبي على خلفية كريمي ناعمة، مع قطرات نعناعي وبرتقالي وأصفر، وأشكال رشات عضوية بتلف حوالين كل سطح.",
       },
       development: {
         en: "The logo was drawn in Illustrator, then applied to cups, a family tub, takeaway cups, stickers, an apron and the storefront, and presented as a 9-slide Instagram showcase built in Photoshop.",
-        ar: "تم رسم الشعار على إليستريتور، ثم تطبيقه على الأكواب والعلبة العائلية وأكواب السفري والملصقات والمريلة وواجهة المحل، وعرضه في 9 شرائح على انستجرام مصممة على فوتوشوب.",
+        ar: "رسمت الشعار على إليستريتور، وبعدين طبقته على الأكواب والعلبة العائلية وأكواب السفري والملصقات والمريلة وواجهة المحل، وقدمته في 9 شرائح على انستجرام متصممة على فوتوشوب.",
       },
     },
     deliverables: [
@@ -441,7 +441,7 @@ PORTFOLIO.projects = [
   {
     slug: "zeina",
     sector: { en: "Jewellery", ar: "مجوهرات" },
-    oneLine: { en: "Identity and packaging where every piece feels like a gift, down to the ring box and the foil.", ar: "هوية وتغليف تجعل كل قطعة تبدو كهدية، حتى علبة الخاتم والفويل." },
+    oneLine: { en: "Identity and packaging where every piece feels like a gift, down to the ring box and the foil.", ar: "هوية وتغليف بيخلوا كل قطعة تحس إنها هدية، حتى علبة الخاتم والفويل." },
     selfInitiated: true,
     featured: true,
     category: "brand-identity",
@@ -450,7 +450,7 @@ PORTFOLIO.projects = [
     client: { en: "Zeina & More Jewellery", ar: "زينة للمجوهرات" },
     summary: {
       en: "A jewellery identity built on one idea: every piece should feel like a gift. A soft, flower-like symbol drawn from interlocking curves, like links in a chain, sits with a light wordmark in coral, blush and pearl tones. In jewellery the packaging is part of the product, so the mark was refined for tags and ring boxes and applied across boxes, cards and swing tags, with gold foil for the premium line.",
-      ar: "هوية مجوهرات مبنية على فكرة واحدة: أن تبدو كل قطعة كهدية. رمز ناعم يشبه الزهرة مرسوم من منحنيات متداخلة كحلقات السلسلة، مع شعار خفيف بدرجات المرجاني والوردي واللؤلؤي. في المجوهرات التغليف جزء من المنتج، لذلك تم ضبط الرمز للبطاقات الصغيرة وعلب الخواتم، وتطبيقه على العلب والبطاقات والتاجات، مع الفويل الذهبي للخط الفاخر.",
+      ar: "هوية مجوهرات مبنية على فكرة واحدة: كل قطعة تحس إنها هدية. رمز ناعم شبه الزهرة مرسوم من منحنيات متداخلة زي حلقات السلسلة، مع شعار خفيف بدرجات المرجاني والوردي واللؤلؤي. في المجوهرات التغليف جزء من المنتج، فالرمز اتظبط للبطاقات الصغيرة وعلب الخواتم، واتطبق على العلب والبطاقات والتاجات، مع الفويل الذهبي للخط الفاخر.",
     },
     cover: "assets/work/zeina/packaging.webp",
     coverAlt: { en: "Zeina jewellery boxes, cards and tags on red", ar: "علب مجوهرات زينة وبطاقاتها على خلفية حمراء" },
@@ -459,23 +459,23 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Create a brand that feels delicate and timeless, and that makes every piece feel like a gift from the moment it is unboxed.",
-        ar: "بناء علامة تبدو رقيقة وخالدة، وتجعل كل قطعة تبدو هدية من لحظة فتح العلبة.",
+        ar: "علامة إحساسها رقيق وما بيقدمش، وتخلي كل قطعة تبان هدية من لحظة فتح العلبة.",
       },
       concept: {
         en: "A soft, flower-like symbol drawn from interlocking curves, like links in a chain, paired with a light, open wordmark.",
-        ar: "رمز ناعم يشبه الزهرة من منحنيات متشابكة كحلقات السلسلة، مع شعار كتابي خفيف ومفتوح.",
+        ar: "رمز ناعم شبه الزهرة من منحنيات متشابكة زي حلقات السلسلة، مع شعار كتابي خفيف ومفتوح.",
       },
       strategy: {
         en: "In jewellery the packaging is part of the product. The identity is built to look its best on velvet, card and foil.",
-        ar: "في المجوهرات، التغليف جزء من المنتج. لذلك بُنيت الهوية لتظهر بأفضل شكل على المخمل والكرتون والفويل.",
+        ar: "في المجوهرات التغليف جزء من المنتج، فالهوية اتبنت عشان تبان أحلى ما يمكن على المخمل والكرتون والفويل.",
       },
       visual: {
         en: "Coral, blush and pearl tones with a warm taupe; generous spacing; gold foil on cream for the premium line.",
-        ar: "درجات المرجاني والوردي واللؤلؤي مع بيج دافئ، ومساحات واسعة، وفويل ذهبي على كريمي للخط الفاخر.",
+        ar: "درجات المرجاني والوردي واللؤلؤي مع بيج دافي، ومساحات فاضية مريحة، وفويل ذهبي على كريمي للخط الفاخر.",
       },
       development: {
         en: "The mark was refined for small sizes such as tags and ring boxes, then applied across boxes, cards and swing tags.",
-        ar: "تم ضبط الرمز ليظهر بوضوح في المقاسات الصغيرة كالبطاقات وعلب الخواتم، ثم تطبيقه على العلب والكروت وبطاقات التعليق.",
+        ar: "الرمز اتظبط عشان يبان واضح في المقاسات الصغيرة زي البطاقات وعلب الخواتم، وبعدين اتطبق على العلب والكروت وبطاقات التعليق.",
       },
     },
     deliverables: [
@@ -494,7 +494,7 @@ PORTFOLIO.projects = [
   {
     slug: "caredrive",
     sector: { en: "Child transport", ar: "نقل الأطفال" },
-    oneLine: { en: "A C and D that form one protective mark around a child, built to read at app-icon size.", ar: "حرفا C وD يشكّلان رمزًا واحدًا يحمي الطفل، واضحًا حتى بحجم أيقونة التطبيق." },
+    oneLine: { en: "A C and D that form one protective mark around a child, built to read at app-icon size.", ar: "حرفا C وD بيعملوا رمز واحد بيحمي الطفل، وبيبان واضح حتى وهو صغير بحجم أيقونة التطبيق." },
     featured: true,
     category: "brand-identity",
     year: "2026",
@@ -502,20 +502,20 @@ PORTFOLIO.projects = [
     client: { en: "CareDrive", ar: "كير درايف" },
     summary: {
       en: "A logo for a child transportation platform, built on the idea that parents look for reassurance, not transport. The C and D form one mark: the outer shapes make a protective enclosure around a central circle, the child. Simple circles and balanced curves keep it clear at every size, tested on an app icon, business cards, letterhead, ID badges and vehicle branding.",
-      ar: "شعار لمنصة نقل الأطفال، مبني على فكرة أن الأهل يبحثون عن الطمأنينة لا عن وسيلة نقل. الحرفان C وD يشكّلان رمزًا واحدًا: الأشكال الخارجية تصنع حماية حول دائرة في المنتصف هي الطفل. الدوائر البسيطة والمنحنيات المتوازنة تبقيه واضحًا في كل الأحجام، وتمت تجربته على أيقونة التطبيق وكروت العمل والأوراق الرسمية وبطاقات التعريف وتغليف المركبات.",
+      ar: "شعار لمنصة نقل أطفال، مبني على فكرة إن الأهل بيدوروا على الطمأنينة مش على وسيلة نقل. الحرفين C وD بيعملوا رمز واحد: الأشكال الخارجية بتعمل حضن حوالين دائرة في النص هي الطفل. الدوائر البسيطة والمنحنيات المتوازنة بيخلوه واضح في كل المقاسات، واتجرب على أيقونة التطبيق وكروت العمل والأوراق الرسمية وبطاقات التعريف وتغليف العربيات.",
     },
     cover: "assets/work/caredrive/p10.webp",
-    coverAlt: { en: "CareDrive identity on a poster, phone, cup, badge and car", ar: "هوية كير درايف على بوستر وهاتف وكوب وبطاقة وسيارة" },
+    coverAlt: { en: "CareDrive identity on a poster, phone, cup, badge and car", ar: "هوية كير درايف على بوستر وموبايل وكوب وبطاقة وعربية" },
     services: [{ en: "Logo design", ar: "تصميم الشعار" }, { en: "Brand presentation", ar: "عرض الهوية" }],
     palette: ["#2D8CFF", "#4CCB6B", "#E08F2C", "#00BFCB"],
     sections: {
       brief: {
         en: "Parents are not looking for transportation, they are looking for reassurance. The identity had to communicate care, protection and trust before movement.",
-        ar: "الأهل لا يبحثون عن مواصلات، بل عن الاطمئنان. كان على الهوية أن توصل الرعاية والحماية والثقة قبل الحركة.",
+        ar: "الأهل مش بيدوروا على مواصلات، بيدوروا على الاطمئنان. فالهوية كان لازم توصل الرعاية والحماية والثقة قبل الحركة.",
       },
       concept: {
         en: "The symbol combines the initials C and D into one mark: the outer shapes form a protective enclosure and the central circle represents the child.",
-        ar: "يجمع الرمز الحرفين C وD في علامة واحدة: الأشكال الخارجية تكوّن حضنًا يحمي، والدائرة في المنتصف تمثل الطفل.",
+        ar: "الرمز بيجمع الحرفين C وD في علامة واحدة: الأشكال الخارجية بتعمل حضن بيحمي، والدائرة اللي في النص هي الطفل.",
       },
       visual: {
         en: "Drive Blue, Care Green, Child Orange and Protect Teal; Poppins for headlines and Inter for text.",
@@ -523,7 +523,7 @@ PORTFOLIO.projects = [
       },
       development: {
         en: "Built from simple circles and balanced curves, with a defined clear space, then tested on business cards, an app icon, letterhead, ID badges and vehicle branding.",
-        ar: "بُني الشعار من دوائر بسيطة ومنحنيات متوازنة مع مساحة أمان محددة، ثم جُرّب على الكروت وأيقونة التطبيق والأوراق الرسمية وبطاقات الموظفين وتغليف السيارات.",
+        ar: "الشعار اتبنى من دوائر بسيطة ومنحنيات متوازنة مع مساحة أمان محددة، وبعدين اتجرب على الكروت وأيقونة التطبيق والأوراق الرسمية وبطاقات الموظفين وتغليف العربيات.",
       },
     },
     deliverables: [
@@ -549,7 +549,7 @@ PORTFOLIO.projects = [
   {
     slug: "visory",
     sector: { en: "Visual production", ar: "إنتاج بصري" },
-    oneLine: { en: "A V merged with a play button, plus a guideline that keeps the brand consistent everywhere.", ar: "حرف V مدمج مع زر التشغيل، ودليل يحافظ على اتساق العلامة في كل مكان." },
+    oneLine: { en: "A V merged with a play button, plus a guideline that keeps the brand consistent everywhere.", ar: "حرف V مدمج مع زر التشغيل، ودليل بيحافظ على شكل العلامة ثابت في كل مكان." },
     featured: false,
     category: "brand-identity",
     year: "2026",
@@ -557,7 +557,7 @@ PORTFOLIO.projects = [
     client: { en: "Visory", ar: "فيزوري" },
     summary: {
       en: "A brand guideline for Visory, a visual production brand: “Where Vision Becomes Story”. The mark merges a V with a play button, so the name and the act of telling stories through video become one shape. A bold orange palette keeps it energetic, and the guideline sets construction, colour, type and applications on equipment, backdrops and merchandise.",
-      ar: "دليل هوية لـ Visory، علامة إنتاج بصري: «حيث تتحول الرؤية إلى قصة». يدمج الرمز حرف V مع زر التشغيل، فيصبح الاسم وفعل الحكي بالفيديو شكلًا واحدًا. البرتقالي الجريء يمنحها الطاقة، والدليل يحدد بناء الشعار والألوان والخطوط والتطبيقات على المعدات والخلفيات والهدايا الدعائية.",
+      ar: "دليل هوية لـ Visory، علامة إنتاج بصري: «حيث تتحول الرؤية إلى قصة». يدمج الرمز حرف V مع زر التشغيل، فيصبح الاسم وفعل الحكي بالفيديو شكلًا واحدًا. البرتقالي الجريء بيديها طاقة، والدليل بيحدد بناء الشعار والألوان والخطوط والتطبيقات على المعدات والخلفيات والهدايا الدعائية.",
     },
     cover: "assets/work/visory/p11.webp",
     coverAlt: { en: "A camera carrying the Visory logo", ar: "كاميرا عليها شعار فيزوري" },
@@ -566,19 +566,19 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Give a visual production brand a clear, energetic identity and a guideline that keeps it consistent across website, social media and print.",
-        ar: "منح علامة إنتاج مرئي هوية واضحة ونشيطة، ودليلًا يحافظ على اتساقها في الموقع والسوشيال ميديا والمطبوعات.",
+        ar: "علامة إنتاج بصري يبقى لها هوية واضحة ومليانة طاقة، ودليل يحافظ على شكلها ثابت في الموقع والسوشيال ميديا والمطبوعات.",
       },
       concept: {
         en: "The mark combines a V with a play button, so the name and the act of telling stories through video are one shape.",
-        ar: "يجمع الشعار حرف V مع زر التشغيل، فيصبح الاسم وفكرة رواية القصص بالفيديو شكلًا واحدًا.",
+        ar: "الشعار بيجمع حرف V مع زر التشغيل، فالاسم وفكرة الحكي بالفيديو بيبقوا شكل واحد.",
       },
       visual: {
         en: "Primary orange for the logo and key elements, dark orange for highlights, gray for secondary text, on white and black. Montserrat for Latin and Noto Kufi Arabic for Arabic.",
-        ar: "برتقالي أساسي للشعار والعناصر الرئيسية، وبرتقالي داكن للتمييز، ورمادي للنصوص الثانوية، على الأبيض والأسود. خط Montserrat للاتيني وNoto Kufi Arabic للعربي.",
+        ar: "برتقالي أساسي للشعار والعناصر الرئيسية، وبرتقالي غامق لإبراز العناصر، ورمادي للنصوص الثانوية، على الأبيض والأسود. خط Montserrat للاتيني وNoto Kufi Arabic للعربي.",
       },
       development: {
         en: "The guideline covers logo and symbol construction, usage, colour, typography and brand applications on equipment, backdrops and merchandise.",
-        ar: "يغطي الدليل بناء الشعار والرمز، وطرق الاستخدام، والألوان، والخطوط، وتطبيقات الهوية على المعدات والخلفيات والمنتجات.",
+        ar: "الدليل بيغطي بناء الشعار والرمز، وطرق الاستخدام، والألوان، والخطوط، وتطبيقات الهوية على المعدات والخلفيات والمنتجات.",
       },
     },
     deliverables: [
@@ -604,7 +604,7 @@ PORTFOLIO.projects = [
   {
     slug: "wasabi",
     sector: { en: "Restaurant", ar: "مطعم" },
-    oneLine: { en: "Chopsticks lifting a red sun, with the menu leading a bilingual identity system.", ar: "عيدان تحمل شمسًا حمراء، والمنيو يقود نظام هوية بلغتين." },
+    oneLine: { en: "Chopsticks lifting a red sun, with the menu leading a bilingual identity system.", ar: "عيدان شايلة شمس حمرا، والمنيو هو نجم هوية بلغتين." },
     selfInitiated: true,
     featured: false,
     category: "editorial-print",
@@ -613,7 +613,7 @@ PORTFOLIO.projects = [
     client: { en: "Wasabi Sushi Restaurant", ar: "مطعم وسابي للسوشي" },
     summary: {
       en: "A sushi restaurant identity built on one symbol: chopsticks lifting a red sun, saying Japan, food and freshness at once. A restaurant brand is read in the hand, so the menu leads the system, with clear sections in deep green and wasabi green. It extends to business cards, chopstick sleeves, cups, bags and takeaway boxes.",
-      ar: "هوية مطعم سوشي مبنية على رمز واحد: عيدان تحمل شمسًا حمراء، تقول اليابان والطعام والانتعاش في آن واحد. هوية المطعم تُقرأ باليد، لذلك يقود المنيو النظام بأقسام واضحة بالأخضر الداكن وأخضر الوسابي. وتمتد إلى كروت العمل وأغلفة العيدان والأكواب والشنط وعلب السفري.",
+      ar: "هوية مطعم سوشي مبنية على رمز واحد: عيدان شايلة شمس حمرا، بتقول يابان وأكل وانتعاش في نفس اللحظة. هوية المطعم بتتقري بالإيد، فالمنيو هي اللي بتقود النظام بأقسام واضحة بالأخضر الغامق وأخضر الوسابي. وبعدين بتمتد لكروت العمل وأغلفة العيدان والأكواب والشنط وعلب السفري.",
     },
     cover: "assets/work/wasabi/w3.webp",
     coverAlt: { en: "Wasabi restaurant storefront at night", ar: "واجهة مطعم وسابي ليلًا" },
@@ -622,23 +622,23 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Give a sushi restaurant a bold identity that works in Arabic and English, from the menu to takeaway packaging.",
-        ar: "منح مطعم سوشي هوية جريئة تعمل بالعربي والإنجليزي، من المنيو إلى تغليف الطلبات الخارجية.",
+        ar: "مطعم سوشي يبقى له هوية جريئة تشتغل بالعربي والإنجليزي، من المنيو لحد تغليف الطلبات الخارجية.",
       },
       concept: {
         en: "Chopsticks lifting a red sun: one symbol that says Japan, food and freshness at once.",
-        ar: "عيدان أكل ترفع شمسًا حمراء: رمز واحد يقول اليابان والطعام والانتعاش في نفس الوقت.",
+        ar: "عيدان أكل رافعة شمس حمرا: رمز واحد بيقول يابان وأكل وانتعاش في نفس الوقت.",
       },
       strategy: {
         en: "A restaurant identity is read in the hand. The menu is treated as the main brand object, with clear sections and generous spacing.",
-        ar: "هوية المطعم تُقرأ في اليد، لذلك عوملت المنيو كأهم عنصر في العلامة، بأقسام واضحة ومساحات مريحة.",
+        ar: "هوية المطعم بتتقري في الإيد، فالمنيو اتعاملت كأهم عنصر في العلامة، بأقسام واضحة ومساحات مريحة.",
       },
       visual: {
         en: "Deep green, wasabi green and a single red dot; a brush-style Latin wordmark with DIN Next Arabic for the Arabic name.",
-        ar: "أخضر داكن وأخضر الوسابي ونقطة حمراء واحدة، وشعار لاتيني بأسلوب الفرشاة مع DIN Next Arabic للاسم العربي.",
+        ar: "أخضر غامق وأخضر الوسابي ونقطة حمرا واحدة، وشعار لاتيني بأسلوب الفرشاة مع DIN Next Arabic للاسم العربي.",
       },
       development: {
         en: "Applied to the menu, business cards, chopstick sleeves, cups, bags and takeaway boxes, with a wave pattern for backgrounds.",
-        ar: "تم التطبيق على المنيو، والكروت، وأغلفة العيدان، والأكواب، والأكياس، وعلب الطلبات، مع نقشة أمواج للخلفيات.",
+        ar: "اتطبقت على المنيو، والكروت، وأغلفة العيدان، والأكواب، والأكياس، وعلب الطلبات، مع نقشة أمواج للخلفيات.",
       },
     },
     deliverables: [
@@ -662,7 +662,7 @@ PORTFOLIO.projects = [
   {
     slug: "piattino",
     sector: { en: "Café", ar: "مقهى" },
-    oneLine: { en: "A smiling-waiter mascot that gives a small café a personality customers remember.", ar: "شخصية نادل مبتسم تمنح المقهى الصغير طابعًا يتذكره الزبائن." },
+    oneLine: { en: "A smiling-waiter mascot that gives a small café a personality customers remember.", ar: "شخصية نادل مبتسم بتدي المقهى الصغير طابع الزبائن يفتكروه." },
     selfInitiated: true,
     featured: false,
     category: "brand-identity",
@@ -671,7 +671,7 @@ PORTFOLIO.projects = [
     client: { en: "Piattino Café", ar: "بياتينو كافيه" },
     summary: {
       en: "A café identity led by a character. Piattino is Italian for the small plate a coffee cup sits on, so the mascot, a smiling waiter, offers that cup to you. A character gives a small café a personality that is easy to remember, and it carries across cups, bags and carriers with an orange brush ring, teal and mint, and a hand-lettered wordmark.",
-      ar: "هوية مقهى تقودها شخصية. كلمة Piattino تعني بالإيطالية الصحن الصغير الذي يوضع عليه فنجان القهوة، لذلك تقدّم لك الشخصية، نادل مبتسم، ذلك الفنجان. الشخصية تمنح المقهى الصغير طابعًا يسهل تذكّره، وتمتد إلى الأكواب والأكياس والحوامل مع حلقة برتقالية بضربة فرشاة، والتركواز والنعناعي، وشعار مكتوب باليد.",
+      ar: "هوية مقهى تقودها شخصية. كلمة Piattino بالإيطالي معناها الصحن الصغير اللي بيتحط عليه فنجان القهوة، فالشخصية، نادل مبتسم، بيقدم لك الفنجان ده بنفسه. الشخصية بتدي المقهى الصغير طابع سهل يتحفظ، وبتمشي على الأكواب والأكياس والحوامل مع حلقة برتقالي بضربة فرشاة، وتركوازي ونعناعي، وشعار مكتوب بالإيد.",
     },
     cover: "assets/work/piattino/cover.webp",
     coverAlt: { en: "Piattino Café illustrated logo in a warm café interior", ar: "شعار بياتينو كافيه المرسوم داخل مقهى دافئ" },
@@ -680,23 +680,23 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Create a warm, approachable café brand that customers recognise instantly on cups and bags.",
-        ar: "بناء علامة مقهى دافئة وقريبة من الناس، يتعرف عليها العميل فورًا على الأكواب والأكياس.",
+        ar: "علامة مقهى دافية وقريبة من الناس، العميل يعرفها على طول على الأكواب والأكياس.",
       },
       concept: {
         en: "Piattino is Italian for the small plate a coffee cup sits on. The mascot, a smiling waiter, offers that cup to you.",
-        ar: "بياتينو كلمة إيطالية تعني الصحن الصغير الذي يوضع عليه فنجان القهوة. والشخصية، نادل مبتسم، يقدّم لك هذا الفنجان.",
+        ar: "بياتينو كلمة إيطالي معناها الصحن الصغير اللي بيتحط عليه فنجان القهوة. والشخصية، نادل مبتسم، بيقدم لك الفنجان ده.",
       },
       strategy: {
         en: "A character gives a small café a personality that is easy to remember and easy to extend across packaging and social.",
-        ar: "الشخصية تمنح المقهى الصغير طابعًا سهل التذكر وسهل التوسع على التغليف والسوشيال.",
+        ar: "الشخصية بتدي المقهى الصغير طابع سهل يتحفظ وسهل يكبر على التغليف والسوشيال.",
       },
       visual: {
         en: "Orange brush ring, teal and mint, chocolate brown, and a hand-lettered script wordmark; a playful swirl pattern for packaging.",
-        ar: "حلقة فرشاة برتقالية، وتيل ونعناعي، وبني شوكولاتة، وشعار بخط يدوي، مع نقشة دوامات مرحة للتغليف.",
+        ar: "حلقة فرشاة برتقالي، وتركوازي ونعناعي، وبني شوكولاتة، وشعار بخط الإيد، مع نقشة دوامات مرحة للتغليف.",
       },
       development: {
         en: "The logo was tested on dark, cream and mint grounds, then applied to cups, bags and carriers.",
-        ar: "تم اختبار الشعار على خلفيات داكنة وكريمية ونعناعية، ثم تطبيقه على الأكواب والأكياس وحاملات الأكواب.",
+        ar: "الشعار اتجرب على خلفيات غامقة وكريمي ونعناعي، وبعدين اتطبق على الأكواب والأكياس وحاملات الأكواب.",
       },
     },
     deliverables: [{ en: "Character logo & variations", ar: "الشعار بالشخصية وتنويعاته" }, { en: "Packaging pattern", ar: "نقشة التغليف" }, { en: "Cups, bags & carriers", ar: "الأكواب والأكياس والحاملات" }],
@@ -711,7 +711,7 @@ PORTFOLIO.projects = [
   {
     slug: "club-925",
     sector: { en: "Sport & lifestyle", ar: "رياضة وأسلوب حياة" },
-    oneLine: { en: "Interlocked 9, 2 and 5 in one mark, built to stay recognisable on fabric.", ar: "الأرقام 9 و2 و5 متداخلة في رمز واحد يبقى واضحًا على القماش." },
+    oneLine: { en: "Interlocked 9, 2 and 5 in one mark, built to stay recognisable on fabric.", ar: "الأرقام 9 و2 و5 متداخلة في رمز واحد بيبان واضح على القماش." },
     selfInitiated: true,
     featured: false,
     category: "brand-identity",
@@ -720,7 +720,7 @@ PORTFOLIO.projects = [
     client: { en: "925 Club", ar: "925 كلوب" },
     summary: {
       en: "A sporty identity for 925 Club under the line “Together, we thrive from 9 to 5”. The numbers 9, 2 and 5 interlock into one mark with a hand-written “Club” for a human touch, in royal blue and lime green that stay recognisable on fabric. It is applied to t-shirts, jackets, bags, bottles, cups, caps and gym imagery.",
-      ar: "هوية رياضية لـ 925 كلوب تحت عبارة «معًا نزدهر من 9 إلى 5». الأرقام 9 و2 و5 متداخلة في رمز واحد مع كلمة «Club» مكتوبة باليد لِلمسة إنسانية، بالأزرق الملكي والأخضر الليموني اللذين يبقيان واضحين على القماش. مطبّقة على التيشيرتات والجاكيتات والشنط والزجاجات والأكواب والكابات وصور الجيم.",
+      ar: "هوية رياضية لـ 925 كلوب تحت عبارة «معًا نزدهر من 9 إلى 5». الأرقام 9 و2 و5 متداخلة في رمز واحد مع كلمة «Club» مكتوبة بالإيد للمسة إنسانية، بالأزرق الملكي والأخضر الليموني وبيبانوا واضحين على القماش. واتطبقت على التيشيرتات والجاكيتات والشنط والزجاجات والأكواب والكابات وصور الجيم.",
     },
     cover: "assets/work/club-925/cover.webp",
     coverAlt: { en: "925 Club logo and applications on sportswear", ar: "شعار 925 كلوب وتطبيقاته على الملابس الرياضية" },
@@ -729,15 +729,15 @@ PORTFOLIO.projects = [
     sections: {
       concept: {
         en: "The numbers 9, 2 and 5 are interlocked into one mark, with a hand-written “Club” for a friendly, human touch.",
-        ar: "الأرقام 9 و2 و5 متداخلة في علامة واحدة، مع كلمة «Club» بخط يدوي لإحساس ودود وإنساني.",
+        ar: "الأرقام 9 و2 و5 متداخلة في علامة واحدة، مع كلمة «Club» بخط الإيد لإحساس ودود وإنساني.",
       },
       visual: {
         en: "Royal blue and lime green with a blue-to-green gradient: energetic, sporty and easy to recognise on fabric.",
-        ar: "أزرق ملكي وأخضر ليموني مع تدرج من الأزرق للأخضر: طاقة وروح رياضية وسهولة تمييز على القماش.",
+        ar: "أزرق ملكي وأخضر ليموني مع تدرج من الأزرق للأخضر: مليان طاقة وروح رياضية وبيتعرف بسرعة على القماش.",
       },
       development: {
         en: "Applied to t-shirts, jackets, drawstring and duffel bags, bottles, cups, caps and gym imagery.",
-        ar: "تم التطبيق على التيشيرتات والجاكيتات والشنط والزجاجات والأكواب والكابات وصور الجيم.",
+        ar: "اتطبقت على التيشيرتات والجاكيتات والشنط والزجاجات والأكواب والكابات وصور الجيم.",
       },
     },
     deliverables: [
@@ -757,7 +757,7 @@ PORTFOLIO.projects = [
   {
     slug: "icaur-v27",
     sector: { en: "Automotive", ar: "سيارات" },
-    oneLine: { en: "Six posts that read as one journey, from the open desert to Riyadh at night.", ar: "ستة منشورات تُقرأ كرحلة واحدة، من الصحراء المفتوحة إلى الرياض ليلًا." },
+    oneLine: { en: "Six posts that read as one journey, from the open desert to Riyadh at night.", ar: "ست منشورات بيتقروا كرحلة واحدة، من الصحرا المفتوحة لحد الرياض بالليل." },
     selfInitiated: true,
     featured: true,
     category: "social-media",
@@ -766,7 +766,7 @@ PORTFOLIO.projects = [
     client: { en: "iCAUR V27", ar: "إيكار V27" },
     summary: {
       en: "A social campaign for the iCAUR V27 SUV built as one journey: open desert, mountain road, canyon at sunset, a desert highway and Riyadh at night. Each post is a scene with a short Arabic line, while the key specs and the “book a test drive” button sit in the same place every time, so six posts read as one campaign.",
-      ar: "حملة سوشيال لسيارة إيكار V27 مبنية كرحلة واحدة: صحراء مفتوحة، وطريق جبلي، ووادٍ وقت الغروب، وطريق صحراوي، والرياض ليلًا. كل منشور مشهد بعبارة عربية قصيرة، بينما تبقى المواصفات الأساسية وزر «احجز تجربة قيادتك» في المكان نفسه دائمًا، فتُقرأ المنشورات الستة كحملة واحدة.",
+      ar: "حملة سوشيال لعربية إيكار V27 مبنية كرحلة واحدة: صحرا مفتوحة، وطريق جبلي، ووادي وقت الغروب، وطريق صحراوي، والرياض بالليل. كل منشور مشهد بعبارة عربية قصيرة، والمواصفات الأساسية وزر «احجز تجربة قيادتك» ثابتين في مكانهم كل مرة، فالست منشورات بيتقروا كحملة واحدة.",
     },
     cover: "assets/work/icaur-v27/cover.webp",
     coverAlt: { en: "iCAUR V27 in the desert at sunset with the line “the adventure starts here”", ar: "إيكار V27 في الصحراء وقت الغروب مع عبارة «المغامرة تبدأ هنا»" },
@@ -775,23 +775,23 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Present the V27 as a capable, premium SUV for both the city and the desert, in a set of posts that feel like one campaign.",
-        ar: "تقديم V27 كسيارة SUV قوية وفاخرة للمدينة والصحراء، في مجموعة منشورات تبدو حملة واحدة.",
+        ar: "V27 تبان SUV قوية وفاخرة للمدينة والصحرا، في مجموعة منشورات شكلها حملة واحدة.",
       },
       concept: {
         en: "Each post is a scene: open desert, mountain road, canyon at sunset, a desert highway and Riyadh at night. Together they tell one journey with short Arabic lines like “the adventure starts here”.",
-        ar: "كل منشور مشهد: صحراء مفتوحة، وطريق جبلي، ووادٍ وقت الغروب، وطريق صحراوي، والرياض ليلًا. معًا تحكي رحلة واحدة بعبارات عربية قصيرة مثل «المغامرة تبدأ هنا».",
+        ar: "كل منشور مشهد: صحرا مفتوحة، وطريق جبلي، ووادي وقت الغروب، وطريق صحراوي، والرياض بالليل. وكلهم على بعض بيحكوا رحلة واحدة بعبارات عربية قصيرة زي «المغامرة تبدأ هنا».",
       },
       strategy: {
         en: "The key specs (AWD, 449 hp, 995 km range) and the “book a test drive” button sit in the same place on every post, so the series reads as a system and each fact is easy to find.",
-        ar: "المواصفات الأساسية (دفع رباعي، 449 حصانًا، مدى 995 كم) وزر «احجز تجربة قيادتك» في نفس المكان في كل منشور، فتُقرأ السلسلة كنظام ويسهل إيجاد كل معلومة.",
+        ar: "المواصفات الأساسية (دفع رباعي، 449 حصان، مدى 995 كم) وزر «احجز تجربة قيادتك» في نفس المكان في كل منشور، فالسلسلة بتبان نظام واحد وكل معلومة مكانها معروف.",
       },
       visual: {
         en: "Deep blue gradients, warm sand tones matching the car colour, and a cinematic colour grade across every scene.",
-        ar: "تدرجات أزرق داكن، ودرجات رملية دافئة تتناغم مع لون السيارة، وتلوين سينمائي موحّد في كل المشاهد.",
+        ar: "تدرجات أزرق غامق، ودرجات رملية دافية ماشية مع لون العربية، وتلوين سينمائي واحد في كل المشاهد.",
       },
       development: {
         en: "Designed in Photoshop with AI-assisted imagery, keeping the car itself accurate in every scene.",
-        ar: "صُممت على فوتوشوب بصور بمساعدة الذكاء الاصطناعي، مع الحفاظ على دقة شكل السيارة في كل مشهد.",
+        ar: "اتصممت على فوتوشوب بصور بمساعدة الذكاء الاصطناعي، وشكل العربية فضل دقيق في كل مشهد.",
       },
     },
     deliverables: [{ en: "Social post series (4:5)", ar: "سلسلة منشورات (4:5)" }],
@@ -810,7 +810,7 @@ PORTFOLIO.projects = [
   {
     slug: "dallah-sukkar",
     sector: { en: "Desserts · Saudi Arabia", ar: "حلويات · السعودية" },
-    oneLine: { en: "Hospitality-led posts that sell both the dessert and the moment around it.", ar: "منشورات قائمة على الضيافة تبيع الحلى واللحظة التي حوله." },
+    oneLine: { en: "Hospitality-led posts that sell both the dessert and the moment around it.", ar: "منشورات قائمة على الضيافة بتبيع الحلى واللحظة اللي حواليه." },
     selfInitiated: true,
     featured: false,
     category: "social-media",
@@ -819,7 +819,7 @@ PORTFOLIO.projects = [
     client: { en: "Dallah Sukkar", ar: "دلة سكر" },
     summary: {
       en: "A social media campaign for a Saudi dessert brand, built on hospitality. Short, conversational Arabic lines sit against honey, dates, Arabic coffee and the dallah, and product hero shots alternate with people sharing the desserts, so the feed sells both the product and the moment. Warm beige light and a consistent call-to-action pill tie nine posts together.",
-      ar: "حملة سوشيال ميديا لعلامة حلويات سعودية مبنية على الضيافة. عبارات عربية قصيرة بلغة الحديث مع العسل والتمر والقهوة العربية والدلة، وصور المنتج تتناوب مع أشخاص يتشاركون الحلى، فيبيع الحساب المنتج واللحظة معًا. الإضاءة البيج الدافئة وزر الطلب الثابت يربطان المنشورات التسعة.",
+      ar: "حملة سوشيال ميديا لعلامة حلويات سعودية مبنية على الضيافة. عبارات عربية قصيرة بلغة الكلام اليومي مع العسل والتمر والقهوة العربية والدلة، وصور المنتج بتتناوب مع ناس بتتشارك الحلى، فالحساب بيبيع المنتج واللحظة مع بعض. وإضاءة بيج دافية وزر طلب ثابت بيربطوا التسع منشورات.",
     },
     cover: "assets/work/dallah-sukkar/cover-2.webp",
     coverAlt: { en: "Hands serving a plate of dates and cream with Arabic coffee cups", ar: "يدان تقدّمان طبق حلى بالتمر والقشطة مع فناجين القهوة" },
@@ -828,19 +828,19 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Make the brand's desserts look as good on a phone screen as they taste, and connect the brand with Saudi hospitality.",
-        ar: "إظهار حلويات العلامة على شاشة الجوال بنفس جودة طعمها، وربط العلامة بالضيافة السعودية.",
+        ar: "الحلى يبان على شاشة الموبايل حلو زي طعمه، والعلامة ترتبط بالضيافة السعودية.",
       },
       concept: {
         en: "Short, conversational Arabic lines (“a sweet served with taste”, “one bite changes your mood”) set against honey, dates, Arabic coffee and the dallah.",
-        ar: "عبارات عربية قصيرة بلغة الحديث مثل «حلى يُقدَّم بذوق» و«في لقمة تغيّر مودك»، مع العسل والتمر والقهوة العربية والدلة.",
+        ar: "عبارات عربية قصيرة بلغة الكلام اليومي زي «حلى يُقدَّم بذوق» و«في لقمة تغيّر مودك»، مع العسل والتمر والقهوة العربية والدلة.",
       },
       strategy: {
         en: "Mix product hero shots with people enjoying the dessert and sharing it at gatherings, so the feed sells both the product and the moment around it.",
-        ar: "المزج بين صور المنتج وصور أشخاص يستمتعون بالحلى ويتشاركونه في اللمّة، ليبيع الحساب المنتج واللحظة التي حوله.",
+        ar: "مزج صور المنتج بصور ناس مستمتعة بالحلى وبتتشاركه في اللمّة، عشان الحساب يبيع المنتج واللحظة اللي حواليه.",
       },
       visual: {
         en: "Warm beige light, glossy syrup, calligraphic headline type and a small, consistent call-to-action pill on every post.",
-        ar: "إضاءة بيج دافئة، وقطر لامع، وعناوين بخط مستوحى من الخط العربي، وزر طلب صغير ثابت في كل منشور.",
+        ar: "إضاءة بيج دافية، وشيرة بتلمع، وعناوين بخط واخد من الخط العربي، وزر طلب صغير ثابت في كل منشور.",
       },
     },
     deliverables: [{ en: "9 social media posts (4:5)", ar: "9 منشورات سوشيال ميديا (4:5)" }, { en: "Headline copy layout", ar: "إخراج العناوين" }],
@@ -861,7 +861,7 @@ PORTFOLIO.projects = [
   {
     slug: "ai-national-day",
     sector: { en: "AI film · Saudi National Day", ar: "فيلم بالذكاء الاصطناعي · اليوم الوطني" },
-    oneLine: { en: "A 46-second film, from concept and a 14-scene storyboard to AI-generated shots and the final edit.", ar: "فيلم مدته 46 ثانية، من الفكرة وستوري بورد من 14 مشهدًا إلى لقطات مولّدة بالذكاء الاصطناعي والمونتاج النهائي." },
+    oneLine: { en: "A 46-second film, from concept and a 14-scene storyboard to AI-generated shots and the final edit.", ar: "فيلم 46 ثانية: من الفكرة وستوري بورد 14 مشهد لحد لقطات مولدة بالذكاء الاصطناعي والمونتاج النهائي." },
     selfInitiated: true,
     featured: true,
     category: "ai-video",
@@ -870,7 +870,7 @@ PORTFOLIO.projects = [
     client: { en: "Icon Real Estate", ar: "ايكون العقارية" },
     summary: {
       en: "A 46-second Saudi National Day film for Icon Real Estate, from roots to skyline: the values Saudis grow up with pass from an elder to a boy, who ends by looking over a modern city. The brand stays light so people share it as a greeting. I wrote the concept and a 14-scene storyboard, then generated and directed every shot with AI on Higgsfield and edited the final film.",
-      ar: "فيلم لليوم الوطني السعودي مدته 46 ثانية لـ ايكون العقارية، من الجذور إلى الأفق: القيم التي يكبر عليها السعوديون تنتقل من شيخ إلى طفل، ينتهي به المشهد وهو يطل على مدينة حديثة. العلامة حاضرة بخفة حتى يشاركه الناس كتهنئة. كتبت الفكرة وستوري بورد من 14 مشهدًا، ثم ولّدت ووجّهت كل لقطة بالذكاء الاصطناعي على Higgsfield، وأنهيت المونتاج.",
+      ar: "فيلم لليوم الوطني السعودي 46 ثانية لايكون العقارية، من الجذور للأفق: القيم اللي السعوديين بيكبروا عليها بتنتقل من راجل كبير لطفل، وآخر مشهد الطفل بيطل على مدينة حديثة. العلامة موجودة بخفة عشان الناس تشارك الفيلم كتهنئة. كتبت الفكرة وستوري بورد 14 مشهد، وبعدين ولّدت ووجّهت كل لقطة بالذكاء الاصطناعي على Higgsfield، وخلصت المونتاج.",
     },
     cover: "assets/work/ai-national-day/scene-12.webp",
     coverAlt: { en: "A boy in a green Sadu cloak with the Saudi emblem, facing the sunset", ar: "طفل بعباءة سدو خضراء عليها شعار المملكة يواجه الغروب" },
@@ -879,23 +879,23 @@ PORTFOLIO.projects = [
     sections: {
       brief: {
         en: "Create a National Day film for Icon Real Estate that feels like a celebration of Saudi heritage rather than an advert, and produce it without a film crew, locations or actors.",
-        ar: "صناعة فيلم لليوم الوطني لايكون العقارية يحسّه المشاهد احتفالًا بالتراث السعودي وليس إعلانًا، وإنتاجه بدون فريق تصوير أو مواقع أو ممثلين.",
+        ar: "فيلم لليوم الوطني لايكون العقارية المشاهد يحسه احتفال بالتراث السعودي مش إعلان، ويتعمل من غير فريق تصوير ولا مواقع ولا ممثلين.",
       },
       concept: {
         en: "From roots to skyline. Under the National Day theme “Izzna Bi Tabe’na”, the film follows the values Saudis grow up with (coffee and hospitality, Sadu weaving, the Arabian horse) as they pass from an elder to a boy, then ends with the same boy looking over a modern city: the land ICON builds on today.",
-        ar: "من الجذور إلى الأفق. تحت شعار اليوم الوطني «عزنا بطبعنا»، يتتبع الفيلم القيم التي يكبر عليها السعوديون (القهوة والضيافة، ونسج السدو، والخيل العربية) وهي تنتقل من الكبير إلى الطفل، ثم ينتهي بنفس الطفل يطل على مدينة حديثة: الأرض التي تبني عليها ايكون اليوم.",
+        ar: "من الجذور للأفق. تحت شعار اليوم الوطني «عزنا بطبعنا»، الفيلم بيمشي ورا القيم اللي السعوديين بيكبروا عليها (القهوة والضيافة، ونسج السدو، والخيل العربية) وهي بتنتقل من الكبير للطفل، وبيخلص بنفس الطفل وهو بيطل على مدينة حديثة: الأرض اللي ايكون بتبني عليها النهارده.",
       },
       strategy: {
         en: "A developer’s message on National Day is about home and belonging. The brand stays light (a small logo and a final card) so people share the film as a greeting, and ICON is remembered as part of the occasion.",
-        ar: "رسالة المطوّر العقاري في اليوم الوطني هي البيت والانتماء. لذلك بقيت العلامة خفيفة (شعار صغير وكادر ختامي) حتى يشارك الناس الفيلم كتهنئة، وتُذكر ايكون كجزء من المناسبة.",
+        ar: "رسالة المطوّر العقاري في اليوم الوطني هي البيت والانتماء، فالعلامة فضلت خفيفة (شعار صغير وكادر ختامي) عشان الناس تشارك الفيلم كتهنئة، وايكون تتفتكر كجزء من المناسبة.",
       },
       visual: {
         en: "Golden-hour light, mud-brick architecture and palm trees; green-and-white Sadu patterns that echo the flag; the same wardrobe and characters held consistent from scene to scene.",
-        ar: "إضاءة الساعة الذهبية، وعمارة طينية ونخيل، ونقوش سدو بالأخضر والأبيض تتناغم مع العلم، مع الحفاظ على نفس الملابس والشخصيات من مشهد لمشهد.",
+        ar: "ضوء آخر النهار الدهبي، وعمارة طينية ونخيل، ونقوش سدو بالأخضر والأبيض بتفكرك بالعلم، ونفس اللبس والشخصيات ثابتين من مشهد لمشهد.",
       },
       development: {
         en: "Script and shot list, then a 14-scene storyboard. Production ran on Higgsfield AI: each scene was generated as a still with fixed style and character references, then brought to life with image-to-video, cinematic camera presets (push-ins, pans, tracking shots) and motion control to keep the people and the horse moving naturally. The clips were then edited in Premiere Pro with pacing, music and brand overlays for 9:16.",
-        ar: "سكريبت وقائمة لقطات، ثم ستوري بورد من 14 مشهدًا. الإنتاج تم على منصة Higgsfield AI: كل مشهد اتولّد كصورة بمرجع ثابت للأسلوب والشخصيات، ثم اتحرّك بتحويل الصورة إلى فيديو، مع حركات كاميرا سينمائية جاهزة (اقتراب، وتحريك أفقي، وتتبّع) وأداة التحكم في الحركة عشان تبان حركة الأشخاص والخيل طبيعية. وبعدها المونتاج على بريمير مع الإيقاع والموسيقى وعناصر العلامة بمقاس 9:16.",
+        ar: "سكريبت وقائمة لقطات، ثم ستوري بورد من 14 مشهدًا. الإنتاج اتعمل على منصة Higgsfield AI: كل مشهد اتولّد كصورة بمرجع ثابت للأسلوب والشخصيات، وبعدين اتحرّك بتحويل الصورة لفيديو، مع حركات كاميرا سينمائية جاهزة (اقتراب، وتحريك أفقي، وتتبّع) وأداة التحكم في الحركة عشان حركة الأشخاص والخيل تبان طبيعية. وبعدها المونتاج على بريمير بالإيقاع والموسيقى وعناصر العلامة بمقاس 9:16.",
       },
       role: {
         en: "I wrote the concept, built the storyboard, generated and directed every shot on Higgsfield AI, and edited the final film.",
@@ -918,7 +918,7 @@ PORTFOLIO.projects = [
   {
     slug: "motion-editing",
     sector: { en: "Motion · Real estate", ar: "موشن · عقارات" },
-    oneLine: { en: "Reels, montages and ads that keep ICON's channels moving between launches.", ar: "ريلز ومونتاج وإعلانات تُبقي قنوات ايكون نشطة بين الإطلاقات." },
+    oneLine: { en: "Reels, montages and ads that keep ICON's channels moving between launches.", ar: "ريلز ومونتاج وإعلانات بتخلي قنوات ايكون شغالة بين الإطلاقات." },
     featured: false,
     category: "motion",
     year: "2026",
@@ -926,20 +926,20 @@ PORTFOLIO.projects = [
     client: { en: "Icon Real Estate", ar: "ايكون العقارية" },
     summary: {
       en: "All my motion and video work in one place: reels, montages and ads for Icon Real Estate. Real footage of the buildings is cut with animated plans, sizes and features in the brand's navy and gold, so buyers see the projects, the unit types and the brand between launches, from ICON 18 to ICON 19 and new projects.",
-      ar: "كل أعمال الموشن والفيديو في مكان واحد: ريلز ومونتاج وإعلانات لـ ايكون العقارية. لقطات حقيقية للمباني مع مخططات ومساحات ومميزات متحركة بألوان العلامة الكحلي والذهبي، ليرى المشترون المشاريع ونماذج الوحدات والعلامة بين الإطلاقات، من ايكون 18 إلى ايكون 19 والمشاريع الجديدة.",
+      ar: "كل أعمال الموشن والفيديو في مكان واحد: ريلز ومونتاج وإعلانات لـ ايكون العقارية. لقطات حقيقية للمباني مع مخططات ومساحات ومميزات متحركة بألوان العلامة الكحلي والذهبي، عشان المشترين يشوفوا المشاريع ونماذج الوحدات والعلامة بين الإطلاقات، من ايكون 18 إلى ايكون 19 والمشاريع الجديدة.",
     },
     cover: "assets/work/icon-films/cover.webp",
     coverAlt: { en: "Frames from three ICON reels", ar: "لقطات من ثلاثة ريلز لايكون" },
     services: [{ en: "Video editing", ar: "مونتاج" }, { en: "Motion graphics", ar: "موشن جرافيك" }],
     palette: [],
     sections: {
-      brief: { en: "Short vertical videos that show buyers the projects, the unit types and the brand, and keep ICON's channels moving between launches.", ar: "فيديوهات طولية قصيرة تعرض المشاريع ونماذج الوحدات والعلامة للمشترين، وتحافظ على نشاط منصات ايكون بين الإطلاقات." },
-      concept: { en: "From render to reality: real footage of the buildings cut together with animated plans, sizes and features in the brand's navy and gold, plus short ads and occasion reels.", ar: "من التصميم إلى الواقع: لقطات حقيقية للمباني مع مخططات ومقاسات ومميزات متحركة بألوان العلامة الكحلي والذهبي، بالإضافة لإعلانات قصيرة وريلز للمناسبات." },
-      development: { en: "Edited in Premiere Pro and animated in After Effects, delivered in 9:16 for reels and stories.", ar: "تم المونتاج على بريمير والتحريك على أفتر إفكتس، بمقاس 9:16 للريلز والستوري." },
+      brief: { en: "Short vertical videos that show buyers the projects, the unit types and the brand, and keep ICON's channels moving between launches.", ar: "فيديوهات طولية قصيرة تعرض المشاريع ونماذج الوحدات والعلامة للمشترين، وتخلي منصات ايكون نشيطة بين الإطلاقات." },
+      concept: { en: "From render to reality: real footage of the buildings cut together with animated plans, sizes and features in the brand's navy and gold, plus short ads and occasion reels.", ar: "من التصميم إلى الواقع: لقطات حقيقية للمباني مع مخططات ومقاسات ومميزات متحركة بألوان العلامة الكحلي والذهبي، وكمان إعلانات قصيرة وريلز للمناسبات." },
+      development: { en: "Edited in Premiere Pro and animated in After Effects, delivered in 9:16 for reels and stories.", ar: "المونتاج على بريمير والتحريك على أفتر إفكتس، بمقاس 9:16 للريلز والستوري." },
     },
     deliverables: [{ en: "Project montages & reels", ar: "مونتاج وريلز المشاريع" }, { en: "Ads", ar: "إعلانات" }, { en: "Occasion reels", ar: "ريلز المناسبات" }],
     gallery: [
-      { type: "video", src: "assets/work/icon18-reels/montage.mp4", poster: "assets/work/icon18-reels/montage-poster.webp", caption: { en: "ICON 18 montage: from render to reality", ar: "مونتاج ايكون 18: إلى الواقع" } },
+      { type: "video", src: "assets/work/icon18-reels/montage.mp4", poster: "assets/work/icon18-reels/montage-poster.webp", caption: { en: "ICON 18 montage: from render to reality", ar: "مونتاج ايكون 18: من التصميم للواقع" } },
       { type: "video", src: "assets/work/icon18-reels/reel.mp4", poster: "assets/work/icon18-reels/reel-poster.webp", caption: { en: "ICON 18 project reel", ar: "ريل مشروع ايكون 18" } },
       { type: "video", src: "assets/work/icon18-reels/seven-reasons.mp4", poster: "assets/work/icon18-reels/seven-reasons-poster.webp", caption: { en: "7 reasons to choose ICON 18", ar: "7 أسباب تخليك تختار ايكون 18" } },
       { type: "video", src: "assets/work/icon-films/ad-30s.mp4", poster: "assets/work/icon-films/ad-30s-poster.webp", caption: { en: "30-second ad", ar: "إعلان 30 ثانية" } },
@@ -954,7 +954,7 @@ PORTFOLIO.projects = [
   {
     slug: "print-collection",
     sector: { en: "Print design", ar: "تصميم مطبوعات" },
-    oneLine: { en: "Company profiles, brochures, catalogs and event agendas, designed to be read in the hand.", ar: "ملفات تعريفية وبروشورات وكتالوجات وأجندات فعاليات، مصممة لتُقرأ باليد." },
+    oneLine: { en: "Company profiles, brochures, catalogs and event agendas, designed to be read in the hand.", ar: "ملفات تعريفية وبروشورات وكتالوجات وأجندات فعاليات، متصممة تتقري بالإيد." },
     selfInitiated: false,
     featured: false,
     category: "editorial-print",
@@ -964,7 +964,7 @@ PORTFOLIO.projects = [
     infoTitle: { en: "Projects", ar: "مشاريع متنوعة" },
     summary: {
       en: "A varied selection of print work for different clients: the ICON Real Estate company profile and the ICON 19, 20 and 21 project brochures, the CAE Conference 2025 agenda, the Africa Collection fabric catalog, a landscape architecture portfolio and five Najdi-patterned tin concepts for WED Sweets. Each piece puts one message first and keeps the details easy to find, because print is read slowly and kept.",
-      ar: "مجموعة متنوعة من أعمالي المطبوعة لعملاء مختلفين: الملف التعريفي لشركة ايكون العقارية وبروشورات مشاريع ايكون 19 و20 و21، وأجندة مؤتمر CAE 2025، وكتالوج أقمشة Africa Collection، وبورتفوليو معماري لتنسيق المواقع، وخمسة مقترحات لعلب «مذاق الدرعية» المعدنية بنقوش نجدية لود سويتس. كل قطعة تقدّم رسالة واحدة أولًا وتخلّي التفاصيل سهلة الوصول، لأن المطبوعات تُقرأ على مهل وتُحفظ.",
+      ar: "مجموعة متنوعة من أعمالي المطبوعة لعملاء مختلفين: الملف التعريفي لشركة ايكون العقارية وبروشورات مشاريع ايكون 19 و20 و21، وأجندة مؤتمر CAE 2025، وكتالوج أقمشة Africa Collection، وبورتفوليو معماري لتنسيق المواقع، وخمسة مقترحات لعلب «مذاق الدرعية» المعدنية بنقوش نجدية لود سويتس. كل قطعة بتوصل رسالة واحدة الأول وبتخلي التفاصيل سهلة تتوجد، لأن المطبوع بيُقرأ على مهل وبيتخزن.",
     },
     cover: "assets/work/print-collection/icon-brochures.webp",
     coverAlt: { en: "ICON 19, 20 and 21 printed brochures", ar: "بروشورات ايكون 19 و20 و21 المطبوعة" },
@@ -1007,7 +1007,7 @@ PORTFOLIO.projects = [
   {
     slug: "infographics",
     sector: { en: "Information design", ar: "تصميم معلوماتي" },
-    oneLine: { en: "Dense information turned into posters people actually read.", ar: "معلومات كثيفة تحوّلت إلى ملصقات يقرأها الناس فعلًا." },
+    oneLine: { en: "Dense information turned into posters people actually read.", ar: "معلومات تقيلة بقت ملصقات الناس بتقراها فعلًا." },
     selfInitiated: true,
     featured: false,
     category: "editorial-print",
@@ -1016,18 +1016,18 @@ PORTFOLIO.projects = [
     client: { en: "Information design", ar: "تصميم معلومات" },
     summary: {
       en: "Two sets of infographics: one on culture, food, travel and energy, the other on digital transformation, the entertainment sector and NEOM. Each poster leads with one big idea, then breaks the information into short, scannable blocks, because a clear hierarchy matters more than decoration.",
-      ar: "مجموعتان من الإنفوجرافيك: الأولى عن الثقافة والطعام والسفر والطاقة، والثانية عن التحول الرقمي وقطاع الترفيه ونيوم. كل ملصق يبدأ بفكرة كبيرة واحدة، ثم يقسّم المعلومات إلى كتل قصيرة سهلة القراءة، لأن وضوح التسلسل أهم من الزخرفة.",
+      ar: "مجموعتان من الإنفوجرافيك: الأولى عن الثقافة والطعام والسفر والطاقة، والثانية عن التحول الرقمي وقطاع الترفيه ونيوم. كل ملصق بيبدأ بفكرة كبيرة واحدة، وبعدين بيقسم المعلومات حتت قصيرة سهلة تتقري، لأن ترتيب المعلومة أهم من الزخرفة.",
     },
     cover: "assets/work/infographics/cover-2.webp",
     coverAlt: { en: "Three infographic posters: the Victorian woman, Italy and the Cairo tram", ar: "ثلاثة ملصقات إنفوجرافيك: المرأة في العصر الفكتوري وإيطاليا وترام القاهرة" },
     services: [{ en: "Information design", ar: "تصميم المعلومات" }, { en: "Data visualisation", ar: "عرض البيانات" }, { en: "Icon design", ar: "تصميم الأيقونات" }],
     palette: [],
     sections: {
-      brief: { en: "Explain a topic, its facts and its figures in a format people will actually read and share.", ar: "شرح الموضوع بمعلوماته وأرقامه بشكل يقرؤه الناس ويشاركونه فعلًا." },
-      concept: { en: "Each poster leads with one big idea, then breaks the information into short, scannable blocks around an image that sets the scene.", ar: "كل ملصق يبدأ بفكرة كبيرة واحدة، ثم يقسّم المعلومات إلى كتل قصيرة سهلة المسح حول صورة ترسم السياق." },
-      strategy: { en: "Clear hierarchy first: headline, key numbers, impact. Decoration comes last and never competes with the data.", ar: "التسلسل الواضح أولًا: العنوان، ثم الأرقام الرئيسية، ثم الأثر. والزخرفة في الآخر ولا تنافس البيانات أبدًا." },
-      visual: { en: "Each topic gets its own palette, taken from its subject. The government set shares dark navy backgrounds, green and violet accents, large numbers and simple line icons.", ar: "لكل موضوع ألوانه المأخوذة منه. والمجموعة الحكومية تجمعها خلفيات كحلية داكنة، ولمسات أخضر وبنفسجي، وأرقام كبيرة، وأيقونات خطية بسيطة." },
-      development: { en: "Content was structured into sections before layout. In the government set, each figure was then checked against its source text.", ar: "تم تنظيم المحتوى في أقسام قبل الإخراج. وفي المجموعة الحكومية، تمت مراجعة كل رقم مع نصه الأصلي." },
+      brief: { en: "Explain a topic, its facts and its figures in a format people will actually read and share.", ar: "الموضوع يتشرح بمعلوماته وأرقامه بشكل الناس تقراه وتشاركه فعلًا." },
+      concept: { en: "Each poster leads with one big idea, then breaks the information into short, scannable blocks around an image that sets the scene.", ar: "كل ملصق بيبدأ بفكرة كبيرة واحدة، وبعدين بيقسم المعلومات حتت قصيرة سهلة تتاخد بالعين حوالين صورة بتحطك في الجو." },
+      strategy: { en: "Clear hierarchy first: headline, key numbers, impact. Decoration comes last and never competes with the data.", ar: "الترتيب الواضح الأول: العنوان، وبعده الأرقام المهمة، وبعده الأثر. والزخرفة آخر حاجة ومابتزاحمش البيانات." },
+      visual: { en: "Each topic gets its own palette, taken from its subject. The government set shares dark navy backgrounds, green and violet accents, large numbers and simple line icons.", ar: "كل موضوع واخد ألوانه من طبيعته. والمجموعة الحكومية بتجمعها خلفيات كحلي غامقة، ولمسات أخضر وبنفسجي، وأرقام كبيرة، وأيقونات خطية بسيطة." },
+      development: { en: "Content was structured into sections before layout. In the government set, each figure was then checked against its source text.", ar: "المحتوى اتقسم أقسام قبل الإخراج، وفي المجموعة الحكومية كل رقم اتراجع على مصدره." },
     },
     deliverables: [{ en: "11 long-form infographics", ar: "11 إنفوجرافيك طويل" }, { en: "Custom icon set", ar: "مجموعة أيقونات خاصة" }],
     gallery: [
@@ -1058,17 +1058,17 @@ PORTFOLIO.projects = [
     client: { en: "Logo explorations", ar: "استكشافات شعارات" },
     summary: {
       en: "A selection of logos for different industries: hospitality, beauty, mobility, marketing and more. Each mark is built on one idea, a symbol or letterform that captures the brand's purpose and still works at small sizes, and is shown in one colour on black so the drawing speaks for itself.",
-      ar: "مختارات من شعارات لقطاعات مختلفة: الضيافة، والتجميل، والتنقل، والتسويق، وغيرها. كل شعار مبني على فكرة واحدة، رمز أو حرف يلخّص هدف العلامة ويعمل في المقاسات الصغيرة، ومعروض بلون واحد على الأسود لتتكلم رسمته عن نفسها.",
+      ar: "مختارات من شعارات لقطاعات مختلفة: الضيافة، والتجميل، والتنقل، والتسويق، وغيرها. كل شعار مبني على فكرة واحدة، رمز أو حرف يلخّص هدف العلامة ويعمل في المقاسات الصغيرة، ومعروض بلون واحد على أسود عشان رسمته تتكلم عن نفسها.",
     },
     cover: "assets/work/logo-collection/cover.webp",
     coverAlt: { en: "Grid of twelve logos in cream on black", ar: "شبكة من اثني عشر شعارًا بالكريمي على الأسود" },
     services: [{ en: "Logo design", ar: "تصميم الشعارات" }],
     palette: [],
     sections: {
-      brief: { en: "Each mark is a self-set challenge for a different kind of brand, from a hotel to a dog shelter.", ar: "كل شعار تحدٍّ وضعته لنفسي لنوع مختلف من العلامات، من فندق إلى ملجأ للكلاب." },
+      brief: { en: "Each mark is a self-set challenge for a different kind of brand, from a hotel to a dog shelter.", ar: "كل شعار تحدي حطيته لنفسي لنوع مختلف من العلامات، من فندق لحد ملجأ للكلاب." },
       concept: { en: "One idea per mark: a symbol or letterform that captures the brand's purpose and still works at small sizes.", ar: "فكرة واحدة لكل شعار: رمز أو حرف يلخّص هدف العلامة ويعمل في المقاسات الصغيرة." },
       strategy: { en: "", ar: "" },
-      visual: { en: "Shown here in one colour on black, so the drawing of each mark speaks for itself.", ar: "معروضة هنا بلون واحد على الأسود، لتتكلم رسمة كل شعار عن نفسها." },
+      visual: { en: "Shown here in one colour on black, so the drawing of each mark speaks for itself.", ar: "معروضة هنا بلون واحد على أسود، عشان رسمة كل شعار تتكلم عن نفسها." },
       development: { en: "", ar: "" },
     },
     deliverables: [{ en: "12 logos", ar: "12 شعارًا" }],
