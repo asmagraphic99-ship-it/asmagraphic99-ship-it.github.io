@@ -1015,8 +1015,8 @@ PORTFOLIO.projects = [
     title: { en: "Infographics", ar: "إنفوجرافيك" },
     client: { en: "Information design", ar: "تصميم معلومات" },
     summary: {
-      en: "Two sets of infographics: one on culture, food, travel and energy, the other on digital transformation, the entertainment sector, NEOM and the Saudi Green Initiative. Each poster leads with one big idea, then breaks the information into short, scannable blocks, because a clear hierarchy matters more than decoration.",
-      ar: "مجموعتان من الإنفوجرافيك: الأولى عن الثقافة والطعام والسفر والطاقة، والثانية عن التحول الرقمي وقطاع الترفيه ونيوم ومبادرة السعودية الخضراء. كل ملصق يبدأ بفكرة كبيرة واحدة، ثم يقسّم المعلومات إلى كتل قصيرة سهلة القراءة، لأن وضوح التسلسل أهم من الزخرفة.",
+      en: "Two sets of infographics: one on culture, food, travel and energy, the other on digital transformation, the entertainment sector and NEOM. Each poster leads with one big idea, then breaks the information into short, scannable blocks, because a clear hierarchy matters more than decoration.",
+      ar: "مجموعتان من الإنفوجرافيك: الأولى عن الثقافة والطعام والسفر والطاقة، والثانية عن التحول الرقمي وقطاع الترفيه ونيوم. كل ملصق يبدأ بفكرة كبيرة واحدة، ثم يقسّم المعلومات إلى كتل قصيرة سهلة القراءة، لأن وضوح التسلسل أهم من الزخرفة.",
     },
     cover: "assets/work/infographics/cover-2.webp",
     coverAlt: { en: "Three infographic posters: the Victorian woman, Italy and the Cairo tram", ar: "ثلاثة ملصقات إنفوجرافيك: المرأة في العصر الفكتوري وإيطاليا وترام القاهرة" },
@@ -1029,7 +1029,7 @@ PORTFOLIO.projects = [
       visual: { en: "Each topic gets its own palette, taken from its subject. The government set shares dark navy backgrounds, green and violet accents, large numbers and simple line icons.", ar: "لكل موضوع ألوانه المأخوذة منه. والمجموعة الحكومية تجمعها خلفيات كحلية داكنة، ولمسات أخضر وبنفسجي، وأرقام كبيرة، وأيقونات خطية بسيطة." },
       development: { en: "Content was structured into sections before layout. In the government set, each figure was then checked against its source text.", ar: "تم تنظيم المحتوى في أقسام قبل الإخراج. وفي المجموعة الحكومية، تمت مراجعة كل رقم مع نصه الأصلي." },
     },
-    deliverables: [{ en: "12 long-form infographics", ar: "12 إنفوجرافيك طويل" }, { en: "Custom icon set", ar: "مجموعة أيقونات خاصة" }],
+    deliverables: [{ en: "11 long-form infographics", ar: "11 إنفوجرافيك طويل" }, { en: "Custom icon set", ar: "مجموعة أيقونات خاصة" }],
     gallery: [
       { src: "assets/work/infographics/swiss-trains.webp", caption: { en: "Swiss rail network", ar: "شبكة القطارات السويسرية" } },
       { src: "assets/work/infographics/future-energy.webp", caption: { en: "The future of energy", ar: "مستقبل الطاقة" } },
@@ -1042,7 +1042,6 @@ PORTFOLIO.projects = [
       { src: "assets/work/infographics/digital.webp", caption: { en: "Digital transformation", ar: "التحول الرقمي" } },
       { src: "assets/work/infographics/entertainment.webp", caption: { en: "Entertainment sector", ar: "قطاع الترفيه" } },
       { src: "assets/work/infographics/neom.webp", caption: { en: "NEOM", ar: "نيوم" } },
-      { src: "assets/work/infographics/green-saudi.webp", caption: { en: "Saudi Green Initiative", ar: "السعودية الخضراء" } },
     ],
   },
 
