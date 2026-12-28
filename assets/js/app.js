@@ -382,7 +382,6 @@
             ${SITE.quote ? `<blockquote class="pull">${esc(L(SITE.quote))}</blockquote>` : ""}
         <div class="stats-row">
           ${yearsExp > 0 ? `<span class="stat"><b class="grain">+${num(yearsExp)}</b><span class="slug">${esc(t("years_exp"))}</span></span>` : ""}
-          <span class="stat"><b class="grain">${num(PROJECTS.length)}</b><span class="slug">${esc(t("projects_label"))}</span></span>
           <span class="stat"><b class="grain">${num(counts.length)}</b><span class="slug">${esc(t("stat_disciplines"))}</span></span>
         </div>
             <div class="cta-row"><a class="btn" href="#/about">${esc(t("more_about"))} ${ARROW}</a>${SITE.cv ? `<a class="btn" href="${esc(SITE.cv)}" target="_blank" rel="noopener">${esc(t("cv"))} <span aria-hidden="true">↓</span></a>` : ""}</div>
