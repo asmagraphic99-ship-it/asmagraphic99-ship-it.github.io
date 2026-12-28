@@ -7,6 +7,8 @@ window.PORTFOLIO = window.PORTFOLIO || {};
 PORTFOLIO.ui = {
   en: {
     skip: "Skip to content",
+    nav_home: "Home", nav_motion: "Motion", ai_film: "AI film", ai_made: "Made with AI", ring_hint: "Drag to spin, tap to open", info_lead: "Dense information turned into posters people enjoy reading. Tap any poster to see the full set.", prev: "Previous", next: "Next",
+    whatsapp_me: "WhatsApp", whatsapp_text: "Hello Asmaa, I saw your portfolio and I have a project / role in mind.",
     nav_work: "Work", nav_about: "About", nav_journal: "Journal", nav_contact: "Contact",
     menu: "Menu", close: "Close",
     lang_switch: "عربي", lang_switch_label: "Switch to Arabic",
@@ -64,12 +66,14 @@ PORTFOLIO.ui = {
     play_video: "Play video",
     motion_title: "Motion & Editing", motion_lead: "Reels, launch films and edited showcases, designed, animated and cut in After Effects and Premiere Pro.", reel: "Reel",
     availability: "Available for full-time roles and freelance projects",
-    xp_home_title: "Experience", xp_home_lead: "In-house and agency roles across Saudi Arabia, the UAE, Egypt and Turkey, from graphic design to leading a brand's visual direction.", show_earlier: "Show earlier career", hide_earlier: "Hide earlier career", now_label: "Currently", languages: "Languages", sel_lead: "Not one kind of project: art direction for a real estate brand, identity systems, social campaigns and an AI-made film. Projects I started myself are marked as self-initiated.",
+    xp_home_title: "Experience", xp_home_lead: "I have designed for brands across the whole Gulf, and worked in-house and in agencies in Saudi Arabia, the UAE, Egypt and Turkey.", show_earlier: "Show earlier career", hide_earlier: "Hide earlier career", now_label: "Currently", languages: "Languages", sel_lead: "Not one kind of project: art direction for a real estate brand, identity systems, social campaigns and an AI-made film.",
     hello: "Hello, I’m", years_exp: "Years of experience", projects_label: "Selected projects",
     nav_work_big: "Selected Work", services_title: "Services", ai_toolkit: "AI toolkit", ai_hf: "Higgsfield AI: scene generation, image-to-video, cinematic camera moves & motion control", brands_title: "Brands I’ve Designed", stat_disciplines: "Disciplines", lets_talk: "Let’s Talk", about_title_big: "About", about_me: "About Me", contact_title_big: "Let’s Talk", project_info: "Project",
   },
   ar: {
     skip: "انتقل إلى المحتوى",
+    nav_home: "الرئيسية", nav_motion: "الموشن", ai_film: "فيلم AI", ai_made: "مصنوع بالذكاء الاصطناعي", ring_hint: "اسحب للتدوير، واضغط لفتح المشروع", info_lead: "معلومات كثيرة تحوّلت إلى ملصقات ممتعة في القراءة. اضغط على أي ملصق لمشاهدة المجموعة كاملة.", prev: "السابق", next: "التالي",
+    whatsapp_me: "واتساب", whatsapp_text: "مرحبًا أسماء، شفت البورتفوليو وعندي مشروع أو وظيفة في بالي.",
     nav_work: "الأعمال", nav_about: "عنّي", nav_journal: "المدوّنة", nav_contact: "تواصل",
     menu: "القائمة", close: "إغلاق",
     lang_switch: "EN", lang_switch_label: "Switch to English",
@@ -127,8 +131,8 @@ PORTFOLIO.ui = {
     play_video: "تشغيل الفيديو",
     motion_title: "موشن ومونتاج", motion_lead: "ريلز وأفلام إطلاق ومقاطع عرض، من التصميم للتحريك للمونتاج على أفتر إفكتس وبريمير.", reel: "ريل",
     availability: "متاحة لوظائف بدوام كامل ومشاريع حرة",
-    xp_home_title: "الخبرات", xp_home_lead: "أدوار داخل الشركات والوكالات في السعودية والإمارات ومصر وتركيا، من تصميم الجرافيك إلى قيادة الاتجاه البصري لعلامة.", show_earlier: "عرض الخبرات السابقة", hide_earlier: "إخفاء الخبرات السابقة", now_label: "حاليًا", languages: "اللغات", sel_lead: "ليست نوعًا واحدًا من المشاريع: إدارة فنية لعلامة عقارية، وأنظمة هوية، وحملات سوشيال، وفيلم مصنوع بالذكاء الاصطناعي. المشاريع التي بدأتها بنفسي مكتوب عليها «مشروع ذاتي».",
-    hello: "", years_exp: "سنوات خبرة", projects_label: "مشروعًا مختارًا",
+    xp_home_title: "الخبرات", xp_home_lead: "صمّمت لعلامات في الخليج كله، واشتغلت داخل شركات ووكالات في السعودية والإمارات ومصر وتركيا.", show_earlier: "عرض الخبرات السابقة", hide_earlier: "إخفاء الخبرات السابقة", now_label: "حاليًا", languages: "اللغات", sel_lead: "ليست نوعًا واحدًا من المشاريع: إدارة فنية لعلامة عقارية، وأنظمة هوية، وحملات سوشيال، وفيلم مصنوع بالذكاء الاصطناعي.",
+    hello: "أنا", years_exp: "سنوات خبرة", projects_label: "مشروعًا مختارًا",
     nav_work_big: "أعمالي", services_title: "الخدمات", ai_toolkit: "أدوات الذكاء الاصطناعي", ai_hf: "Higgsfield AI: توليد المشاهد، وتحويل الصور لفيديو، وحركات الكاميرا السينمائية، والتحكم في الحركة", brands_title: "علامات صمّمتها", stat_disciplines: "تخصصات", lets_talk: "تواصل معي", about_title_big: "من أنا؟", about_me: "عنّي", contact_title_big: "تعاون معي", project_info: "المشروع",
   },
 };

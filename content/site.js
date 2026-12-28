@@ -40,6 +40,67 @@ PORTFOLIO.site = {
     ar: "من الفكرة والاتجاه الإبداعي إلى التنفيذ والموشن. سبع سنوات من التصميم لعلامات في السعودية والخليج ومصر وتركيا.",
   },
 
+  // ---- The three big cases on the home page ---------------------------------
+  // slug = the project, image = the picture to show, idea = one or two lines about the thinking.
+  homeLeads: [
+    { slug: "icon-real-estate", image: "assets/work/icon-real-estate/home-wide.webp", phone: "assets/work/icon-real-estate/home-phone.webp", idea: {
+      en: "Night-blue skies, warm window light and gold type: every building is shown at the moment it looks most like a home worth owning.",
+      ar: "سماء زرقاء ليلية، وإضاءة نوافذ دافئة، وخط ذهبي: كل مبنى يظهر في اللحظة التي يبدو فيها بيتًا يستحق الامتلاك." } },
+    { slug: "q-ai-ad", image: "assets/work/q-ai-ad/cover.webp", idea: {
+      en: "An empty fridge is a small domestic crisis, so I shot it like one: a horror film where Q is the rescuer.",
+      ar: "الثلاجة الفاضية أزمة بيتية صغيرة، فصوّرتها كأزمة: فيلم رعب، وQ هو المنقذ." } },
+    { slug: "safari", image: "assets/work/safari/drive-through.webp", idea: {
+      en: "The journey: every cup is the end of a long road from the farm, and the dune-and-sun symbol tells that story.",
+      ar: "الرحلة: كل كوب هو نهاية طريق طويل من المزرعة، ورمز الكثبان والشمس يحكي القصة نفسها." } },
+  ],
+
+  // ---- Rotating gallery on the home page (project slugs, in order) ----------
+  // Each one uses the small picture assets/thumbs/<slug>.webp (660 x 880, the whole design in view).
+  homeRing: ["dallah-sukkar", "icaur-v27", "infographics", "rashf", "chillpop", "al-fareed", "print-collection", "club-925", "wasabi", "ai-national-day", "zeina", "visory", "caredrive"],
+
+  // Covers on the Work page: assets/cards/<slug>.webp and its size [width, height].
+  // Each one keeps its own shape, so nothing is cropped.
+  // The order here is the order on the Work page.
+  cards: {
+    "icon-real-estate": [1500, 664],
+    "rashf": [900, 1200],
+    "icaur-v27": [900, 1200],
+    "q-ai-ad": [1500, 912],
+    "infographics": [1500, 881],
+    "caredrive": [1500, 844],
+    "safari": [900, 1200],
+    "dallah-sukkar": [900, 1200],
+    "q-genie": [1280, 720],
+    "al-fareed": [1500, 881],
+    "zeina": [1500, 822],
+    "chillpop": [900, 1200],
+    "wasabi": [900, 1200],
+    "visory": [1500, 839],
+    "print-collection": [1500, 844],
+    "motion-editing": [1500, 881],
+    "ai-national-day": [900, 1200],
+    "club-925": [900, 1200],
+    "piattino": [1333, 738],
+    "logo-collection": [1500, 1029]
+  },
+
+  // Short, light clips for the home page strip: full video -> file name in assets/previews/.
+  // A video that is not listed here simply plays its full file.
+  videoPreviews: {
+    "assets/work/q-ai-ad/film-hq.mp4": "q-ai-ad-film-hq",
+    "assets/work/q-genie/film.mp4": "q-genie-film",
+    "assets/work/al-fareed/film.mp4": "al-fareed-film",
+    "assets/work/ai-national-day/film.mp4": "ai-national-day-film",
+    "assets/work/icon18-reels/montage.mp4": "icon18-reels-montage",
+    "assets/work/icon18-reels/reel.mp4": "icon18-reels-reel",
+    "assets/work/icon18-reels/seven-reasons.mp4": "icon18-reels-seven-reasons",
+    "assets/work/icon-films/ad-30s.mp4": "icon-films-ad-30s",
+    "assets/work/icon-films/icon19.mp4": "icon-films-icon19",
+    "assets/work/icon-films/every-home.mp4": "icon-films-every-home",
+    "assets/work/icon-films/national-day.mp4": "icon-films-national-day",
+    "assets/work/icon-films/new-project.mp4": "icon-films-new-project"
+  },
+
   // ---- About page -----------------------------------------------------------
   about: {
     en: [
