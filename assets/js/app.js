@@ -322,7 +322,7 @@
           ${gTitle(t("selected_work"), uiOther("selected_work"), "h2", "sel-title")}
         </div>
         <p class="lead muted sel-lead">${esc(t("sel_lead"))}</p>
-        <nav class="filters-wrap home-cats" aria-label="${esc(t("filter_label"))}"><div class="filters">${counts.map((c) => `<a href="#/work?c=${esc(c.k)}">${esc(catName(c.k))} <span class="n">${num(c.n)}</span></a>`).join("")}</div></nav>
+        <nav class="filters-wrap home-cats" aria-label="${esc(t("filter_label"))}"><div class="filters">${counts.map((c) => `<a href="#/work?c=${esc(c.k)}">${esc(catName(c.k))}</a>`).join("")}</div></nav>
         <div class="leads">${leads.map(leadCase).join("")}</div>
         ${ring.length ? `<div class="ring" dir="ltr">
           <div class="ring-stage"><div class="ring-spin">${ring.map((p) => `<a class="ring-card" href="#/work/${esc(p.slug)}" draggable="false" data-title="${esc(L(p.title))}" data-sub="${esc(whoLine(p))}"><img src="assets/thumbs/${esc(p.slug)}.webp" width="660" height="880" alt="${esc(L(p.title))}" loading="lazy" decoding="async" draggable="false"></a>`).join("")}</div></div>
@@ -332,7 +332,7 @@
             <button class="btn" type="button" data-ring="1" aria-label="${esc(t("next"))}"><span aria-hidden="true">→</span></button>
           </div>
         </div>` : ""}
-        <div class="center-cta"><a class="btn btn--proof" href="#/work">${esc(t("view_all"))} (${num(PROJECTS.length)}) ${ARROW}</a></div>
+        <div class="center-cta"><a class="btn btn--proof" href="#/work">${esc(t("view_all"))} ${ARROW}</a></div>
       </section>
 
       ${infoProject ? `
@@ -425,7 +425,7 @@
     const list = active === "all" ? PROJECTS : PROJECTS.filter((p) => p.category === active);
     const keys = Object.keys(CATS).filter((k) => PROJECTS.some((p) => p.category === k));
     const btn = (k, label, n) =>
-      `<button type="button" data-filter="${esc(k)}" aria-pressed="${k === active}">${esc(label)} <span class="n">${num(pad(n))}</span></button>`;
+      `<button type="button" data-filter="${esc(k)}" aria-pressed="${k === active}">${esc(label)}</button>`;
     const order = Object.keys(SITE.cards || {});
     const rank = (p) => { const i = order.indexOf(p.slug); return i < 0 ? 999 : i; };
     const items = [...list].sort((a, b) => rank(a) - rank(b)).map(workCard).join("");
@@ -435,7 +435,7 @@
       keepScroll: true,
       html: `
       <section class="wrap page-head" data-tone="espresso">
-        <p class="slug">${esc(t("all_work"))} · ${esc(t("projects_count", PROJECTS.length))}</p>
+        <p class="slug">${esc(t("all_work"))}</p>
         ${gTitle(t("nav_work_big"), uiOther("nav_work_big"), "h1")}
       </section>
       <div class="wrap" data-tone="copper">
