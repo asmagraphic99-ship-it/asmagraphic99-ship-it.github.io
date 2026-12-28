@@ -146,7 +146,7 @@ PORTFOLIO.site = {
         { en: "One visual system for every launch, ICON 18 to ICON 21", ar: "نظام بصري واحد لكل إطلاق، من ايكون 18 لحد ايكون 21" },
         { en: "Posts, stories, reels, print and sales material", ar: "بوستات وستوريز وريلز ومطبوعات ومواد مبيعات" },
       ] },
-    { years: "Jun 2023 — Jun 2025", company: "HAPPENZE", place: { en: "Dubai, UAE", ar: "دبي، الإمارات" }, role: { en: "Senior Graphic Designer · UI/UX Designer", ar: "مصممة جرافيك أولى · مصممة UI/UX" } },
+    { years: "Jun 2023 — Jun 2025", company: "Happenize", place: { en: "Dubai, UAE", ar: "دبي، الإمارات" }, role: { en: "Senior Graphic Designer · UI/UX Designer", ar: "مصممة جرافيك أولى · مصممة UI/UX" } },
     { years: "Oct 2021 — Dec 2022", company: "MONTASHER SA", place: { en: "Riyadh, Saudi Arabia", ar: "الرياض، السعودية" }, role: { en: "Branding Designer", ar: "مصممة هويات" } },
     { years: "Oct 2020 — Jan 2021", company: "Ektsap", place: { en: "Istanbul, Turkey", ar: "إسطنبول، تركيا" }, role: { en: "Graphic Designer", ar: "مصممة جرافيك" } },
     { years: "Jul 2020 — Nov 2020", company: "Emedia", place: { en: "Al Ain, UAE", ar: "العين، الإمارات" }, role: { en: "Graphic Designer", ar: "مصممة جرافيك" } },
