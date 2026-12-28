@@ -862,7 +862,7 @@ PORTFOLIO.projects = [
     slug: "ai-national-day",
     sector: { en: "AI film · Saudi National Day", ar: "فيلم بالذكاء الاصطناعي · اليوم الوطني" },
     oneLine: { en: "A 46-second film, from concept and a 14-scene storyboard to AI-generated shots and the final edit.", ar: "فيلم 46 ثانية: من الفكرة وستوري بورد 14 مشهد لحد لقطات مولدة بالذكاء الاصطناعي والمونتاج النهائي." },
-    selfInitiated: true,
+    selfInitiated: false,
     featured: true,
     category: "ai-video",
     year: "2026",
