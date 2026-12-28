@@ -12,9 +12,8 @@
   .mx-on .mx.is-pre { opacity: 0; }
   .mx-on .mx-fly, .mx-on .mx-card { transform-origin: 50% 100%; }
   .mx-on .hero-photo { will-change: transform, opacity; transform-origin: 50% 30%; }
-  .mx-on .hero-title .l1, .mx-on .hero-title .l2 { will-change: transform; }
-  .mx-on .hero { overflow: visible; }
-  .mx-on body { overflow-x: clip; }
+  .mx-on .hero-word .w1, .mx-on .hero-word .w2 { will-change: transform; }
+  html.mx-on, .mx-on body { overflow-x: clip; }
 
   /* brand names lean with scroll speed */
   .mx-on .marquee-track span { display: inline-block; transform: skewX(var(--mx-skew, 0deg)); }
