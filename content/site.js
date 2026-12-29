@@ -7,7 +7,7 @@ window.PORTFOLIO = window.PORTFOLIO || {};
 
 PORTFOLIO.site = {
   name: { en: "Asma Othman", ar: "أسماء عثمان" },
-  role: { en: "Art Director · Senior Graphic Designer", ar: "آرت دايركتور · مصممة جرافيك أولى" },
+  role: { en: "Art Director · Senior Graphic Designer", ar: "آرت دايريكتور · سينيور جرافيك ديزاينر" },
   location: { en: "Jeddah, Saudi Arabia", ar: "جدة، السعودية" },
   since: 2019, // first year of professional work (used in the hero slug line)
 
@@ -33,11 +33,11 @@ PORTFOLIO.site = {
   // ---- Home page copy -------------------------------------------------------
   headline: {
     en: "I turn ideas into clear visual directions, brand identities and campaigns—from the first idea to the final execution.",
-    ar: "باخد الفكرة وأحوّلها لاتجاه بصري واضح وهوية وحملة، من أول فكرة لحد التنفيذ.",
+    ar: "آخذ الفكرة وأحوّلها إلى اتجاه بصري واضح وهوية وحملة، من أول فكرة حتى التنفيذ.",
   },
   intro: {
     en: "From the idea and creative direction to execution and motion. Seven years of designing for brands across Saudi Arabia, the Gulf, Egypt and Turkey.",
-    ar: "من الفكرة والاتجاه الإبداعي للتنفيذ والموشن. بقالي سبع سنين بصمم لعلامات في السعودية والخليج ومصر وتركيا.",
+    ar: "من الفكرة والاتجاه الإبداعي إلى التنفيذ والموشن. منذ سبع سنوات وأنا أصمم لعلامات في السعودية والخليج ومصر وتركيا.",
   },
 
   // ---- The three big cases on the home page ---------------------------------
@@ -45,24 +45,13 @@ PORTFOLIO.site = {
   homeLeads: [
     { slug: "icon-real-estate", image: "assets/work/icon-real-estate/home-wide.webp", phone: "assets/work/icon-real-estate/home-phone.webp", idea: {
       en: "Night-blue skies, warm window light and gold type: every building is shown at the moment it looks most like a home worth owning.",
-      ar: "سما ليلية زرقا، ونور شبابيك دافي، وخط دهبي: كل مبنى بيبان في اللحظة اللي بيبقى فيها بيت يستاهل يتسكن ويتملك." } },
+      ar: "سماء ليلية زرقاء، وضوء نوافذ دافئ، وخط ذهبي: كل مبنى يظهر في اللحظة التي يبدو فيها بيتًا يستحق أن يُسكن ويُمتلك." } },
     { slug: "q-ai-ad", image: "assets/work/q-ai-ad/cover.webp", idea: {
       en: "An empty fridge is a small domestic crisis, so I shot it like one: a horror film where Q is the rescuer.",
-      ar: "التلاجة الفاضية موقف بيتي صغير، فصوّرته على إنه أزمة: فيلم رعب، وكيو هو المنقذ." } },
+      ar: "الثلاجة الفارغة موقف منزلي صغير، فصوّرته كأزمة: فيلم رعب، وكيو هو المنقذ." } },
     { slug: "safari", image: "assets/work/safari/drive-through.webp", idea: {
       en: "The journey: every cup is the end of a long road from the farm, and the dune-and-sun symbol tells that story.",
-      ar: "الرحلة: كل كوباية آخر طريق طويل من المزرعة، ورمز الكثبان والشمس بيحكي الحكاية دي." } },
-  ],
-
-  // ---- Stack of printed work on the home page --------------------------------
-  // Pictures are 1600 x 900 in assets/print/.
-  homePrint: [
-    { image: "assets/print/tins.webp", title: { en: "Diriyah sweets tin", ar: "علبة مذاق الدرعية" }, note: { en: "Tin packaging concept, WED Sweets", ar: "مقترح علبة معدنية، ود سويتس" } },
-    { image: "assets/print/profile.webp", title: { en: "ICON company profile", ar: "الملف التعريفي لايكون" }, note: { en: "Company profile, ICON Real Estate", ar: "ملف تعريفي، ايكون العقارية" } },
-    { image: "assets/print/africa.webp", title: { en: "Africa Collection", ar: "مجموعة أفريكا" }, note: { en: "Fabric catalog with a colour palette", ar: "كتالوج أقمشة مع لوحة الألوان" } },
-    { image: "assets/print/landscape.webp", title: { en: "Landscape portfolio", ar: "بورتفوليو تنسيق المواقع" }, note: { en: "Architecture portfolio, Ahmed Othman", ar: "بورتفوليو معماري، أحمد عثمان" } },
-    { image: "assets/print/agenda.webp", title: { en: "CAE Conference 2025", ar: "مؤتمر CAE 2025" }, note: { en: "Event agenda booklet", ar: "كتيّب أجندة المؤتمر" } },
-    { image: "assets/print/brochures.webp", title: { en: "ICON 19, 20 and 21", ar: "ايكون 19 و20 و21" }, note: { en: "Project brochures", ar: "بروشورات المشاريع" } },
+      ar: "الرحلة: كل كوب نهاية طريق طويل من المزرعة، ورمز الكثبان والشمس يحكي هذه الحكاية." } },
   ],
 
   // ---- Rotating gallery on the home page (project slugs, in order) ----------
@@ -119,13 +108,13 @@ PORTFOLIO.site = {
       "Over seven years I have moved from agency production to leading the visual direction of brands: building identity systems, setting the look of campaigns, and keeping every touchpoint recognisably on-brand. I work comfortably in Arabic and English, and I use AI tools to explore ideas faster while the final craft stays mine. On Higgsfield AI I make full ad films: generating scenes, turning images into video, directing cinematic camera moves and motion, then finishing the edit myself.",
     ],
     ar: [
-      "بصمم هويات بصرية وحملات إعلانية وحملات سوشيال ميديا ومطبوعات وموشن لشركات في السعودية والخليج. شغلي بيبدأ من البريف والجمهور، والشكل بييجي بعد كده.",
-      "على مدار سبع سنين، مشيت من التنفيذ جوه الوكالات لقيادة الاتجاه البصري للعلامات: ببني أنظمة هوية، وبحدد شكل الحملات، وبحافظ إن كل نقطة تواصل تبقى شبه العلامة. بشتغل بالعربي والإنجليزي بنفس الراحة، وبستخدم أدوات الذكاء الاصطناعي عشان أستكشف أفكار أسرع، بس الشغل النهائي وحرفته في إيدي. وعلى Higgsfield AI بعمل أفلام إعلانية كاملة: بولّد المشاهد، وبحوّل الصور لفيديو، وبوجّه حركة الكاميرا والعناصر، وبخلّص المونتاج بنفسي.",
+      "أصمم هويات بصرية وحملات إعلانية وحملات سوشيال ميديا ومطبوعات وموشن لشركات في السعودية والخليج. يبدأ عملي من البريف والجمهور، ثم يأتي الشكل بعد ذلك.",
+      "على مدار سبع سنوات، انتقلت من التنفيذ داخل الوكالات إلى قيادة الاتجاه البصري للعلامات: أبني أنظمة هوية، وأحدد شكل الحملات، وأحرص على أن تكون كل نقطة تواصل قريبة من روح العلامة. أعمل بالعربية والإنجليزية بالراحة نفسها، وأستخدم أدوات الذكاء الاصطناعي لاستكشاف الأفكار بسرعة أكبر، لكن العمل النهائي وحرفته يبقيان بيدي. وعلى Higgsfield AI أصنع أفلامًا إعلانية كاملة: أولّد المشاهد، وأحوّل الصور إلى فيديو، وأوجّه حركة الكاميرا والعناصر، وأنهي المونتاج بنفسي.",
     ],
   },
   quote: {
     en: "Good design is not just seen. It is felt.",
-    ar: "التصميم الحلو مش بس بيتشاف، بيتحس.",
+    ar: "التصميم الحلو لا يُرى فقط، بل يُحسّ.",
   },
 
   // Core services shown first on the home page.
@@ -150,14 +139,14 @@ PORTFOLIO.site = {
 
   // Most recent first. Dates and cities from your CV.
   experience: [
-    { years: "2025 — 2026", company: "Icon Real Estate", place: { en: "Saudi Arabia", ar: "السعودية" }, role: { en: "Senior Graphic Designer · Junior Art Director", ar: "مصممة جرافيك أولى · جونيور آرت دايركتور" },
-      summary: { en: "I own how ICON looks everywhere it shows up, and I design the work myself: social media, launch campaigns, print, sales material and video.", ar: "مسؤولة عن شكل ايكون في كل حتة بتظهر فيها، وبصمم الشغل بنفسي: سوشيال ميديا وحملات إطلاق ومطبوعات ومواد مبيعات وفيديو." },
+    { years: "2025 — 2026", company: "Icon Real Estate", place: { en: "Saudi Arabia", ar: "السعودية" }, role: { en: "Senior Graphic Designer · Junior Art Director", ar: "سينيور جرافيك ديزاينر · جونيور آرت دايريكتور" },
+      summary: { en: "I own how ICON looks everywhere it shows up, and I design the work myself: social media, launch campaigns, print, sales material and video.", ar: "مسؤولة عن مظهر ايكون في كل مكان تظهر فيه، وأصمم العمل بنفسي: سوشيال ميديا وحملات إطلاق ومطبوعات ومواد مبيعات وفيديو." },
       highlights: [
         { en: "Built the brand's social media from scratch", ar: "بنيت السوشيال ميديا للعلامة من الصفر" },
-        { en: "One visual system for every launch, ICON 18 to ICON 21", ar: "نظام بصري واحد لكل إطلاق، من ايكون 18 لحد ايكون 21" },
+        { en: "One visual system for every launch, ICON 18 to ICON 21", ar: "نظام بصري واحد لكل إطلاق، من ايكون 18 حتى ايكون 21" },
         { en: "Posts, stories, reels, print and sales material", ar: "بوستات وستوريز وريلز ومطبوعات ومواد مبيعات" },
       ] },
-    { years: "Jun 2023 — Jun 2025", company: "Happenize", place: { en: "Dubai, UAE", ar: "دبي، الإمارات" }, role: { en: "Senior Graphic Designer · UI/UX Designer", ar: "مصممة جرافيك أولى · مصممة UI/UX" } },
+    { years: "Jun 2023 — Jun 2025", company: "Happenize", place: { en: "Dubai, UAE", ar: "دبي، الإمارات" }, role: { en: "Senior Graphic Designer · UI/UX Designer", ar: "سينيور جرافيك ديزاينر · مصممة UI/UX" } },
     { years: "Oct 2021 — Dec 2022", company: "MONTASHER SA", place: { en: "Riyadh, Saudi Arabia", ar: "الرياض، السعودية" }, role: { en: "Branding Designer", ar: "مصممة هويات" } },
     { years: "Oct 2020 — Jan 2021", company: "Ektsap", place: { en: "Istanbul, Turkey", ar: "إسطنبول، تركيا" }, role: { en: "Graphic Designer", ar: "مصممة جرافيك" } },
     { years: "Jul 2020 — Nov 2020", company: "Emedia", place: { en: "Al Ain, UAE", ar: "العين، الإمارات" }, role: { en: "Graphic Designer", ar: "مصممة جرافيك" } },
@@ -173,7 +162,7 @@ PORTFOLIO.site = {
 
   languages: [
     { name: { en: "Arabic", ar: "العربية" }, level: { en: "Native", ar: "اللغة الأم" } },
-    { name: { en: "English", ar: "الإنجليزية" }, level: { en: "Professional working proficiency", ar: "مستوى مهني في الشغل" } },
+    { name: { en: "English", ar: "الإنجليزية" }, level: { en: "Professional working proficiency", ar: "مستوى مهني في العمل" } },
   ],
 
   tools: ["Adobe Photoshop", "Adobe Illustrator", "Adobe InDesign", "Adobe After Effects", "Adobe Premiere Pro", "Figma", "ChatGPT", "Adobe Firefly", "Midjourney", "Microsoft Copilot", "Canva AI", "Higgsfield AI"],
