@@ -192,3 +192,47 @@ html[lang="ar"] .wk h2 { font-family: var(--sans-ar); font-weight: 600; font-siz
 @media (max-width: 700px) { .wk-grid::after { display: none; } .wk.is-wide { flex-basis: 100%; } .wk.is-tall { flex: 1 1 calc(50% - 7px); max-width: calc(50% - 7px); } .wk.is-tall .line { display: none; } }
 @media (min-width: 701px) { .wk-grid { --h: min(20.5vw, 300px); gap: 48px 24px; } }
 @media (min-width: 1200px) { .wk-grid { gap: 60px 28px; } .wk h2 { font-size: 1.7rem; } }
+
+/* ---- Printed work: a stack of sheets in the site colours ---- */
+.print-band { background: radial-gradient(ellipse 60% 75% at 68% 50%, rgba(184, 95, 69, .30), transparent 72%), #1d0f0b; border-block: 1px solid var(--rule); color: var(--ink); padding-block: 72px; margin-block: 24px; overflow-x: clip; }
+.print-in { display: grid; gap: 32px; }
+.print-copy { display: grid; gap: 16px; justify-items: start; }
+.print-band h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.7rem, 5.4vw, 5.2rem); line-height: 1.02; color: var(--ink); }
+html[lang="ar"] .print-band h2 { font-family: var(--arabic); line-height: 1.35; font-size: clamp(2.5rem, 4.8vw, 4.6rem); }
+.print-lead { font-size: 1.15rem; line-height: 1.6; max-width: 38ch; color: var(--beige); }
+.print-list { display: none; }
+.print-desk { min-width: 0; }
+.sheets { position: relative; aspect-ratio: 16 / 9; margin: 8px 6px 58px; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; }
+.sheets.is-drag { cursor: grabbing; }
+.sheet {
+  position: absolute; inset: 0; border-radius: 6px; overflow: hidden; background: #c9a988; z-index: calc(20 - var(--k)); -webkit-touch-callout: none;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 22px 40px -14px rgba(0, 0, 0, .75);
+  transform: translate(var(--dx, 0px), calc(var(--k) * 9px)) rotate(var(--r, 0deg)); transition: transform .45s var(--ease), opacity .3s;
+}
+.sheet[data-pos="1"] { --r: 1.8deg; } .sheet[data-pos="2"] { --r: -2.4deg; } .sheet[data-pos="3"] { --r: 3.2deg; }
+.sheet[data-pos="4"], .sheet[data-pos="5"], .sheet[data-pos="6"] { opacity: 0; }
+.sheet img { width: 100%; height: 100%; object-fit: cover; }
+.is-drag .sheet[data-pos="0"] { transition: none; }
+.sheet.is-off { z-index: 30; opacity: 1; transform: translate(calc(var(--side, 1) * 118%), 10px) rotate(calc(var(--side, 1) * 9deg)); }
+.print-bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.print-bar .btn { flex: none; width: 52px; height: 52px; padding: 0; justify-content: center; font-size: 1.2rem; }
+.print-now { display: grid; gap: 2px; text-align: center; }
+.print-now b, .print-list b { font-family: var(--serif); font-weight: 400; font-size: 1.4rem; line-height: 1.25; }
+html[lang="ar"] .print-now b, html[lang="ar"] .print-list b { font-family: var(--sans-ar); font-weight: 600; font-size: 1.15rem; line-height: 1.5; }
+.print-now span, .print-list span { font-size: 1rem; line-height: 1.45; color: var(--sage); }
+
+@media (max-width: 900px) { .print-copy { display: contents; } .print-copy > h2 { order: 1; } .print-lead { order: 2; margin-top: -18px; } .print-desk { order: 3; } .print-copy > .btn { order: 4; justify-content: center; } }
+@media (min-width: 901px) {
+  .print-band { padding-block: clamp(88px, 9vw, 140px); margin-block: 40px; }
+  .print-in { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(36px, 5vw, 84px); align-items: center; }
+  .print-list { display: grid; width: 100%; margin-block: 8px 12px; }
+  .print-list button { display: grid; gap: 0; text-align: start; padding: 10px 0; background: none; border: 0; border-bottom: 1px solid var(--rule); color: var(--ink); font: inherit; cursor: pointer; opacity: .62; transition: opacity .2s; }
+  .print-list button span { display: none; }
+  .print-list button:hover, .print-list button[aria-current] { opacity: 1; }
+  .print-list button[aria-current] span { display: block; }
+  .print-list button[aria-current] { border-bottom-color: var(--copper); }
+  .print-list button[aria-current] b { color: var(--copper-hi); }
+  .sheets { margin: 0 0 clamp(64px, 6vw, 92px); }
+  .print-bar { justify-content: flex-end; }
+  .print-now { display: none; }
+}
