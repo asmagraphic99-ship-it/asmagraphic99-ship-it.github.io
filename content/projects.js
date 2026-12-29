@@ -238,6 +238,13 @@ PORTFOLIO.projects = [
       { en: "Reels & films (see Motion & Editing)", ar: "ريلز وأفلام (في قسم الموشن والمونتاج)" },
     ],
     gallery: [
+      { src: "assets/work/icon-real-estate/story-key.webp", story: true, caption: { en: "ICON 19: ready units, very limited", ar: "ايكون 19: وحدات جاهزة وعدد محدود جدًا" } },
+      { src: "assets/work/icon-real-estate/story-news.webp", story: true, caption: { en: "Breaking news: a limited number of units", ar: "خبر عاجل: عدد الوحدات محدود" } },
+      { src: "assets/work/icon-real-estate/story-street.webp", story: true, caption: { en: "Our projects on 12-metre streets", ar: "مشاريعنا على شوارع بعرض 12 مترًا" } },
+      { src: "assets/work/icon-real-estate/story-safa.webp", story: true, caption: { en: "ICON 19: a prime spot in Al Safa", ar: "ايكون 19: موقع مميز بحي الصفا" } },
+      { src: "assets/work/icon-real-estate/story-icon19.webp", story: true, caption: { en: "ICON 19: features and location", ar: "ايكون 19: المميزات والموقع" } },
+      { src: "assets/work/icon-real-estate/story-icon18.webp", story: true, caption: { en: "ICON 18: project specifications", ar: "ايكون 18: مواصفات المشروع" } },
+      { src: "assets/work/icon-real-estate/story-2026.webp", story: true, caption: { en: "ICON projects in 2026", ar: "مشاريع ايكون في 2026" } },
       { src: "assets/work/icon-real-estate/al-safa-ready.webp", wide: true, caption: { en: "Our projects in Al Safa, ready now", ar: "مشاريعنا في حي الصفا، جاهزة الآن" } },
       { src: "assets/work/icon-real-estate/build-more.webp", caption: { en: "Story: we build more than buildings", ar: "ستوري: نبني أكثر من مجرد مباني" } },
       { src: "assets/work/icon-real-estate/quality-foundation.webp", caption: { en: "Story: quality starts from the foundation", ar: "ستوري: الجودة تبدأ من الأساس" } },
