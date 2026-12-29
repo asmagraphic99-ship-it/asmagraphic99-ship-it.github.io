@@ -495,14 +495,17 @@
 
     // A gallery video marked hero takes the cover slot, full width, so the film leads the case study.
     const heroVid = (p.gallery || []).find((g) => g.type === "video" && g.hero);
-    const gallery = (p.gallery || []).filter((g) => g !== heroVid && g.src !== p.cover).map((g, j) => {
+    const shots = (p.gallery || []).filter((g) => g !== heroVid && g.src !== p.cover).map((g, j) => {
       const cap = L(g.caption);
       const inner = g.type === "video"
         ? `<video src="${esc(g.src)}" ${g.poster ? `poster="${esc(g.poster)}"` : ""} controls playsinline preload="metadata" aria-label="${esc(cap || t("play_video"))}"></video>`
         : img(g.src, cap || L(p.title));
-      return `<figure class="${g.wide ? "wide" : ""}" data-reveal><div class="crop"><div class="media" style="background:none">${inner}</div></div>
+      return `<figure class="${g.wide ? "wide" : g.story ? "story" : ""}" data-reveal><div class="crop"><div class="media" style="background:none">${inner}</div></div>
         ${cap ? `<figcaption class="slug"><span class="accent">${num(pad(projectIndex(p)))}.${num(j + 1)}</span> — ${esc(cap)}</figcaption>` : ""}</figure>`;
-    }).join("");
+    });
+    // Phone-shaped stories sit together in their own rows, above the rest.
+    const isStory = (h) => h.startsWith('<figure class="story"');
+    const stories = shots.filter(isStory).join(""), gallery = shots.filter((h) => !isStory(h)).join("");
 
     const services = (p.services || []).map((x) => esc(L(x))).join("<br>");
     const alt = L(p.title, other());
@@ -528,6 +531,7 @@
         <div class="wrap case-cover${heroVid ? " is-film" : ""}" data-tone="copper"><div class="crop"><div class="media" style="background:none">${heroVid ? `<video src="${esc(heroVid.src)}" poster="${esc(heroVid.poster || p.cover)}" controls playsinline preload="metadata" aria-label="${esc(L(heroVid.caption) || t("play_video"))}"></video>` : p.cover ? `<img src="${esc(p.cover)}" alt="${esc(L(p.coverAlt))}" data-fallback>` : `<div class="media is-static">${placeholder("assets/work/" + p.slug + "/cover.webp")}</div>`}</div></div></div>
         <div class="wrap case-sections" data-tone="espresso">${rowsHtml}</div>
         <div class="wrap" data-tone="olive">
+          ${stories ? `<div class="gallery stories">${stories}</div>` : ""}
           ${gallery ? `<div class="gallery">${gallery}</div>` : `<p class="empty slug">${esc(t("gallery_empty"))}</p>`}
         </div>
         <nav class="wrap case-nav" aria-label="${esc(t("nav_work"))}">
