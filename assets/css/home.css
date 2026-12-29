@@ -236,3 +236,10 @@ html[lang="ar"] .print-now b, html[lang="ar"] .print-list b { font-family: var(-
   .print-bar { justify-content: flex-end; }
   .print-now { display: none; }
 }
+
+/* ---- Project page: rows of phone stories ---- */
+.gallery.stories { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 3vw, 48px) clamp(12px, 1.8vw, 28px); padding-bottom: 0; }
+.gallery.stories .story { grid-column: span 4; }
+.gallery.stories .story:nth-child(n+4) { grid-column: span 3; }
+.gallery.stories figcaption { text-transform: none; letter-spacing: 0; font-size: 1rem; line-height: 1.5; }
+@media (max-width: 700px) { .gallery.stories .story:nth-child(n) { grid-column: span 6; } .gallery.stories .story:first-child { grid-column: 1 / -1; } }
