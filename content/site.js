@@ -54,6 +54,17 @@ PORTFOLIO.site = {
       ar: "الرحلة: كل كوباية آخر طريق طويل من المزرعة، ورمز الكثبان والشمس بيحكي الحكاية دي." } },
   ],
 
+  // ---- Stack of printed work on the home page --------------------------------
+  // Pictures are 1600 x 900 in assets/print/.
+  homePrint: [
+    { image: "assets/print/tins.webp", title: { en: "Diriyah sweets tin", ar: "علبة مذاق الدرعية" }, note: { en: "Tin packaging concept, WED Sweets", ar: "مقترح علبة معدنية، ود سويتس" } },
+    { image: "assets/print/profile.webp", title: { en: "ICON company profile", ar: "الملف التعريفي لايكون" }, note: { en: "Company profile, ICON Real Estate", ar: "ملف تعريفي، ايكون العقارية" } },
+    { image: "assets/print/africa.webp", title: { en: "Africa Collection", ar: "مجموعة أفريكا" }, note: { en: "Fabric catalog with a colour palette", ar: "كتالوج أقمشة مع لوحة الألوان" } },
+    { image: "assets/print/landscape.webp", title: { en: "Landscape portfolio", ar: "بورتفوليو تنسيق المواقع" }, note: { en: "Architecture portfolio, Ahmed Othman", ar: "بورتفوليو معماري، أحمد عثمان" } },
+    { image: "assets/print/agenda.webp", title: { en: "CAE Conference 2025", ar: "مؤتمر CAE 2025" }, note: { en: "Event agenda booklet", ar: "كتيّب أجندة المؤتمر" } },
+    { image: "assets/print/brochures.webp", title: { en: "ICON 19, 20 and 21", ar: "ايكون 19 و20 و21" }, note: { en: "Project brochures", ar: "بروشورات المشاريع" } },
+  ],
+
   // ---- Rotating gallery on the home page (project slugs, in order) ----------
   // Each one uses the small picture assets/thumbs/<slug>.webp (660 x 880, the whole design in view).
   homeRing: ["dallah-sukkar", "icaur-v27", "infographics", "rashf", "chillpop", "al-fareed", "print-collection", "club-925", "wasabi", "ai-national-day", "zeina", "visory", "caredrive"],

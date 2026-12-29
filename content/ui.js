@@ -7,7 +7,7 @@ window.PORTFOLIO = window.PORTFOLIO || {};
 PORTFOLIO.ui = {
   en: {
     skip: "Skip to content",
-    nav_home: "Home", nav_motion: "Motion", ai_film: "AI film", ai_made: "Made with AI", ring_hint: "Drag to spin, tap to open", info_lead: "Information-heavy topics turned into posters people actually enjoy reading. Tap a poster to see the whole set.", prev: "Previous", next: "Next",
+    nav_home: "Home", nav_motion: "Motion", ai_film: "AI film", ai_made: "Made with AI", ring_hint: "Drag to spin, tap to open", print_title: "Print, made to be held", print_lead: "Tins, profiles, catalogs and brochures. Swipe the top sheet to see the next one.", print_all: "See all print work", info_lead: "Information-heavy topics turned into posters people actually enjoy reading. Tap a poster to see the whole set.", prev: "Previous", next: "Next",
     whatsapp_me: "WhatsApp", whatsapp_text: "Hello Asmaa, I saw your portfolio and I have a project / role in mind.",
     nav_work: "Work", nav_about: "About", nav_journal: "Journal", nav_contact: "Contact",
     menu: "Menu", close: "Close",
@@ -72,7 +72,7 @@ PORTFOLIO.ui = {
   },
   ar: {
     skip: "تخطَّ إلى المحتوى",
-    nav_home: "الرئيسية", nav_motion: "الموشن", ai_film: "فيلم AI", ai_made: "معمول بالذكاء الاصطناعي", ring_hint: "اسحب عشان تلف، ودوس عشان تفتح المشروع", info_lead: "مواضيع مليانة معلومات اتحولت لبوسترات تتقري بمتعة. دوس على أي بوستر عشان تشوف المجموعة كلها.", prev: "السابق", next: "التالي",
+    nav_home: "الرئيسية", nav_motion: "الموشن", ai_film: "فيلم AI", ai_made: "معمول بالذكاء الاصطناعي", ring_hint: "اسحب عشان تلف، ودوس عشان تفتح المشروع", print_title: "مطبوعات تتمسك بالإيد", print_lead: "علب وملفات تعريفية وكتالوجات وبروشورات. اسحب الورقة اللي فوق عشان تشوف اللي بعدها.", print_all: "شوف كل المطبوعات", info_lead: "مواضيع مليانة معلومات اتحولت لبوسترات تتقري بمتعة. دوس على أي بوستر عشان تشوف المجموعة كلها.", prev: "السابق", next: "التالي",
     whatsapp_me: "واتساب", whatsapp_text: "أهلًا أسماء، شفت البورتفوليو وعندي مشروع أو وظيفة في بالي.",
     nav_work: "الأعمال", nav_about: "عنّي", nav_journal: "المدوّنة", nav_contact: "تواصل",
     menu: "القائمة", close: "إغلاق",
