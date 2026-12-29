@@ -138,6 +138,60 @@
     size();
   }
 
+  /* Printed work: a stack of sheets. The top one slides off and goes to the bottom. */
+  function prints(root) {
+    const sheets = [...root.querySelectorAll(".sheet")], names = [...root.querySelectorAll("[data-sheet]")];
+    const now = root.querySelector(".print-now"), stack = root.querySelector(".sheets");
+    const n = sheets.length;
+    let top = 0, busy = 0, drag = null, moved = false;
+    function settle() {
+      sheets.forEach((s, i) => {
+        const k = (i - top + n) % n;
+        s.dataset.pos = k; s.style.setProperty("--k", k);
+        s.tabIndex = k ? -1 : 0;
+        if (k) s.setAttribute("aria-hidden", "true"); else s.removeAttribute("aria-hidden");
+      });
+      names.forEach((b, i) => { if (i === top) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
+      now.innerHTML = names[top].innerHTML;
+    }
+    // side: 1 = leaves to the right, -1 = leaves to the left
+    function show(i, side) {
+      if (i === top) return;
+      clearTimeout(busy);
+      sheets.forEach((s) => s.classList.remove("is-off"));
+      const old = sheets[top];
+      old.style.setProperty("--side", side);
+      top = i;
+      settle();
+      if (!calm) { old.classList.add("is-off"); busy = setTimeout(() => old.classList.remove("is-off"), 420); }
+      old.style.removeProperty("--dx");
+    }
+    names.forEach((b, i) => on(b, "click", () => show(i, i > top ? -1 : 1)));
+    root.querySelectorAll("[data-turn]").forEach((b) => on(b, "click", () => {
+      const d = Number(b.dataset.turn), rtl = document.documentElement.dir === "rtl" ? -1 : 1;
+      show((top + d + n) % n, -d * rtl);
+    }));
+    on(stack, "pointerdown", (e) => { if (!e.button) { drag = { id: e.pointerId, x: e.clientX }; moved = false; } });
+    on(window, "pointermove", (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.clientX - drag.x;
+      if (!moved && Math.abs(dx) < 6) return;
+      moved = true; stack.classList.add("is-drag");
+      sheets[top].style.setProperty("--dx", dx + "px");
+    }, { passive: true });
+    const end = (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.type === "pointerup" ? e.clientX - drag.x : 0;
+      drag = null; stack.classList.remove("is-drag");
+      if (Math.abs(dx) > 50) show((top + 1) % n, Math.sign(dx)); else sheets[top].style.removeProperty("--dx");
+    };
+    on(window, "pointerup", end); on(window, "pointercancel", end);
+    on(stack, "click", (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    on(stack, "dragstart", (e) => e.preventDefault());
+    stop.push(() => clearTimeout(busy));
+    root.classList.add("is-live");
+  }
+
   /* Pictures wipe open, titles settle from heavy to regular, numbers count up. */
   function reveals() {
     if (calm || !("IntersectionObserver" in window)) return;
@@ -173,6 +227,8 @@
     const hero = main.querySelector(".hero-ad"), ring = main.querySelector(".ring");
     if (hero) heroLetters(hero);
     if (ring) gallery(ring);
+    const band = main.querySelector(".print-band");
+    if (band) prints(band);
     reveals(); bubble();
   }
   new MutationObserver(start).observe(main, { childList: true });

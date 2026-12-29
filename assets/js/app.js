@@ -343,6 +343,26 @@
         <div class="strip-nav"><button class="btn" type="button" data-strip="-1" aria-label="${esc(t("prev"))}">${ARROW_BACK}</button><button class="btn" type="button" data-strip="1" aria-label="${esc(t("next"))}">${ARROW}</button></div>
       </section>` : ""}
 
+      ${(SITE.homePrint || []).length ? `
+      <section class="print-band" aria-labelledby="print-title">
+        <div class="wrap print-in">
+          <div class="print-copy">
+            <h2 id="print-title">${esc(t("print_title"))}</h2>
+            <p class="print-lead">${esc(t("print_lead"))}</p>
+            <div class="print-list">${SITE.homePrint.map((x, i) => `<button type="button" data-sheet="${i}"${i ? "" : ' aria-current="true"'}><b>${esc(L(x.title))}</b><span>${esc(L(x.note))}</span></button>`).join("")}</div>
+            <a class="btn" href="#/work/print-collection">${esc(t("print_all"))} ${ARROW}</a>
+          </div>
+          <div class="print-desk">
+            <div class="sheets">${SITE.homePrint.map((x, i) => `<a class="sheet" href="#/work/print-collection" draggable="false" data-pos="${i}" style="--k:${i}"${i ? ' tabindex="-1" aria-hidden="true"' : ""}><img src="${esc(x.image)}" width="1600" height="900" alt="${esc(L(x.title))}" loading="lazy" decoding="async" draggable="false"></a>`).join("")}</div>
+            <div class="print-bar">
+              <button class="btn" type="button" data-turn="-1" aria-label="${esc(t("prev"))}">${ARROW_BACK}</button>
+              <p class="print-now" aria-live="polite"><b>${esc(L(SITE.homePrint[0].title))}</b><span>${esc(L(SITE.homePrint[0].note))}</span></p>
+              <button class="btn" type="button" data-turn="1" aria-label="${esc(t("next"))}">${ARROW}</button>
+            </div>
+          </div>
+        </div>
+      </section>` : ""}
+
       ${motionProjects.length ? `
       <section class="wrap section" data-tone="olive" aria-labelledby="motion-title">
         <div class="section-head">${gTitle(t("motion_title"), uiOther("motion_title"), "h2", "motion-title")}<a class="text-link" href="#/work/${esc((motionProjects.find((p) => p.category === "motion") || motionProjects[0]).slug)}">${esc(t("view_all"))} ${ARROW}</a></div>
