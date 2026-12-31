@@ -256,6 +256,61 @@ PORTFOLIO.projects = [
     ],
   },
 
+  /* ------------------------------------------------------ CAE CONFERENCE 2025 */
+  {
+    slug: "cae-conference",
+    sector: { en: "Conference · Dubai", ar: "مؤتمرات · دبي" },
+    oneLine: { en: "One face, half human and half data, carried from the first post to the stage. The third conference I designed for the same association.", ar: "وجه واحد نصفه إنسان ونصفه بيانات، من أول منشور حتى المسرح. ثالث مؤتمر أصممه للجمعية نفسها." },
+    selfInitiated: false,
+    featured: true,
+    category: "brand-identity",
+    year: "2025",
+    title: { en: "CAE Conference 2025", ar: "مؤتمر CAE 2025" },
+    client: { en: "UAE Internal Auditors Association", ar: "جمعية المدققين الداخليين في الإمارات" },
+    summary: {
+      en: "Complete visual identity for the CAE Conference 2025, held in Dubai by the UAE Internal Auditors Association under the theme “Driving Audit Success with AI”. I designed all of it: the key visual, the social media campaign, the speaker announcements, the banners, the booth and the printed agenda. It is the third conference I have designed for the association, after its two previous editions.",
+      ar: "هوية بصرية كاملة لمؤتمر CAE 2025 الذي أقامته جمعية المدققين الداخليين في الإمارات بدبي تحت شعار «Driving Audit Success with AI». صممته كله: التصميم الرئيسي، وحملة السوشيال ميديا، وإعلانات المتحدثين، والبنرات، والبوث، وكتيّب الأجندة. وهو ثالث مؤتمر أصممه للجمعية، بعد المؤتمرين السابقين له.",
+    },
+    cover: "assets/work/cae-conference/cover.webp",
+    coverAlt: { en: "CAE Conference 2025 key visual: a woman's profile turning into streams of data, over the Dubai skyline", ar: "التصميم الرئيسي لمؤتمر CAE 2025: وجه امرأة يتحول إلى بيانات أمام أفق دبي" },
+    services: [{ en: "Event identity", ar: "هوية المؤتمر" }, { en: "Social media campaign", ar: "حملة السوشيال ميديا" }, { en: "Banners, booth & print", ar: "البنرات والبوث والمطبوعات" }],
+    palette: ["#0B173C", "#065BA0", "#09B8D7", "#09D9E0", "#BDFF00"],
+    sections: {
+      brief: {
+        en: "Give a professional audit conference about artificial intelligence one look that works on a phone screen, on a banner and across a stage.",
+        ar: "أن يكون لمؤتمر تدقيق مهني عن الذكاء الاصطناعي شكل واحد يعمل على شاشة الجوال والبنر والمسرح.",
+      },
+      concept: {
+        en: "Half human, half data. A calm face dissolves into streams of information, so the auditor stays at the centre and AI is the tool beside them.",
+        ar: "نصفه إنسان ونصفه بيانات. وجه هادئ يتحول إلى تيار من المعلومات، فيبقى المدقق في المركز والذكاء الاصطناعي أداة بجانبه.",
+      },
+      visual: {
+        en: "Deep blue and cyan over the Dubai skyline, one large arrow shape that leads the eye to the message, and a neon lime kept for the line that matters most.",
+        ar: "أزرق غامق وسماوي فوق أفق دبي، وشكل سهم كبير يقود العين إلى الرسالة، وأخضر نيون محجوز لأهم سطر في التصميم.",
+      },
+      development: {
+        en: "The same background, logo position and highlight bar repeat on every piece while the main character changes with the message. For the speakers, one hexagon frame holds a single guest or a full panel.",
+        ar: "الخلفية ومكان الشعار وشريط الإبراز ثابتة في كل قطعة، والشخصية الرئيسية تتغير مع الرسالة. وللمتحدثين إطار سداسي واحد يناسب ضيفًا واحدًا أو جلسة كاملة.",
+      },
+      role: {
+        en: "I designed this conference from start to finish, as well as the association's two previous conferences.",
+        ar: "صممت هذا المؤتمر من الألف إلى الياء، وصممت كذلك المؤتمرين السابقين للجمعية نفسها.",
+      },
+    },
+    deliverables: [{ en: "Key visual", ar: "التصميم الرئيسي" }, { en: "Social media posts", ar: "منشورات السوشيال ميديا" }, { en: "Speaker announcements", ar: "إعلانات المتحدثين" }, { en: "Event banners and booth", ar: "بنرات المؤتمر والبوث" }, { en: "Agenda booklet", ar: "كتيّب الأجندة" }],
+    gallery: [
+      { src: "assets/work/cae-conference/identity.webp", wide: true, caption: { en: "Identity: logo, key visual, colours and type", ar: "عناصر الهوية: الشعار والتصميم الرئيسي والألوان والخط" } },
+      { src: "assets/work/cae-conference/post-key-visual.webp", caption: { en: "Registration post", ar: "منشور التسجيل" } },
+      { src: "assets/work/cae-conference/post-2.webp", caption: { en: "Campaign post", ar: "منشور من الحملة" } },
+      { src: "assets/work/cae-conference/social-wall.webp", wide: true, caption: { en: "Social media campaign", ar: "حملة السوشيال ميديا" } },
+      { src: "assets/work/cae-conference/speakers.webp", wide: true, caption: { en: "Speaker announcements", ar: "إعلانات المتحدثين" } },
+      { src: "assets/work/cae-conference/stage.webp", wide: true, caption: { en: "Stage screen (mockup)", ar: "شاشة المسرح (موك أب)" } },
+      { src: "assets/work/cae-conference/booth.webp", caption: { en: "Exhibition booth (mockup)", ar: "بوث المعرض (موك أب)" } },
+      { src: "assets/work/cae-conference/stand.webp", caption: { en: "Backdrop (mockup)", ar: "خلفية التصوير (موك أب)" } },
+      { src: "assets/work/cae-conference/agenda.webp", wide: true, caption: { en: "Agenda booklet (mockup)", ar: "كتيّب الأجندة (موك أب)" } },
+    ],
+  },
+
   /* ------------------------------------------------------------ SAFARI */
   {
     slug: "safari",

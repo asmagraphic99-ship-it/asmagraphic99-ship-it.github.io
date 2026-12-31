@@ -67,13 +67,14 @@ PORTFOLIO.site = {
 
   // ---- Rotating gallery on the home page (project slugs, in order) ----------
   // Each one uses the small picture assets/thumbs/<slug>.webp (660 x 880, the whole design in view).
-  homeRing: ["dallah-sukkar", "icaur-v27", "infographics", "rashf", "chillpop", "al-fareed", "print-collection", "club-925", "wasabi", "ai-national-day", "zeina", "visory", "caredrive"],
+  homeRing: ["cae-conference", "dallah-sukkar", "icaur-v27", "infographics", "rashf", "chillpop", "al-fareed", "print-collection", "club-925", "wasabi", "ai-national-day", "zeina", "visory", "caredrive"],
 
   // Covers on the Work page: assets/cards/<slug>.webp and its size [width, height].
   // Each one keeps its own shape, so nothing is cropped.
   // The order here is the order on the Work page.
   cards: {
     "icon-real-estate": [1500, 664],
+    "cae-conference": [1500, 818],
     "rashf": [900, 1200],
     "icaur-v27": [900, 1200],
     "q-ai-ad": [1500, 912],
