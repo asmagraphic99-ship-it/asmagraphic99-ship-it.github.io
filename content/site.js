@@ -36,8 +36,8 @@ PORTFOLIO.site = {
     ar: "آخذ الفكرة وأحوّلها إلى اتجاه بصري واضح وهوية وحملة، من أول فكرة حتى التنفيذ.",
   },
   intro: {
-    en: "From the idea and creative direction to execution and motion. Seven years of designing for brands across Saudi Arabia, the Gulf, Egypt and Turkey.",
-    ar: "من الفكرة والاتجاه الإبداعي إلى التنفيذ والموشن. منذ سبع سنوات وأنا أصمم لعلامات في السعودية والخليج ومصر وتركيا.",
+    en: "I start by understanding the brand, its audience and the message it needs to deliver, then turn that into a visual direction and a consistent identity that gets seen and remembered. Seven years of designing for brands across Saudi Arabia, the Gulf, Egypt and Turkey.",
+    ar: "أبدأ من فهم العلامة وجمهورها والرسالة التي تريد إيصالها، ثم أحوّل ذلك إلى اتجاه بصري وهوية ثابتة تُرى وتُحفظ. منذ سبع سنوات وأنا أصمم لعلامات في السعودية والخليج ومصر وتركيا.",
   },
 
   // ---- The three big cases on the home page ---------------------------------
